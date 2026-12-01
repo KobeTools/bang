@@ -11,102 +11,84 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo",
     "c": "Online Services",
-    "r": 2666,
+    "r": 2408,
     "u": "https://duckduckgo.com/?q=%s"
-  },
-  {
-    "t": "1dr",
-    "s": "OneDrive",
-    "c": "Multimedia",
-    "r": 36,
-    "u": "http://onedrive.live.com/?q=%s"
   },
   {
     "t": "3bm",
     "s": "3Bmeteo",
     "c": "News",
-    "r": 23,
+    "r": 40,
     "u": "https://www.3bmeteo.com/meteo/%s"
   },
   {
     "t": "4",
     "s": "4 Fitness Rules",
     "c": "Multimedia",
-    "r": 43,
+    "r": 48,
     "u": "https://www.4fitnessrules.com/workout-videos/?frm_search=%s"
   },
   {
     "t": "42",
     "s": "42 Intra",
     "c": "Tech",
-    "r": 144,
+    "r": 297,
     "u": "https://profile.intra.42.fr/searches/search?query=%s"
   },
   {
     "t": "4ch",
     "s": "4chan Board",
     "c": "Entertainment",
-    "r": 735,
+    "r": 965,
     "u": "https://4chan.org/%s"
   },
   {
     "t": "4chan",
     "s": "4chan",
     "c": "Multimedia",
-    "r": 21,
+    "r": 20,
     "u": "https://duckduckgo.com/?q=%s+site%3A4chan.org&t=ffsb"
   },
   {
     "t": "4chc",
     "s": "4chan Catalog",
     "c": "Online Services",
-    "r": 41,
+    "r": 43,
     "u": "https://boards.4chan.org/%s/catalog"
   },
   {
     "t": "4cvg",
     "s": "4chan, /vg/",
     "c": "Entertainment",
-    "r": 44,
+    "r": 123,
     "u": "https://boards.4chan.org/vg/catalog#s=%s"
+  },
+  {
+    "t": "4ga",
+    "s": "4chan /g/ archive",
+    "c": "Online Services",
+    "r": 37,
+    "u": "https://archive.rebeccablacktech.com/g/search/text/%s/"
   },
   {
     "t": "4plebs",
     "s": "4plebs Archive",
     "c": "Online Services",
-    "r": 331,
+    "r": 388,
     "u": "https://archive.4plebs.org/_/search/text/%s/"
   },
   {
     "t": "5",
     "s": "Fiverr",
     "c": "Online Services",
-    "r": 28,
+    "r": 32,
     "u": "https://fiverr.com/gigs/search?query=%s"
-  },
-  {
-    "t": "500",
-    "s": "500px",
-    "c": "Multimedia",
-    "r": 62,
-    "u": "https://prime.500px.com/search/keywords=%s"
-  },
-  {
-    "t": [
-      "5ch",
-      "2channel",
-      "5channel"
-    ],
-    "s": "5channel",
-    "c": "Entertainment",
-    "r": 95,
-    "u": "https://find.5ch.net/search?q=%s"
   },
   {
     "t": "95mac",
     "s": "9to5Mac",
     "c": "Tech",
-    "r": 65,
+    "r": 51,
     "u": "https://9to5mac.com/?s=%s"
   },
   {
@@ -116,7 +98,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "9gag",
     "c": "Entertainment",
-    "r": 277,
+    "r": 271,
     "u": "https://9gag.com/search?query=%s"
   },
   {
@@ -133,36 +115,36 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon.com",
     "c": "Shopping",
-    "r": 36722,
+    "r": 35631,
     "u": "https://www.amazon.com/s?k=%s"
-  },
-  {
-    "t": "a2",
-    "s": "AlternativeTo.net",
-    "c": "Tech",
-    "r": 313,
-    "u": "http://alternativeto.net/browse/search/?q=%s&ignoreExactMatch=true"
   },
   {
     "t": [
       "a2",
-      "ato",
       "alt",
+      "ato",
       "alto",
       "altto",
       "alternative",
       "alternativeto"
     ],
-    "s": "AlternativeTo",
-    "c": "Tech",
-    "r": 111,
+    "s": "alternativeTo",
+    "c": "Online Services",
+    "r": 431,
     "u": "https://alternativeto.net/browse/search/?q=%s"
+  },
+  {
+    "t": "a2",
+    "s": "AlternativeTo.net",
+    "c": "Tech",
+    "r": 214,
+    "u": "http://alternativeto.net/browse/search/?q=%s&ignoreExactMatch=true"
   },
   {
     "t": "aa",
     "s": "Amazon Automotive",
     "c": "Shopping",
-    "r": 26,
+    "r": 66,
     "u": "https://www.amazon.com/s/&url=search-alias%3Dautomotive&field-keywords=%s"
   },
   {
@@ -173,29 +155,36 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon Australia",
     "c": "Shopping",
-    "r": 197,
+    "r": 148,
     "u": "https://www.amazon.com.au/s?k=%s"
   },
   {
     "t": "abcnews",
     "s": "ABCNews",
     "c": "News",
-    "r": 63,
+    "r": 51,
     "u": "https://abcnews.go.com/search?searchtext=%s"
   },
   {
     "t": "abebooks",
     "s": "abebooks",
     "c": "Research",
-    "r": 26,
+    "r": 45,
     "u": "https://www.abebooks.com/servlet/SearchResults?kn=%s"
   },
   {
     "t": "abr",
     "s": "Amazon Brazil",
     "c": "Shopping",
-    "r": 384,
+    "r": 418,
     "u": "https://www.amazon.com.br/s?k=%s"
+  },
+  {
+    "t": "abuseip",
+    "s": "AbuseIPDB",
+    "c": "Tech",
+    "r": 25,
+    "u": "https://www.abuseipdb.com/check/%s"
   },
   {
     "t": [
@@ -206,26 +195,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Allociné",
     "c": "Entertainment",
-    "r": 37,
+    "r": 33,
     "u": "http://www.allocine.fr/recherche/?q=%s"
-  },
-  {
-    "t": "accuweather",
-    "s": "AccuWeather",
-    "c": "News",
-    "r": 29,
-    "u": "https://www.accuweather.com/us-city-list.asp?zipcode=%s"
-  },
-  {
-    "t": [
-      "ach",
-      "archch",
-      "archchine"
-    ],
-    "s": "Arch Chinese",
-    "c": "Research",
-    "r": 38,
-    "u": "https://www.archchinese.com/chinese_english_dictionary.html?find=%s"
   },
   {
     "t": [
@@ -235,7 +206,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Acronyms",
     "c": "Research",
-    "r": 31,
+    "r": 38,
     "u": "https://www.acronymfinder.com/~/search/af.aspx?string=exact&Acronym=%s"
   },
   {
@@ -254,7 +225,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon Austria",
     "c": "Shopping",
-    "r": 3693,
+    "r": 3976,
     "u": "https://www.amazon.de/s?k=%s"
   },
   {
@@ -264,7 +235,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Apple Developer",
     "c": "Tech",
-    "r": 30,
+    "r": 24,
     "u": "https://developer.apple.com/search/?q=%s"
   },
   {
@@ -274,7 +245,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "ADS bumblebee",
     "c": "Research",
-    "r": 107,
+    "r": 124,
     "u": "https://ui.adsabs.harvard.edu/#search/q=%s"
   },
   {
@@ -286,14 +257,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "aliexpress.com",
     "c": "Shopping",
-    "r": 1290,
+    "r": 1020,
     "u": "https://www.aliexpress.com/wholesale?SearchText=%s"
   },
   {
     "t": "aemet",
     "s": "AEMET",
     "c": "News",
-    "r": 32,
+    "r": 49,
     "u": "https://www.aemet.es/es/buscador?modo=and&orden=n&tipo=sta&str=%s"
   },
   {
@@ -306,8 +277,18 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon ES",
     "c": "Shopping",
-    "r": 719,
+    "r": 876,
     "u": "https://www.amazon.es/s?k=%s"
+  },
+  {
+    "t": [
+      "af",
+      "acr"
+    ],
+    "s": "Acronym Finder",
+    "c": "Research",
+    "r": 30,
+    "u": "https://www.acronymfinder.com/%s.html"
   },
   {
     "t": [
@@ -318,8 +299,19 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon.fr",
     "c": "Shopping",
-    "r": 1533,
+    "r": 1613,
     "u": "https://www.amazon.fr/s?k=%s"
+  },
+  {
+    "t": [
+      "aft",
+      "fruit",
+      "adafruit"
+    ],
+    "s": "Adafruit",
+    "c": "Shopping",
+    "r": 29,
+    "u": "https://www.adafruit.com/search?q=%s"
   },
   {
     "t": [
@@ -329,14 +321,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Albert Heijn",
     "c": "Shopping",
-    "r": 65,
+    "r": 21,
     "u": "https://www.ah.nl/zoeken?rq=%s"
   },
   {
     "t": "ahd",
     "s": "american heritage dictionary",
     "c": "Research",
-    "r": 64,
+    "r": 63,
     "u": "https://ahdictionary.com/word/search.html?q=%s&submit.x=0&submit.y=0"
   },
   {
@@ -350,7 +342,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Duck.ai",
     "c": "Research",
-    "r": 6166,
+    "r": 7072,
     "u": "https://www.duckduckgo.com/?q=%s&ia=chat&bang=true"
   },
   {
@@ -365,24 +357,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon India",
     "c": "Shopping",
-    "r": 1071,
+    "r": 1159,
     "u": "https://www.amazon.in/s?k=%s"
-  },
-  {
-    "t": [
-      "airn",
-      "airnav"
-    ],
-    "s": "AirNav",
-    "c": "Online Services",
-    "r": 23,
-    "u": "https://airnav.com/airport/%s"
   },
   {
     "t": "ais",
     "s": "archive.is",
     "c": "Online Services",
-    "r": 1058,
+    "r": 1025,
     "u": "http://archive.is/%s"
   },
   {
@@ -392,7 +374,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Archive.is",
     "c": "Online Services",
-    "r": 201,
+    "r": 133,
     "u": "https://archive.is/search/?q=%s"
   },
   {
@@ -405,7 +387,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon.it",
     "c": "Shopping",
-    "r": 920,
+    "r": 850,
     "u": "https://www.amazon.it/s?k=%s"
   },
   {
@@ -418,28 +400,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "http://amazon.co.jp",
     "c": "Shopping",
-    "r": 661,
+    "r": 629,
     "u": "https://www.amazon.co.jp/s?k=%s"
   },
   {
     "t": "aja",
     "s": "Al Jazeera America",
     "c": "News",
-    "r": 30,
+    "r": 34,
     "u": "https://america.aljazeera.com/search.html?q=%s"
-  },
-  {
-    "t": "aje",
-    "s": "Al Jazeera (English)",
-    "c": "News",
-    "r": 21,
-    "u": "http://www.aljazeera.com/Search/?q=%s"
   },
   {
     "t": "akakce",
     "s": "Akakçe",
     "c": "Shopping",
-    "r": 31,
+    "r": 32,
     "u": "https://www.akakce.com/arama/?q=%s"
   },
   {
@@ -456,8 +431,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "AniList",
     "c": "Entertainment",
-    "r": 442,
+    "r": 581,
     "u": "https://anilist.co/search/anime?search=%s"
+  },
+  {
+    "t": "aladin",
+    "s": "aladin",
+    "c": "Shopping",
+    "r": 21,
+    "u": "https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=All&SearchWord=%s"
   },
   {
     "t": [
@@ -466,14 +448,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Alc Japanese English Dictionary",
     "c": "Research",
-    "r": 75,
+    "r": 95,
     "u": "https://eow.alc.co.jp/search?q=%s"
   },
   {
     "t": "allegro",
     "s": "Allegro",
     "c": "Shopping",
-    "r": 352,
+    "r": 389,
     "u": "https://allegro.pl/listing?string=%s"
   },
   {
@@ -484,25 +466,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Arch Linux Packages",
     "c": "Tech",
-    "r": 600,
-    "u": "https://www.archlinux.org/packages/?sort=&q=%s"
+    "r": 547,
+    "u": "https://archlinux.org/packages/?sort=&q=%s"
   },
   {
     "t": "alpine",
     "s": "Alpine packages",
     "c": "Tech",
-    "r": 80,
+    "r": 111,
     "u": "https://pkgs.alpinelinux.org/packages?name=%s"
   },
   {
-    "t": [
-      "alt",
-      "alternative"
-    ],
-    "s": "alternativeTo",
-    "c": "Online Services",
-    "r": 710,
-    "u": "http://alternativeto.net/SearchResult.aspx?search=%s"
+    "t": "alternative",
+    "s": "AlternativeTo.net",
+    "c": "Tech",
+    "r": 63,
+    "u": "http://alternativeto.net/searchresult.aspx?search=%s"
   },
   {
     "t": [
@@ -512,21 +491,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "alternativeto.net",
     "c": "Tech",
-    "r": 238,
+    "r": 167,
     "u": "http://alternativeto.net/browse/search?q=%s"
   },
   {
     "t": "alw",
     "s": "alpine linux wiki",
     "c": "Tech",
-    "r": 21,
+    "r": 20,
     "u": "https://wiki.alpinelinux.org/w/index.php?search=%s"
   },
   {
     "t": "alza",
     "s": "Alza.cz",
     "c": "Shopping",
-    "r": 41,
+    "r": 47,
     "u": "https://www.alza.cz/search.htm?exps=%s"
   },
   {
@@ -537,7 +516,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Apple Maps",
     "c": "Online Services",
-    "r": 71,
+    "r": 75,
     "u": "https://maps.apple.com/?q=%s"
   },
   {
@@ -547,22 +526,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon.it",
     "c": "Shopping",
-    "r": 146,
+    "r": 132,
     "u": "https://www.amazon.it/s/s?k=%s"
   },
   {
     "t": "amazonnl",
     "s": "Amazon Nederland",
     "c": "Shopping",
-    "r": 102,
+    "r": 37,
     "u": "https://www.amazon.nl/s?k=%s"
-  },
-  {
-    "t": "amazontr",
-    "s": "Amazon.com.tr",
-    "c": "Shopping",
-    "r": 27,
-    "u": "https://www.amazon.com.tr/s?k=%s"
   },
   {
     "t": [
@@ -572,21 +544,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "All Music",
     "c": "Multimedia",
-    "r": 124,
+    "r": 135,
     "u": "https://www.allmusic.com/search/all/%s"
   },
   {
     "t": "amo",
     "s": "Firefox Add-ons",
     "c": "Tech",
-    "r": 142,
+    "r": 131,
     "u": "https://addons.mozilla.org/firefox/search/?q=%s&cat=all"
   },
   {
     "t": "ams",
     "s": "Amazon Smile",
     "c": "Shopping",
-    "r": 39,
+    "r": 21,
     "u": "http://smile.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=%s"
   },
   {
@@ -596,8 +568,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon México",
     "c": "Shopping",
-    "r": 320,
+    "r": 372,
     "u": "https://www.amazon.com.mx/s?k=%s"
+  },
+  {
+    "t": "an",
+    "s": "AniList",
+    "c": "News",
+    "r": 32,
+    "u": "http://anilist.co/search?q=%s"
   },
   {
     "t": [
@@ -606,14 +585,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Anilist",
     "c": "Entertainment",
-    "r": 134,
+    "r": 188,
     "u": "https://anilist.co/search/anime?sort=SEARCH_MATCH&search=%s"
   },
   {
     "t": "anidb",
     "s": "AniDB",
     "c": "Entertainment",
-    "r": 198,
+    "r": 208,
     "u": "https://anidb.net/perl-bin/animedb.pl?adb.search=%s&show=animelist&do.search=search"
   },
   {
@@ -623,7 +602,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "AniDB",
     "c": "Multimedia",
-    "r": 47,
+    "r": 44,
     "u": "https://anidb.net/perl-bin/animedb.pl?show=animelist&adb.search=%s"
   },
   {
@@ -633,7 +612,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Anime News Network",
     "c": "Entertainment",
-    "r": 190,
+    "r": 259,
     "u": "http://www.animenewsnetwork.com/search?cx=016604166282602569737:znd1ysjewre&cof=FORID:11&q=%s"
   },
   {
@@ -643,36 +622,36 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon.com order history",
     "c": "Shopping",
-    "r": 45,
+    "r": 59,
     "u": "https://www.amazon.com/gp/your-account/order-history/ref=oh_aui_search?opt=ab&search=%s"
   },
   {
     "t": "ao3",
     "s": "Archive of our Own",
     "c": "Entertainment",
-    "r": 1392,
+    "r": 1311,
     "u": "https://archiveofourown.org/works/search?utf8=%E2%9C%93&work_search%5Bquery%5D=%s"
   },
   {
     "t": "aom",
     "s": "Art of Manliness",
     "c": "Entertainment",
-    "r": 38,
+    "r": 68,
     "u": "https://www.artofmanliness.com/?s=%s"
+  },
+  {
+    "t": "aops",
+    "s": "Art of Problem Solving [Wiki]",
+    "c": "Research",
+    "r": 23,
+    "u": "http://artofproblemsolving.com/wiki/index.php?title=Special%3ASearch&fulltext=Search&search=%s"
   },
   {
     "t": "aoty",
     "s": "Album of The Year",
     "c": "Multimedia",
-    "r": 199,
+    "r": 256,
     "u": "https://www.albumoftheyear.org/search.php?q=%s"
-  },
-  {
-    "t": "ap",
-    "s": "AP",
-    "c": "News",
-    "r": 26,
-    "u": "http://ap.org/Search/SearchResults?searchkeywords=%s"
   },
   {
     "t": [
@@ -681,14 +660,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "APKMirror",
     "c": "Tech",
-    "r": 23,
+    "r": 47,
     "u": "https://www.apkmirror.com/?s=%s"
   },
   {
     "t": "apple",
     "s": "Apple",
     "c": "Shopping",
-    "r": 89,
+    "r": 48,
     "u": "http://www.apple.com/search/?q=%s"
   },
   {
@@ -698,22 +677,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Ubuntu Packages Search",
     "c": "Tech",
-    "r": 71,
+    "r": 56,
     "u": "https://packages.ubuntu.com/search?keywords=%s&searchon=all&suite=all&section=all"
+  },
+  {
+    "t": "ar",
+    "s": "all recipes",
+    "c": "Research",
+    "r": 37,
+    "u": "http://allrecipes.com/search/default.aspx?qt=k&wt=%s&rt=r&origin=Recipe%20Search%20Results"
   },
   {
     "t": "arch",
     "s": "ArchLinux Wiki",
     "c": "Tech",
-    "r": 3451,
+    "r": 2432,
     "u": "https://wiki.archlinux.org/index.php?title=Special%3ASearch&search=%s&go=Go"
-  },
-  {
-    "t": "archaur",
-    "s": "ArchLinux User Repository",
-    "c": "Tech",
-    "r": 22,
-    "u": "https://aur.archlinux.org/packages.php?O=0&K=%s&do_Search=Go"
   },
   {
     "t": [
@@ -722,46 +701,43 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Internet ",
     "c": "Online Services",
-    "r": 998,
+    "r": 929,
     "u": "https://archive.org/search.php?query=%s"
   },
   {
     "t": "archjp",
     "s": "ArchWikiJP",
     "c": "Tech",
-    "r": 83,
+    "r": 30,
     "u": "https://wiki.archlinux.jp/index.php?search=%s"
-  },
-  {
-    "t": [
-      "archlinux",
-      "archforums"
-    ],
-    "s": "Arch Linux Forums",
-    "c": "Tech",
-    "r": 28,
-    "u": "https://bbs.archlinux.org/search.php?action=search&keywords=%s&author=&search_in=0&sort_by=0&sort_dir=DESC&show_as=topics&search=Submit"
-  },
-  {
-    "t": "archpackages",
-    "s": "ArchLinux Package Search",
-    "c": "Tech",
-    "r": 31,
-    "u": "https://www.archlinux.org/packages/?q=%s"
   },
   {
     "t": "archwiki",
     "s": "Arch Linux Wiki",
     "c": "Tech",
-    "r": 921,
+    "r": 701,
     "u": "https://wiki.archlinux.org/index.php?search=%s&title=Special%3ASearch&go=Go"
   },
   {
     "t": "ard",
     "s": "ARD Mediathek",
     "c": "Multimedia",
-    "r": 35,
+    "r": 21,
     "u": "https://www.ardmediathek.de/ard/search/%s"
+  },
+  {
+    "t": "argos",
+    "s": "http://www.argos.co.uk",
+    "c": "Shopping",
+    "r": 21,
+    "u": "https://www.argos.co.uk/search/%s"
+  },
+  {
+    "t": "ark",
+    "s": "Intel Processor Specification",
+    "c": "Tech",
+    "r": 20,
+    "u": "https://ark.intel.com/search?q=%s"
   },
   {
     "t": "ars",
@@ -777,25 +753,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Arte TV",
     "c": "Entertainment",
-    "r": 39,
+    "r": 26,
     "u": "https://www.arte.tv/fr/search/?q=%s&page=1"
   },
   {
     "t": "artstation",
     "s": "Artstation",
     "c": "Tech",
-    "r": 90,
+    "r": 97,
     "u": "https://www.artstation.com/search?q=%s&sorting=recent"
-  },
-  {
-    "t": [
-      "aru",
-      "arukereso"
-    ],
-    "s": "Árukereső",
-    "c": "Shopping",
-    "r": 33,
-    "u": "https://www.arukereso.hu/CategorySearch.php?st=%s"
   },
   {
     "t": [
@@ -804,52 +770,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "arXiv.org",
     "c": "Research",
-    "r": 231,
+    "r": 239,
     "u": "https://arxiv.org/search?query=%s&searchtype=all"
   },
   {
     "t": "as",
     "s": "Amazon Smile",
     "c": "Shopping",
-    "r": 228,
+    "r": 245,
     "u": "http://smile.amazon.com/s?url=search-alias%3Daps&field-keywords=%s"
   },
   {
     "t": "asd",
     "s": "Amazon Smile Deutschland",
     "c": "Shopping",
-    "r": 31,
+    "r": 41,
     "u": "https://smile.amazon.de/s?url=search-alias%3Daps&field-keywords=%s"
-  },
-  {
-    "t": [
-      "asg",
-      "sade"
-    ],
-    "s": "Amazon Smile (Germany)",
-    "c": "Shopping",
-    "r": 30,
-    "u": "https://smile.amazon.de/s/?field-keywords=%s"
-  },
-  {
-    "t": [
-      "asoiaf",
-      "awoiaf"
-    ],
-    "s": "A Wiki of Ice and Fire",
-    "c": "Research",
-    "r": 28,
-    "u": "https://awoiaf.westeros.org/index.php?search=%s"
-  },
-  {
-    "t": [
-      "atk",
-      "americastestkitchen"
-    ],
-    "s": "AmericasTestKitchen",
-    "c": "Research",
-    "r": 27,
-    "u": "https://www.americastestkitchen.com/search?q=%s"
   },
   {
     "t": [
@@ -858,8 +794,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Arch Linux User Repository",
     "c": "Tech",
-    "r": 4130,
-    "u": "https://aur.archlinux.org/packages/?K=%s"
+    "r": 3156,
+    "u": "https://aur.archlinux.org/packages?K=%s"
   },
   {
     "t": [
@@ -868,7 +804,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Audible.com",
     "c": "Shopping",
-    "r": 53,
+    "r": 80,
     "u": "https://www.audible.com/search?advsearchKeywords=%s"
   },
   {
@@ -881,21 +817,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon.co.uk",
     "c": "Shopping",
-    "r": 2233,
+    "r": 2359,
     "u": "https://www.amazon.co.uk/s?k=%s"
   },
   {
-    "t": "autozone",
-    "s": "AutoZone",
-    "c": "Shopping",
-    "r": 29,
-    "u": "https://www.autozone.com/searchresult?searchText=%s"
+    "t": "autobus",
+    "s": "seznam-autobusu.cz",
+    "c": "Multimedia",
+    "r": 21,
+    "u": "https://seznam-autobusu.cz/seznam?numberPlateOrNumber=%s"
   },
   {
     "t": "avito",
     "s": "Avito",
     "c": "Shopping",
-    "r": 61,
+    "r": 57,
     "u": "https://www.avito.ru/rossiya?q=%s"
   },
   {
@@ -905,7 +841,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Arch Linux",
     "c": "Tech",
-    "r": 6809,
+    "r": 4854,
     "u": "https://wiki.archlinux.org/index.php?title=Special%3ASearch&search=%s"
   },
   {
@@ -916,20 +852,13 @@ export const topBangs: BangItem[] = [
     "u": "http://awoiaf.westeros.org/index.php?search=%s&title=Special%3ASearch&go=Go"
   },
   {
-    "t": "aws",
-    "s": "Amazon Web Services",
-    "c": "Tech",
-    "r": 25,
-    "u": "https://docs.aws.amazon.com/search/doc-search.html?searchPath=documentation&searchQuery=%s"
-  },
-  {
     "t": [
       "b",
       "bing"
     ],
     "s": "Bing",
     "c": "Online Services",
-    "r": 6589,
+    "r": 9142,
     "u": "https://www.bing.com/search?q=%s"
   },
   {
@@ -939,29 +868,36 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Alibaba",
     "c": "Shopping",
-    "r": 90,
+    "r": 23,
     "u": "https://www.alibaba.com/trade/search?SearchText=%s"
+  },
+  {
+    "t": "bahn",
+    "s": "Deutsche Bahn Reiseauskunft",
+    "c": "Online Services",
+    "r": 25,
+    "u": "https://www.bahn.de/buchung/start?zo=%s"
   },
   {
     "t": "baidu",
     "s": "Baidu",
     "c": "Online Services",
-    "r": 75,
+    "r": 73,
     "u": "https://www.baidu.com/s?wd=%s&cl=3"
   },
   {
     "t": "bang",
     "s": "Search all !bangs",
     "c": "Tech",
-    "r": 713,
+    "r": 735,
     "u": "/bang?q=%s"
   },
   {
     "t": "bangs",
     "s": "Search all !bangs",
     "c": "Online Services",
-    "r": 637,
-    "u": "https://duckduckgo.com/bang?q=%s"
+    "r": 636,
+    "u": "https://duckduckgo.com/bangs?q=%s"
   },
   {
     "t": [
@@ -970,32 +906,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Bitbucket",
     "c": "Tech",
-    "r": 44,
+    "r": 21,
     "u": "https://bitbucket.org/repo/all/?name=%s"
   },
   {
     "t": "bbc",
     "s": "BBC.co.uk",
     "c": "News",
-    "r": 688,
+    "r": 724,
     "u": "https://www.bbc.co.uk/search/?q=%s"
-  },
-  {
-    "t": [
-      "bbci",
-      "iplayer"
-    ],
-    "s": "BBC iPlayer",
-    "c": "Entertainment",
-    "r": 23,
-    "u": "https://www.bbc.co.uk/iplayer/search?q=%s"
-  },
-  {
-    "t": "bbcnews",
-    "s": "BBC News",
-    "c": "News",
-    "r": 36,
-    "u": "https://www.bbc.co.uk/search/news/?q=%s"
   },
   {
     "t": [
@@ -1004,7 +923,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Basketball-Reference ",
     "c": "Research",
-    "r": 46,
+    "r": 45,
     "u": "https://www.basketball-reference.com/player_search.cgi?search=%s"
   },
   {
@@ -1014,7 +933,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Baseball Reference",
     "c": "Entertainment",
-    "r": 154,
+    "r": 360,
     "u": "https://www.baseball-reference.com/search/search.fcgi?hint=&search=%s"
   },
   {
@@ -1024,14 +943,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Bestbuy",
     "c": "Shopping",
-    "r": 153,
+    "r": 115,
     "u": "https://www.bestbuy.com/site/olspage.jsp?id=pcat17071&type=page&st=%s&sc=Global&cp=1&nrp=15&sp=&qp=&list=n&iht=y&usc=All+Categories&ks=960"
+  },
+  {
+    "t": "bcp",
+    "s": "Best Current Practices",
+    "c": "Tech",
+    "r": 23,
+    "u": "https://tools.ietf.org/html/bcp%s"
   },
   {
     "t": "bd",
     "s": "baidu",
     "c": "Online Services",
-    "r": 79,
+    "r": 100,
     "u": "https://www.baidu.com/s?wd=%s"
   },
   {
@@ -1041,22 +967,29 @@ export const topBangs: BangItem[] = [
     ],
     "s": "BDLP",
     "c": "Research",
-    "r": 246,
+    "r": 140,
     "u": "https://dblp.uni-trier.de/search?q=%s"
   },
   {
     "t": "beatport",
     "s": "Beatport",
     "c": "Multimedia",
-    "r": 68,
+    "r": 79,
     "u": "https://www.beatport.com/search?q=%s"
   },
   {
     "t": "beck",
     "s": "beck-online",
     "c": "Research",
-    "r": 69,
+    "r": 75,
     "u": "https://beck-online.beck.de/Search?words=%s"
+  },
+  {
+    "t": "behindthename",
+    "s": "Behind the Name",
+    "c": "Research",
+    "r": 37,
+    "u": "http://www.behindthename.com/name/%s"
   },
   {
     "t": [
@@ -1067,7 +1000,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "BibleGateway",
     "c": "Online Services",
-    "r": 177,
+    "r": 192,
     "u": "https://www.biblegateway.com/passage/?search=%s"
   },
   {
@@ -1077,21 +1010,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Board Game Geek",
     "c": "Entertainment",
-    "r": 2238,
+    "r": 2130,
     "u": "https://boardgamegeek.com/geeksearch.php?action=search&objecttype=boardgame&q=%s&B1=Go"
   },
   {
     "t": "bgp",
     "s": "Hurricane Electrics Internet Services",
     "c": "Tech",
-    "r": 167,
+    "r": 62,
     "u": "http://bgp.he.net/search?search%5Bsearch%5D=%s&commit=Search"
   },
   {
     "t": "bgw",
     "s": "BibleGateway",
     "c": "Research",
-    "r": 42,
+    "r": 81,
     "u": "http://www.biblegateway.com/keyword/?search=%s"
   },
   {
@@ -1101,7 +1034,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "B&H Photo Video",
     "c": "Shopping",
-    "r": 161,
+    "r": 128,
     "u": "https://www.bhphotovideo.com/c/search?Ntt=%s"
   },
   {
@@ -1113,22 +1046,36 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Bing Images",
     "c": "Online Services",
-    "r": 1685,
+    "r": 1632,
     "u": "https://www.bing.com/images/search?q=%s&go=&form=QBIL&qs=n"
   },
   {
     "t": "bible",
     "s": "BibleGateway",
     "c": "Research",
-    "r": 295,
+    "r": 247,
     "u": "http://www.biblegateway.com/keyword/?search=%s&searchtype=all"
   },
   {
     "t": "biblegateway",
     "s": "BibleGateway",
     "c": "Research",
-    "r": 21,
+    "r": 31,
     "u": "http://www.biblegateway.com/keyword/?search=%s&version1=47&searchtype=all"
+  },
+  {
+    "t": "biblio",
+    "s": "Biblio",
+    "c": "Shopping",
+    "r": 20,
+    "u": "https://biblio.com/search.php?keyisbn=%s"
+  },
+  {
+    "t": "bili",
+    "s": "bilibili",
+    "c": "Multimedia",
+    "r": 149,
+    "u": "http://www.bilibili.com/search?keyword=%s:"
   },
   {
     "t": [
@@ -1138,59 +1085,46 @@ export const topBangs: BangItem[] = [
     ],
     "s": "bilibili",
     "c": "Multimedia",
-    "r": 116,
+    "r": 73,
     "u": "https://search.bilibili.com/all?keyword=%s"
   },
   {
-    "t": "bili",
-    "s": "bilibili",
+    "t": [
+      "bitc",
+      "bitch",
+      "bitchute"
+    ],
+    "s": "BitChute",
     "c": "Multimedia",
-    "r": 99,
-    "u": "http://www.bilibili.com/search?keyword=%s:"
-  },
-  {
-    "t": "bin",
-    "s": "Beygingarlýsing íslensks nútímamáls",
-    "c": "Online Services",
-    "r": 21,
-    "u": "https://bin.arnastofnun.is/leit/?q=%s"
+    "r": 57,
+    "u": "https://www.bitchute.com/search/?q=%s&sort=date_created+desc"
   },
   {
     "t": "bkref",
     "s": "Basketball Reference",
     "c": "Entertainment",
-    "r": 31,
+    "r": 65,
     "u": "http://www.basketball-reference.com/search/search.fcgi?hint=%s&search=%s&pid=&idx="
   },
   {
     "t": "blb",
     "s": "Blue Letter Bible",
     "c": "Research",
-    "r": 54,
+    "r": 71,
     "u": "http://www.blb.org/search/preSearch.cfm?plugin=yes&Criteria=%s"
   },
   {
     "t": "blbl",
     "s": "哔哩哔哩弹幕网",
     "c": "Multimedia",
-    "r": 60,
+    "r": 70,
     "u": "http://www.bilibili.com/search?keyword=%s"
-  },
-  {
-    "t": [
-      "blmb",
-      "bloom"
-    ],
-    "s": "Bloomberg",
-    "c": "News",
-    "r": 31,
-    "u": "https://www.bloomberg.com/search?query=%s"
   },
   {
     "t": "bluray",
     "s": "Blu-ray.com",
     "c": "Entertainment",
-    "r": 105,
+    "r": 96,
     "u": "https://www.blu-ray.com/search/?quicksearch=1&quicksearch_country=all&quicksearch_keyword=%s&section=bluraymovies"
   },
   {
@@ -1201,8 +1135,18 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Bing Maps",
     "c": "Online Services",
-    "r": 106,
+    "r": 109,
     "u": "https://www.bing.com/maps/?q=%s&obox=1"
+  },
+  {
+    "t": [
+      "bms",
+      "bookmyshow"
+    ],
+    "s": "BookMY Show",
+    "c": "Entertainment",
+    "r": 22,
+    "u": "https://in.bookmyshow.com/search/results/?_s=0.2&search=%s"
   },
   {
     "t": [
@@ -1212,7 +1156,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Barnes & Noble",
     "c": "Shopping",
-    "r": 39,
+    "r": 31,
     "u": "https://www.barnesandnoble.com/s/%s"
   },
   {
@@ -1223,25 +1167,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Bandcamp",
     "c": "Multimedia",
-    "r": 543,
+    "r": 565,
     "u": "https://bandcamp.com/search?q=%s"
   },
   {
-    "t": [
-      "boi",
-      "isaac",
-      "rebirth"
-    ],
-    "s": "Binding of Isaac: Rebirth Wiki",
+    "t": "boardgamegeek",
+    "s": "BoardGameGeek",
     "c": "Entertainment",
-    "r": 70,
-    "u": "http://bindingofisaacrebirth.gamepedia.com/index.php?search=%s"
+    "r": 20,
+    "u": "https://boardgamegeek.com/geeksearch.php?action=search&objecttype=boardgame&q=%s"
   },
   {
     "t": "bol",
     "s": "bol.com",
     "c": "Shopping",
-    "r": 133,
+    "r": 166,
     "u": "https://www.bol.com/nl/s/?searchtext=%s"
   },
   {
@@ -1251,7 +1191,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "openSUSE Bugzilla",
     "c": "Tech",
-    "r": 104,
+    "r": 96,
     "u": "https://bugzilla.opensuse.org/buglist.cgi?quicksearch=%s"
   },
   {
@@ -1261,31 +1201,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "booking.com",
     "c": "Shopping",
-    "r": 50,
+    "r": 62,
     "u": "https://www.booking.com/searchresults.html?ss=%s&si=ai"
   },
   {
-    "t": [
-      "books",
-      "amzbks"
-    ],
-    "s": "Amazon Books",
+    "t": "booklive",
+    "s": "BookLive!",
     "c": "Shopping",
-    "r": 22,
-    "u": "https://www.amazon.com/s?k=%s&i=stripbooks"
+    "r": 27,
+    "u": "https://booklive.jp/search/keyword?keyword=%s"
   },
   {
     "t": "bostonglobe",
     "s": "Boston Globe",
     "c": "News",
-    "r": 40,
+    "r": 29,
     "u": "https://www.bostonglobe.com/queryResult/search?q=%s"
   },
   {
     "t": "bpa",
     "s": "Bulbapedia",
     "c": "Entertainment",
-    "r": 75,
+    "r": 31,
     "u": "http://bulbapedia.bulbagarden.net/wiki/%s"
   },
   {
@@ -1295,7 +1232,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Bulbapedia",
     "c": "Entertainment",
-    "r": 191,
+    "r": 129,
     "u": "http://bulbapedia.bulbagarden.net/w/index.php?title=Special:Search&search=%s&go=Go"
   },
   {
@@ -1305,43 +1242,48 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Baseball-Reference",
     "c": "Research",
-    "r": 88,
+    "r": 105,
     "u": "https://www.baseball-reference.com/pl/player_search.cgi?search=%s"
   },
   {
     "t": "brave",
     "s": "Brave Search",
     "c": "Online Services",
-    "r": 2970,
+    "r": 4502,
     "u": "https://search.brave.com/search?q=%s"
   },
   {
     "t": "brew",
     "s": "Homebrew",
     "c": "Tech",
-    "r": 139,
+    "r": 120,
     "u": "https://duckduckgo.com/?q=%s+site%3Aformulae.brew.sh"
   },
   {
-    "t": "bs",
-    "s": "Bing Shopping",
-    "c": "Shopping",
-    "r": 24,
-    "u": "https://www.bing.com/shop?q=%s"
+    "t": [
+      "brt",
+      "brit",
+      "ebrit",
+      "britannica"
+    ],
+    "s": "Britannica.com",
+    "c": "Research",
+    "r": 27,
+    "u": "https://www.britannica.com/search?query=%s"
+  },
+  {
+    "t": "bsi",
+    "s": "Business Insider",
+    "c": "News",
+    "r": 42,
+    "u": "https://www.businessinsider.com/s?q=%s"
   },
   {
     "t": "bt",
     "s": "Microsoft/Bing Translator",
     "c": "Online Services",
-    "r": 48,
+    "r": 50,
     "u": "https://www.bing.com/translator?text=%s"
-  },
-  {
-    "t": "btcm",
-    "s": "Bitcoinity Markets",
-    "c": "Tech",
-    "r": 38,
-    "u": "https://bitcoinity.org/markets/%s/USD"
   },
   {
     "t": [
@@ -1350,7 +1292,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Behind the Name",
     "c": "Research",
-    "r": 79,
+    "r": 50,
     "u": "https://www.behindthename.com/names/search.php?terms=%s&type="
   },
   {
@@ -1360,7 +1302,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Bulbapedia",
     "c": "Research",
-    "r": 1406,
+    "r": 1234,
     "u": "https://bulbapedia.bulbagarden.net/w/index.php?title=Special%3ASearch&search=%s"
   },
   {
@@ -1370,7 +1312,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Baka-Updates Manga",
     "c": "Entertainment",
-    "r": 79,
+    "r": 96,
     "u": "https://www.mangaupdates.com/search.html?search=%s"
   },
   {
@@ -1382,27 +1324,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Bing Videos",
     "c": "Online Services",
-    "r": 1201,
+    "r": 1124,
     "u": "https://www.bing.com/videos?q=%s"
   },
   {
     "t": "c",
     "s": "CNET",
     "c": "Tech",
-    "r": 235,
+    "r": 266,
     "u": "http://www.cnet.com/1770-5_1-0.html?query=%s"
-  },
-  {
-    "t": [
-      "c++",
-      "cxx",
-      "stl",
-      "rcpp"
-    ],
-    "s": "cplusplus.com",
-    "c": "Tech",
-    "r": 26,
-    "u": "https://www.cplusplus.com/search.do?q=%s"
   },
   {
     "t": [
@@ -1415,7 +1345,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Amazon.ca",
     "c": "Shopping",
-    "r": 741,
+    "r": 756,
     "u": "https://www.amazon.ca/s?k=%s"
   },
   {
@@ -1426,7 +1356,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Cache",
     "c": "Online Services",
-    "r": 278,
+    "r": 281,
     "u": "https://webcache.googleusercontent.com/search?q=cache:%s"
   },
   {
@@ -1438,73 +1368,64 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo Calculator",
     "c": "Online Services",
-    "r": 129,
+    "r": 60,
     "u": "https://duckduckgo.com/?q=%s&ia=calculator"
   },
   {
     "t": "cald",
     "s": "Cambridge Dictionary",
     "c": "Research",
-    "r": 137,
+    "r": 332,
     "u": "http://dictionary.cambridge.org/search/british/?source=duckduckgo&q=%s"
   },
   {
     "t": "calendar",
     "s": "Google Calendar",
     "c": "Online Services",
-    "r": 28,
+    "r": 23,
     "u": "https://www.google.com/calendar/b/0/render?q=%s"
   },
   {
     "t": "cambridge",
     "s": "Cambridge Dictionary",
     "c": "Research",
-    "r": 173,
+    "r": 223,
     "u": "http://dictionary.cambridge.org/dictionary/english/%s"
   },
   {
     "t": "camd",
     "s": "http://dictionary.cambridge.org",
     "c": "Research",
-    "r": 341,
+    "r": 240,
     "u": "https://dictionary.cambridge.org/search/american-english/direct/?q=%s"
+  },
+  {
+    "t": "camel",
+    "s": "CamelCamelCamel",
+    "c": "Shopping",
+    "r": 30,
+    "u": "http://camelcamelcamel.com/products?sq=%s"
   },
   {
     "t": "camtw",
     "s": "Cambridge Traditional Chinese",
     "c": "Translation",
-    "r": 50,
+    "r": 143,
     "u": "https://dictionary.cambridge.org/dictionary/english-chinese-traditional/%s"
   },
   {
     "t": "canto",
     "s": "CC-Canto - A Cantonese Dictionary",
     "c": "Translation",
-    "r": 67,
+    "r": 37,
     "u": "https://cantonese.org/search.php?q=%s"
   },
   {
     "t": "cantodict",
     "s": "CantoDict",
     "c": "Research",
-    "r": 111,
+    "r": 26,
     "u": "https://www.cantonese.sheik.co.uk/dictionary/search/?searchtype=1&text=%s"
-  },
-  {
-    "t": [
-      "cap",
-      "ccm",
-      "cmc",
-      "coin",
-      "ccap",
-      "cmcap",
-      "coinmc",
-      "coinmarketcap"
-    ],
-    "s": "CoinMarketCap",
-    "c": "News",
-    "r": 31,
-    "u": "https://coinmarketcap.com/search/?q=%s"
   },
   {
     "t": [
@@ -1513,7 +1434,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Cargo",
     "c": "Tech",
-    "r": 1884,
+    "r": 1560,
     "u": "https://crates.io/search?q=%s"
   },
   {
@@ -1524,7 +1445,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Institut d'Estudis Catalans",
     "c": "Research",
-    "r": 52,
+    "r": 36,
     "u": "https://dlc.iec.cat/results.asp?txtEntrada=%s"
   },
   {
@@ -1534,14 +1455,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "CrunchBase",
     "c": "Online Services",
-    "r": 27,
+    "r": 22,
     "u": "https://www.crunchbase.com/textsearch?q=%s"
   },
   {
     "t": "cbc",
     "s": "CBC News",
     "c": "News",
-    "r": 49,
+    "r": 36,
     "u": "https://www.cbc.ca/search?q=%s"
   },
   {
@@ -1551,7 +1472,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "CamelCamelCamel",
     "c": "Shopping",
-    "r": 177,
+    "r": 173,
     "u": "https://camelcamelcamel.com/search?sq=%s"
   },
   {
@@ -1561,28 +1482,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Collins Dictionary",
     "c": "Research",
-    "r": 99,
+    "r": 88,
     "u": "https://www.collinsdictionary.com/dictionary/english/%s?showCookiePolicy=true"
+  },
+  {
+    "t": "cde",
+    "s": "Computer Desktop Encyclopedia",
+    "c": "Research",
+    "r": 66,
+    "u": "https://lookup.computerlanguage.com/host_app/search?cid=C999999&term=%s&lookup.x=0&lookup.y=0"
   },
   {
     "t": "cdic",
     "s": "Cambridge Dictionary",
     "c": "Research",
-    "r": 43,
+    "r": 29,
     "u": "https://dictionary.cambridge.org/spellcheck/english/?q=%s"
   },
   {
     "t": "ceneo",
     "s": "Ceneo",
     "c": "Shopping",
-    "r": 92,
+    "r": 88,
     "u": "https://www.ceneo.pl/;szukaj-%s"
   },
   {
     "t": "cex",
     "s": "CeX",
     "c": "Shopping",
-    "r": 31,
+    "r": 38,
     "u": "https://uk.webuy.com/search/index.php?stext=%s"
   },
   {
@@ -1592,29 +1520,29 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Chrome Web Store Extensions",
     "c": "Online Services",
-    "r": 20,
+    "r": 29,
     "u": "https://chrome.google.com/webstore/search/%s?_category=extensions"
   },
   {
     "t": "checkhost",
     "s": "Check-host.net",
     "c": "Online Services",
-    "r": 46,
+    "r": 28,
     "u": "https://check-host.net/ip-info?host=%s"
+  },
+  {
+    "t": "chefkoch",
+    "s": "chefkoch.de",
+    "c": "Entertainment",
+    "r": 21,
+    "u": "https://www.chefkoch.de/suche.php?wo=2&suche=%s"
   },
   {
     "t": "chess",
     "s": "Chess.com",
     "c": "Entertainment",
-    "r": 52,
+    "r": 50,
     "u": "https://www.chess.com/topic/%s"
-  },
-  {
-    "t": "chief",
-    "s": "Chief Delphi",
-    "c": "Research",
-    "r": 28,
-    "u": "https://www.chiefdelphi.com/search?expanded=true&q=%s"
   },
   {
     "t": [
@@ -1624,7 +1552,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Chocolatey",
     "c": "Tech",
-    "r": 172,
+    "r": 122,
     "u": "https://chocolatey.org/packages?q=%s"
   },
   {
@@ -1634,8 +1562,18 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Chefkoch",
     "c": "Online Services",
-    "r": 33,
+    "r": 20,
     "u": "https://www.chefkoch.de/rs/s0/%s/Rezepte.html"
+  },
+  {
+    "t": [
+      "ck2",
+      "ckiiwiki"
+    ],
+    "s": "CK2Wiki",
+    "c": "Entertainment",
+    "r": 25,
+    "u": "https://ck2.paradoxwikis.com/index.php?search=%s"
   },
   {
     "t": [
@@ -1651,38 +1589,14 @@ export const topBangs: BangItem[] = [
     "t": "clhs",
     "s": "CommonLisp HyperSpec",
     "c": "Tech",
-    "r": 30,
+    "r": 34,
     "u": "http://www.lispworks.com/cgi-bin/search.cgi?q=%s&cmd=Search%21&t=-D--HB-"
-  },
-  {
-    "t": "clien",
-    "s": "Clien",
-    "c": "Tech",
-    "r": 23,
-    "u": "https://www.clien.net/service/search?q=%s"
-  },
-  {
-    "t": "clj",
-    "s": "ClojureDocs",
-    "c": "Tech",
-    "r": 62,
-    "u": "https://clojuredocs.org/search?q=%s"
-  },
-  {
-    "t": [
-      "clojure",
-      "clojuredocs"
-    ],
-    "s": "Clojure Docs",
-    "c": "Tech",
-    "r": 30,
-    "u": "https://clojuredocs.org/search?x=0&y=0&q=%s"
   },
   {
     "t": "cmake",
     "s": "CMake documentation",
     "c": "Tech",
-    "r": 43,
+    "r": 33,
     "u": "https://cmake.org/cmake/help/latest/search.html?q=%s&check_keywords=yes&area=default"
   },
   {
@@ -1692,49 +1606,52 @@ export const topBangs: BangItem[] = [
     ],
     "s": "CoinMarketCap",
     "c": "Online Services",
-    "r": 63,
+    "r": 71,
     "u": "https://coinmarketcap.com/currencies/%s"
   },
   {
     "t": "cnn",
     "s": "CNN",
     "c": "News",
-    "r": 219,
+    "r": 104,
     "u": "https://www.cnn.com/search/?q=%s"
-  },
-  {
-    "t": "code",
-    "s": "Search Code",
-    "c": "Online Services",
-    "r": 28,
-    "u": "http://www.searchco.de/?q=%s&cs=on"
   },
   {
     "t": "companieshouse",
     "s": "UK Companies House",
     "c": "Online Services",
-    "r": 23,
+    "r": 25,
     "u": "https://beta.companieshouse.gov.uk/search/companies?q=%s"
+  },
+  {
+    "t": [
+      "conda",
+      "anaconda"
+    ],
+    "s": "Anaconda Cloud",
+    "c": "Tech",
+    "r": 25,
+    "u": "https://anaconda.org/search?q=%s"
   },
   {
     "t": "conj",
     "s": "Le conjugueur",
     "c": "Online Services",
-    "r": 29,
+    "r": 26,
     "u": "https://leconjugueur.lefigaro.fr/conjugaison/verbe/%s"
   },
   {
     "t": "coppermind",
     "s": "The Coppermind",
     "c": "Entertainment",
-    "r": 52,
+    "r": 31,
     "u": "https://coppermind.net/wiki/Special:Search?search=%s"
   },
   {
     "t": "costco",
     "s": "Costco.com",
     "c": "Shopping",
-    "r": 141,
+    "r": 112,
     "u": "https://www.costco.com/CatalogSearch?storeId=10301&catalogId=10701&langId=-1&keyword=%s"
   },
   {
@@ -1754,7 +1671,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "MetaCPAN",
     "c": "Tech",
-    "r": 130,
+    "r": 129,
     "u": "https://metacpan.org/search?q=%s"
   },
   {
@@ -1767,42 +1684,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "cppreference.com",
     "c": "Tech",
-    "r": 1215,
+    "r": 1068,
     "u": "/?q=%s+site:cppreference.com"
   },
   {
     "t": "crate",
     "s": "crate.io",
     "c": "Tech",
-    "r": 40,
+    "r": 28,
     "u": "https://crate.io/docs/stable/search.html?check_keywords=yes&area=default&q=%s"
   },
   {
     "t": "cricbuzz",
     "s": "Cricbuzz",
     "c": "Entertainment",
-    "r": 369,
+    "r": 26,
     "u": "https://www.cricbuzz.com/search?q=%s"
   },
   {
-    "t": "cricinfo",
-    "s": "Cricinfo",
+    "t": "crs",
+    "s": "Crunchyroll",
     "c": "Entertainment",
-    "r": 180,
-    "u": "https://search.espncricinfo.com/ci/content/site/search.html?search=%s&gblsearch="
-  },
-  {
-    "t": "crt",
-    "s": "crt.sh",
-    "c": "Tech",
-    "r": 39,
-    "u": "https://crt.sh/?q=%s"
+    "r": 35,
+    "u": "https://www.crunchyroll.com/search?from=&q=%s"
   },
   {
     "t": "csfd",
     "s": "ČSFD",
     "c": "Multimedia",
-    "r": 152,
+    "r": 219,
     "u": "https://www.csfd.cz/hledat/?q=%s"
   },
   {
@@ -1812,7 +1722,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Common Sense Media",
     "c": "Entertainment",
-    "r": 76,
+    "r": 61,
     "u": "https://www.commonsensemedia.org/search/%s"
   },
   {
@@ -1822,7 +1732,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "CSS",
     "c": "Tech",
-    "r": 45,
+    "r": 52,
     "u": "https://developer.mozilla.org/en-US/search?q=%s&topic=css"
   },
   {
@@ -1832,15 +1742,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Canadian Tire",
     "c": "Shopping",
-    "r": 22,
+    "r": 29,
     "u": "https://www.canadiantire.ca/en/search-results.html?q=%s"
   },
   {
     "t": "ctan",
     "s": "CTAN.org",
     "c": "Tech",
-    "r": 111,
+    "r": 87,
     "u": "https://ctan.org/search/?phrase=%s&x=1&PORTAL=on&PKG=on&AUTHORS=on&TOPICS=on&max=16"
+  },
+  {
+    "t": "ctextd",
+    "s": "Chinese Text Project Dictionary",
+    "c": "Research",
+    "r": 23,
+    "u": "https://ctext.org/dictionary.pl?if=en&char=%s"
   },
   {
     "t": [
@@ -1851,14 +1768,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Can I use...",
     "c": "Tech",
-    "r": 129,
+    "r": 107,
     "u": "https://caniuse.com/#search=%s"
+  },
+  {
+    "t": "curseforge",
+    "s": "Curse Forge",
+    "c": "Tech",
+    "r": 23,
+    "u": "https://duckduckgo.com/?q=%s+site%3Acurseforge.com"
   },
   {
     "t": "cve",
     "s": "Common Vulnerabilities and Exposures (CVE)",
     "c": "Tech",
-    "r": 24,
+    "r": 26,
     "u": "https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=%s"
   },
   {
@@ -1872,7 +1796,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Chrome Web Store",
     "c": "Tech",
-    "r": 37,
+    "r": 67,
     "u": "https://chrome.google.com/webstore/search/%s"
   },
   {
@@ -1887,7 +1811,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "The Free Dictionary",
     "c": "Research",
-    "r": 2720,
+    "r": 2667,
     "u": "https://www.thefreedictionary.com/%s"
   },
   {
@@ -1898,8 +1822,19 @@ export const topBangs: BangItem[] = [
     ],
     "s": "D&D Beyond",
     "c": "Entertainment",
-    "r": 89,
+    "r": 67,
     "u": "https://www.dndbeyond.com/search?q=%s"
+  },
+  {
+    "t": [
+      "d2",
+      "light",
+      "lightgg"
+    ],
+    "s": "Light.gg",
+    "c": "Entertainment",
+    "r": 24,
+    "u": "https://www.light.gg/db/search/?q=%s"
   },
   {
     "t": [
@@ -1908,22 +1843,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DeviantArt",
     "c": "Multimedia",
-    "r": 465,
+    "r": 497,
     "u": "https://www.deviantart.com/browse/all/?section=&global=1&q=%s"
   },
   {
     "t": "daum",
     "s": "Daum",
     "c": "Online Services",
-    "r": 155,
+    "r": 132,
     "u": "https://search.daum.net/search?w=tot&q=%s"
-  },
-  {
-    "t": "dba",
-    "s": "Den Blå Avis",
-    "c": "Shopping",
-    "r": 23,
-    "u": "https://www.dba.dk/soeg/?soeg=%s"
   },
   {
     "t": [
@@ -1932,8 +1860,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Danbooru",
     "c": "Multimedia",
-    "r": 332,
+    "r": 335,
     "u": "https://danbooru.donmai.us/posts?tags=%s+rating:safe"
+  },
+  {
+    "t": "dbuff",
+    "s": "Dotabuff",
+    "c": "Entertainment",
+    "r": 88,
+    "u": "http://www.dotabuff.com/search?utf8=%E2%9C%93&q=%s"
   },
   {
     "t": [
@@ -1945,14 +1880,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "dict.cc",
     "c": "Online Services",
-    "r": 1815,
+    "r": 1512,
     "u": "https://www.dict.cc/?s=%s"
   },
   {
     "t": "dcinside",
     "s": "dcinside",
     "c": "Entertainment",
-    "r": 29,
+    "r": 31,
     "u": "https://search.dcinside.com/combine/q/%s"
   },
   {
@@ -1963,38 +1898,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DevDocs",
     "c": "Tech",
-    "r": 68,
+    "r": 52,
     "u": "https://devdocs.io/#q=%s"
-  },
-  {
-    "t": [
-      "dde",
-      "ddgde"
-    ],
-    "s": "Duckduckgo Germany",
-    "c": "Online Services",
-    "r": 37,
-    "u": "https://duckduckgo.com/?kl=de-de&q=%s"
   },
   {
     "t": "ddgf",
     "s": "DuckDuckgo France",
     "c": "Research",
-    "r": 138,
+    "r": 41,
     "u": "https://duckduckgo.com/?kl=fr-fr&q=%s"
-  },
-  {
-    "t": "ddgja",
-    "s": "DuckDuckGo in Japan",
-    "c": "Online Services",
-    "r": 45,
-    "u": "https://duckduckgo.com/?q=%s&kl=jp-jp&kp=-1"
   },
   {
     "t": "ddgm",
     "s": "DuckDuckGo Maps",
     "c": "Online Services",
-    "r": 88,
+    "r": 83,
     "u": "https://duckduckgo.com/?q=%s&iaxm=maps"
   },
   {
@@ -2004,14 +1922,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Reddit search (via DuckDuckGo)",
     "c": "Research",
-    "r": 456,
+    "r": 513,
     "u": "https://duckduckgo.com/?q=site:reddit.com+%s"
   },
   {
     "t": "ddgv",
     "s": "DuckDuckGo Video Search",
     "c": "Multimedia",
-    "r": 37,
+    "r": 32,
     "u": "https://duckduckgo.com/?q=%s&iar=videos&iax=videos&ia=videos"
   },
   {
@@ -2031,7 +1949,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo Images",
     "c": "Online Services",
-    "r": 691,
+    "r": 837,
     "u": "https://duckduckgo.com/?q=%s&iax=images&ia=images"
   },
   {
@@ -2042,14 +1960,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Den Danske Ordbog",
     "c": "Research",
-    "r": 125,
+    "r": 88,
     "u": "https://ordnet.dk/ddo/ordbog?query=%s"
   },
   {
     "t": "ddt",
     "s": "DuckDuckGo Tor url",
     "c": "Tech",
-    "r": 41,
+    "r": 43,
     "u": "https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/?q=%s"
   },
   {
@@ -2062,15 +1980,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "BEOLINGUS",
     "c": "Online Services",
-    "r": 45,
+    "r": 34,
     "u": "https://dict.tu-chemnitz.de/dings.cgi?query=%s"
-  },
-  {
-    "t": "dealabs",
-    "s": "Dealabs",
-    "c": "Shopping",
-    "r": 30,
-    "u": "https://www.dealabs.com/search/?q=%s"
   },
   {
     "t": [
@@ -2084,92 +1995,61 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Debian Packages",
     "c": "Online Services",
-    "r": 436,
+    "r": 566,
     "u": "https://packages.debian.org/search?keywords=%s"
   },
   {
     "t": "debian",
     "s": "Debian",
     "c": "Tech",
-    "r": 32,
-    "u": "https://search.debian.org/cgi-bin/omega?DB=en&P=%s"
-  },
-  {
-    "t": "debwiki",
-    "s": "debian.org",
-    "c": "Tech",
     "r": 25,
-    "u": "https://wiki.debian.org/FrontPage?action=fullsearch&context=180&value=%s&titlesearch=Titles"
-  },
-  {
-    "t": "deeplru",
-    "s": "DeepL Translator (RU)",
-    "c": "Translation",
-    "r": 22,
-    "u": "https://www.deepl.com/ru/translator#en/ru/%s"
-  },
-  {
-    "t": "denl",
-    "s": "Dict.cc Deutsch-Niederländisch",
-    "c": "Online Services",
-    "r": 27,
-    "u": "https://denl.dict.cc/?s=%s"
-  },
-  {
-    "t": "depop",
-    "s": "Depop",
-    "c": "Shopping",
-    "r": 73,
-    "u": "https://www.depop.com/search/?q=%s"
+    "u": "https://search.debian.org/cgi-bin/omega?DB=en&P=%s"
   },
   {
     "t": "dewiki",
     "s": "de.wikipedia.org",
     "c": "Research",
-    "r": 69,
+    "r": 94,
     "u": "http://de.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": "dexonline",
     "s": "Dexonline",
     "c": "Research",
-    "r": 55,
+    "r": 32,
     "u": "https://dexonline.ro/definitie/%s"
   },
   {
-    "t": "dg",
-    "s": "Desiring God",
+    "t": [
+      "dfw",
+      "dorf",
+      "dfwiki"
+    ],
+    "s": "DwarfFortress Wiki",
     "c": "Entertainment",
-    "r": 37,
-    "u": "http://www.desiringgod.org/search/results?utf8=%E2%9C%93&search_source=navbar&q=%s#gsc.tab=0&gsc.q=%s&gsc.page=1"
+    "r": 20,
+    "u": "http://dwarffortresswiki.org/index.php?title=Special%3ASearch&search=%s&go=Go"
   },
   {
     "t": "dggi",
     "s": "DuckDuckGo Images",
     "c": "Multimedia",
-    "r": 47,
+    "r": 61,
     "u": "https://duckduckgo.com/?q=%s&ia=images"
   },
   {
     "t": "dgi",
     "s": "DuckDuckGo Images",
     "c": "Online Services",
-    "r": 194,
+    "r": 172,
     "u": "https://duckduckgo.com/?q=%s&iar=images&iax=images&ia=images"
   },
   {
     "t": "dh",
     "s": "Docker Hub",
     "c": "Tech",
-    "r": 486,
+    "r": 321,
     "u": "https://hub.docker.com/search/?q=%s&page=1&isAutomated=0&isOfficial=0&starCount=0&pullCount=0"
-  },
-  {
-    "t": "dhlde",
-    "s": "DHL German",
-    "c": "Online Services",
-    "r": 25,
-    "u": "https://nolp.dhl.de/nextt-online-public/set_identcodes.do?lang=de&idc=%s&rfn=&extendedSearch=true"
   },
   {
     "t": [
@@ -2179,7 +2059,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "collinsdictionary",
     "c": "Online Services",
-    "r": 250,
+    "r": 315,
     "u": "https://www.dictionary.com/browse/%s"
   },
   {
@@ -2191,74 +2071,74 @@ export const topBangs: BangItem[] = [
     ],
     "s": "collinsdictionary",
     "c": "Online Services",
-    "r": 87,
+    "r": 41,
     "u": "https://www.collinsdictionary.com/dictionary/english/%s"
+  },
+  {
+    "t": "dicpixiv",
+    "s": "Pixiv Dictionary",
+    "c": "Multimedia",
+    "r": 36,
+    "u": "https://dic.pixiv.net/a/%s"
+  },
+  {
+    "t": [
+      "dicpt",
+      "infopedia"
+    ],
+    "s": "Dicionário Infopédia da Língua Portuguesa",
+    "c": "Research",
+    "r": 20,
+    "u": "https://www.infopedia.pt/dicionarios/lingua-portuguesa/%s"
   },
   {
     "t": "dict",
     "s": "Dict.org",
     "c": "Research",
-    "r": 184,
+    "r": 181,
     "u": "https://www.dict.org/bin/Dict?Form=Dict2&Database=*&Query=%s"
-  },
-  {
-    "t": "die",
-    "s": "Linux.die.net man pages",
-    "c": "Tech",
-    "r": 67,
-    "u": "http://www.die.net/search/?q=%s&sa=Search&ie=ISO-8859-1&cx=partner-pub-5823754184406795%3A54htp1rtx5u&cof=FORID%3A9"
   },
   {
     "t": "digikey",
     "s": "Digi-Key",
     "c": "Shopping",
-    "r": 84,
+    "r": 47,
     "u": "https://www.digikey.com/product-search/en?x=17&y=13&lang=en&site=us&KeyWords=%s"
   },
   {
     "t": "digitec",
     "s": "Digitec",
     "c": "Shopping",
-    "r": 29,
+    "r": 50,
     "u": "https://www.digitec.ch/Search?q=%s"
   },
   {
     "t": "diki",
     "s": "diki.pl",
     "c": "Research",
-    "r": 376,
+    "r": 417,
     "u": "https://www.diki.pl/slownik-angielskiego/?q=%s"
   },
   {
     "t": "dis",
     "s": "http://discogs.com/",
     "c": "Entertainment",
-    "r": 247,
+    "r": 377,
     "u": "https://www.discogs.com/search/?q=%s&type=all"
   },
   {
     "t": "discogs",
     "s": "Discogs",
     "c": "Multimedia",
-    "r": 1537,
+    "r": 1491,
     "u": "http://www.discogs.com/search?q=%s&btn=&type=all"
   },
   {
     "t": "discord",
     "s": "Discord Invite",
     "c": "Online Services",
-    "r": 845,
-    "u": "https://discordapp.com/invite/%s"
-  },
-  {
-    "t": [
-      "dit",
-      "demauro"
-    ],
-    "s": "Dizionario Italiano De Mauro",
-    "c": "Research",
-    "r": 23,
-    "u": "https://dizionario.internazionale.it/parola/%s"
+    "r": 495,
+    "u": "https://discord.com/invite/%s"
   },
   {
     "t": [
@@ -2267,19 +2147,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Django Docs",
     "c": "Tech",
-    "r": 74,
+    "r": 34,
     "u": "https://docs.djangoproject.com/search/?q=%s"
   },
   {
     "t": [
       "dk",
+      "dh",
+      "dhub",
       "docker",
-      "dkstore"
+      "dkstore",
+      "dockerhub"
     ],
     "s": "docker hub",
     "c": "Tech",
-    "r": 610,
-    "u": "https://store.docker.com/search?q=%s"
+    "r": 520,
+    "u": "https://hub.docker.com/search?q=%s"
   },
   {
     "t": [
@@ -2288,8 +2171,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Diccionario de la lengua española, 23.ª Edición, RAE",
     "c": "Research",
-    "r": 1363,
+    "r": 1629,
     "u": "https://dle.rae.es/?w=%s"
+  },
+  {
+    "t": "dlo",
+    "s": "dict.leo.org",
+    "c": "Research",
+    "r": 20,
+    "u": "https://dict.leo.org/german-english/%s"
   },
   {
     "t": [
@@ -2298,7 +2188,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Priberam",
     "c": "Research",
-    "r": 145,
+    "r": 72,
     "u": "https://www.priberam.pt/dlpo/%s"
   },
   {
@@ -2308,7 +2198,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Dailymotion",
     "c": "Multimedia",
-    "r": 29,
+    "r": 21,
     "u": "https://www.dailymotion.com/search/%s"
   },
   {
@@ -2318,15 +2208,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Debian Manpages",
     "c": "Tech",
-    "r": 61,
+    "r": 92,
     "u": "https://dyn.manpages.debian.org/jump?q=%s"
-  },
-  {
-    "t": "dns",
-    "s": "MXToolbox",
-    "c": "Online Services",
-    "r": 24,
-    "u": "http://mxtoolbox.com/SuperTool.aspx?action=a%3a%s&run=toolpage"
   },
   {
     "t": [
@@ -2335,28 +2218,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Danawa",
     "c": "Shopping",
-    "r": 28,
+    "r": 25,
     "u": "https://search.danawa.com/dsearch.php?query=%s"
-  },
-  {
-    "t": "dnw",
-    "s": "Danawa",
-    "c": "Shopping",
-    "r": 26,
-    "u": "http://search.danawa.com/dsearch.php?k1=%s"
-  },
-  {
-    "t": "doc",
-    "s": "DoctorOfCredit",
-    "c": "Research",
-    "r": 30,
-    "u": "https://www.doctorofcredit.com/?s=%s"
   },
   {
     "t": "dockerhub",
     "s": "Docker Hub",
     "c": "Tech",
-    "r": 213,
+    "r": 156,
     "u": "https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=%s&starCount=0"
   },
   {
@@ -2376,36 +2245,29 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Docs.rs",
     "c": "Tech",
-    "r": 642,
+    "r": 549,
     "u": "https://docs.rs/releases/search?query=%s"
   },
   {
     "t": "doi",
     "s": "Digital Object Identifier",
     "c": "Research",
-    "r": 200,
+    "r": 159,
     "u": "https://doi.org/%s"
   },
   {
-    "t": "domainr",
-    "s": "Domainr",
-    "c": "Tech",
-    "r": 56,
-    "u": "https://domainr.com/?q=%s"
+    "t": "domw",
+    "s": "Dominion Strategy Wiki",
+    "c": "Entertainment",
+    "r": 27,
+    "u": "http://wiki.dominionstrategy.com/index.php?search=%s&go=Go&title=Special%3ASearch"
   },
   {
     "t": "doom",
     "s": "Doom Wiki",
     "c": "Entertainment",
-    "r": 90,
+    "r": 52,
     "u": "https://doomwiki.org/wiki/Special:Search?search=%s"
-  },
-  {
-    "t": "dotnet",
-    "s": "Microsoft Docs",
-    "c": "Tech",
-    "r": 27,
-    "u": "https://learn.microsoft.com/en-us/search/?terms=%s&products=%2Fdevrel%2F7696cda6-0510-47f6-8302-71bb5d2e28cf"
   },
   {
     "t": [
@@ -2435,7 +2297,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Derpibooru",
     "c": "Multimedia",
-    "r": 62,
+    "r": 55,
     "u": "https://derpibooru.org/search?q=%s"
   },
   {
@@ -2445,7 +2307,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DeepL Translator",
     "c": "Translation",
-    "r": 2904,
+    "r": 1859,
     "u": "https://www.deepl.com/translator#xx/en/%s"
   },
   {
@@ -2455,24 +2317,26 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Dicio",
     "c": "Research",
-    "r": 129,
+    "r": 91,
     "u": "https://www.dicio.com.br/pesquisa.php?q=%s"
   },
   {
     "t": "drae",
     "s": "Diccionario de la Lengua Española",
     "c": "Online Services",
-    "r": 114,
+    "r": 107,
     "u": "https://dle.rae.es/srv/fetch?w=%s&m=30"
   },
   {
     "t": [
       "drive",
+      "гдиск",
+      "драйв",
       "gdrive"
     ],
     "s": "Google Drive",
     "c": "Online Services",
-    "r": 1664,
+    "r": 1407,
     "u": "https://drive.google.com/drive/search?q=%s"
   },
   {
@@ -2482,7 +2346,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Docs.rs - Documentation for Rust packages",
     "c": "Tech",
-    "r": 905,
+    "r": 659,
     "u": "https://docs.rs/%s"
   },
   {
@@ -2492,33 +2356,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Debian Packages",
     "c": "Tech",
-    "r": 34,
+    "r": 66,
     "u": "https://tracker.debian.org/pkg/%s"
   },
   {
-    "t": "dtrpg",
-    "s": "DriveThruRPG",
-    "c": "Entertainment",
-    "r": 33,
-    "u": "https://www.drivethrurpg.com/browse.php?keywords=%s"
+    "t": "dub",
+    "s": "Dub Package Registry",
+    "c": "Tech",
+    "r": 21,
+    "u": "https://code.dlang.org/search?q=%s"
   },
   {
     "t": "duden",
     "s": "Duden",
     "c": "Multimedia",
-    "r": 586,
+    "r": 455,
     "u": "https://www.duden.de/suchen/dudenonline/%s"
-  },
-  {
-    "t": [
-      "duff",
-      "dbuff",
-      "dotabuff"
-    ],
-    "s": "Dotabuff",
-    "c": "Entertainment",
-    "r": 22,
-    "u": "https://www.dotabuff.com/search?q=%s"
   },
   {
     "t": [
@@ -2527,14 +2380,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Dejure",
     "c": "Research",
-    "r": 74,
+    "r": 49,
     "u": "https://dejure.org/cgi-bin/suche?Suchenach=%s"
+  },
+  {
+    "t": "dwarf",
+    "s": "dwarf fortress wiki",
+    "c": "Entertainment",
+    "r": 28,
+    "u": "http://dwarffortresswiki.org/index.php?search=%s"
   },
   {
     "t": "dwds",
     "s": "DWDS",
     "c": "Research",
-    "r": 125,
+    "r": 240,
     "u": "https://www.dwds.de/?qu=%s"
   },
   {
@@ -2545,14 +2405,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Dictionary.com",
     "c": "Research",
-    "r": 25,
+    "r": 29,
     "u": "https://www.dictionary.com/browse/%s?s=ts"
   },
   {
     "t": "dyn",
     "s": "Dynasty Reader",
     "c": "Entertainment",
-    "r": 29,
+    "r": 37,
     "u": "https://dynasty-scans.com/search?q=%s"
   },
   {
@@ -2562,7 +2422,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Deezer",
     "c": "Entertainment",
-    "r": 52,
+    "r": 82,
     "u": "https://www.deezer.com/search/%s"
   },
   {
@@ -2573,14 +2433,17 @@ export const topBangs: BangItem[] = [
     ],
     "s": "eBay",
     "c": "Shopping",
-    "r": 7555,
+    "r": 7595,
     "u": "https://www.ebay.com/sch/items/?_nkw=%s"
   },
   {
-    "t": "earth",
+    "t": [
+      "earth",
+      "земля"
+    ],
     "s": "Google Earth",
     "c": "Online Services",
-    "r": 227,
+    "r": 251,
     "u": "https://earth.google.com/web/search/%s"
   },
   {
@@ -2591,7 +2454,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "ebay.com.au",
     "c": "Shopping",
-    "r": 98,
+    "r": 79,
     "u": "https://www.ebay.com.au/sch/items/?_nkw=%s"
   },
   {
@@ -2602,7 +2465,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Ecosia",
     "c": "Online Services",
-    "r": 252,
+    "r": 197,
     "u": "https://www.ecosia.org/search?q=%s"
   },
   {
@@ -2613,7 +2476,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "ebay.ca",
     "c": "Shopping",
-    "r": 72,
+    "r": 94,
     "u": "https://www.ebay.ca/sch/items/?_nkw=%s"
   },
   {
@@ -2624,14 +2487,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "ebay.de",
     "c": "Shopping",
-    "r": 728,
+    "r": 706,
     "u": "https://www.ebay.de/sch/items/?_nkw=%s"
   },
   {
     "t": "edhrec",
     "s": "EDHREC",
     "c": "Entertainment",
-    "r": 31,
+    "r": 36,
     "u": "https://edhrec.com/cards/%s"
   },
   {
@@ -2642,22 +2505,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "ebay.fr",
     "c": "Shopping",
-    "r": 44,
+    "r": 54,
     "u": "https://www.ebay.fr/sch/items/?_nkw=%s"
-  },
-  {
-    "t": "eggtimer",
-    "s": "Egg Timer",
-    "c": "Online Services",
-    "r": 24,
-    "u": "https://e.ggtimer.com/%s"
-  },
-  {
-    "t": "egs",
-    "s": "Epic Games Store",
-    "c": "Entertainment",
-    "r": 26,
-    "u": "https://www.epicgames.com/store/en-US/store-search?q=%s"
   },
   {
     "t": [
@@ -2667,14 +2516,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "ebay.it",
     "c": "Shopping",
-    "r": 61,
+    "r": 56,
     "u": "https://www.ebay.it/sch/items/?_nkw=%s"
   },
   {
     "t": "ek",
     "s": "Elektronik-Kompendium",
     "c": "Tech",
-    "r": 78,
+    "r": 157,
     "u": "http://www.elektronik-kompendium.de/service/suchen/index.htm?domains=www.elektronik-kompendium.de&sitesearch=www.elektronik-kompendium.de&q=%s&sa=Suchen&client=pub-7453653573550802&forid=1&channel=3122011476&ie=ISO-8859-1&oe=ISO-8859-1&flav=0000&sig=XvZoofyEi29r3eL9&cof=GALT%3A%23008000%3BGL%3A1%3BDIV%3A%23FFFFFF%3BVLC%3A663399%3BAH%3Acenter%3BBGC%3AFFFFFF%3BLBGC%3A336699%3BALC%3A0000FF%3BLC%3A0000FF%3BT%3A000000%3BGFNT%3A0000FF%3BGIMP%3A0000FF%3BFORID%3A11&hl=de"
   },
   {
@@ -2684,7 +2533,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Ebay Kleinanzeigen",
     "c": "Shopping",
-    "r": 199,
+    "r": 32,
     "u": "https://www.ebay-kleinanzeigen.de/s-%s/k0"
   },
   {
@@ -2696,29 +2545,50 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Ekşi Sözlük",
     "c": "News",
-    "r": 966,
+    "r": 822,
     "u": "https://eksisozluk.com/?q=%s"
+  },
+  {
+    "t": "eliteprospects",
+    "s": "Elite Prospects",
+    "c": "Entertainment",
+    "r": 46,
+    "u": "https://www.eliteprospects.com/search/team?q=%s"
   },
   {
     "t": "elixir",
     "s": "Elixir Documentation",
     "c": "Tech",
-    "r": 48,
+    "r": 28,
     "u": "https://hexdocs.pm/elixir/search.html?q=%s"
-  },
-  {
-    "t": "emag",
-    "s": "emag.ro",
-    "c": "Shopping",
-    "r": 27,
-    "u": "https://www.emag.ro/search/%s"
   },
   {
     "t": "emoji",
     "s": "emojipedia",
     "c": "Online Services",
-    "r": 208,
+    "r": 141,
     "u": "https://emojipedia.org/search/?q=%s"
+  },
+  {
+    "t": "empik",
+    "s": "Empik",
+    "c": "Shopping",
+    "r": 28,
+    "u": "https://www.empik.com/szukaj/produkt?q=%s"
+  },
+  {
+    "t": "emu",
+    "s": "Emulation General Wiki",
+    "c": "Entertainment",
+    "r": 25,
+    "u": "https://emulation.gametechwiki.com/index.php?search=%s"
+  },
+  {
+    "t": "enbn",
+    "s": "English to Bangali Dictionary",
+    "c": "Translation",
+    "r": 27,
+    "u": "https://www.english-bangla.com/dictionary/%s"
   },
   {
     "t": [
@@ -2727,21 +2597,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Translator",
     "c": "Research",
-    "r": 65,
+    "r": 57,
     "u": "https://translate.google.com/#en/pt/%s"
   },
   {
     "t": "ende",
     "s": "Google Translate",
     "c": "Online Services",
-    "r": 27,
+    "r": 29,
     "u": "https://translate.google.com/#en/de/%s"
   },
   {
     "t": "endic",
     "s": "endic.naver.com",
     "c": "Research",
-    "r": 53,
+    "r": 56,
     "u": "https://endic.naver.com/search.nhn?sLn=en&isOnlyViewEE=N&query=%s"
   },
   {
@@ -2751,7 +2621,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google translate en-es",
     "c": "Online Services",
-    "r": 114,
+    "r": 100,
     "u": "https://translate.google.com/#en/es/%s"
   },
   {
@@ -2772,7 +2642,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Translate",
     "c": "Research",
-    "r": 74,
+    "r": 79,
     "u": "https://translate.google.com/#en/ru/%s"
   },
   {
@@ -2786,49 +2656,56 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Online Etymology Dictionary",
     "c": "Research",
-    "r": 284,
+    "r": 433,
     "u": "https://www.etymonline.com/search?q=%s"
   },
   {
-    "t": "epfl",
-    "s": "EPFL",
+    "t": "eow",
+    "s": "英辞郎 on the WEB Pro",
     "c": "Research",
-    "r": 36,
-    "u": "https://search.epfl.ch/web.action?q=%s"
+    "r": 29,
+    "u": "https://eowp.alc.co.jp/search?q=%s"
   },
   {
     "t": "epic",
     "s": "Epic Games",
     "c": "Entertainment",
-    "r": 40,
+    "r": 36,
     "u": "https://www.epicgames.com/bing-search?keyword=%s"
+  },
+  {
+    "t": "equipboard",
+    "s": "Equipboard",
+    "c": "Multimedia",
+    "r": 29,
+    "u": "https://equipboard.com/search?search_term=%s"
   },
   {
     "t": "esen",
     "s": "Google translate es-en",
     "c": "Online Services",
-    "r": 49,
+    "r": 30,
     "u": "https://translate.google.com/#es/en/%s"
   },
   {
     "t": "espn",
     "s": "ESPN.com",
     "c": "Entertainment",
-    "r": 200,
+    "r": 178,
     "u": "https://www.espn.com/search/results?q=%s"
   },
   {
     "t": "esv",
     "s": "ESV Bible",
     "c": "Multimedia",
-    "r": 59,
-    "u": "https://www.esvbible.org/search/?q=%s"
+    "r": 69,
+    "u": "http://www.esvbible.org/search/?q=%s"
   },
   {
     "t": "et",
     "s": "El Tiempo",
     "c": "News",
-    "r": 37,
+    "r": 21,
     "u": "https://www.eltiempo.es/buscar?q=%s"
   },
   {
@@ -2838,60 +2715,64 @@ export const topBangs: BangItem[] = [
     ],
     "s": "etherscan",
     "c": "Tech",
-    "r": 41,
+    "r": 37,
     "u": "https://etherscan.io/search?q=%s"
-  },
-  {
-    "t": "etools",
-    "s": "eTools",
-    "c": "Online Services",
-    "r": 22,
-    "u": "https://www.etools.ch/searchSubmit.do?query=%s"
   },
   {
     "t": "etsy",
     "s": "Etsy",
     "c": "Shopping",
-    "r": 316,
+    "r": 350,
     "u": "https://www.etsy.com/search?q=%s"
   },
   {
     "t": "ety",
     "s": "Online Etymology Dictionary",
     "c": "Research",
-    "r": 150,
+    "r": 116,
     "u": "http://www.etymonline.com/index.php?allowed_in_frame=0&search=%s&searchmode=none"
   },
   {
     "t": "etymology",
     "s": "EtymOnline.com",
     "c": "Research",
-    "r": 36,
+    "r": 42,
     "u": "http://www.etymonline.com/index.php?search=%s&searchmode=none"
+  },
+  {
+    "t": [
+      "eu4",
+      "eu4wiki"
+    ],
+    "s": "EU4 Wiki",
+    "c": "Entertainment",
+    "r": 80,
+    "u": "https://eu4.paradoxwikis.com/index.php?search=%s"
   },
   {
     "t": [
       "euk",
       "ebuk",
+      "e.uk",
       "ebayuk"
     ],
     "s": "ebay.co.uk",
     "c": "Shopping",
-    "r": 950,
-    "u": "https://www.ebay.co.uk/sch/items/?_nkw=%s"
+    "r": 1024,
+    "u": "https://www.ebay.co.uk/sch/i.html?_nkw=%s"
   },
   {
     "t": "exkcd",
     "s": "Explain xkcd",
     "c": "Entertainment",
-    "r": 46,
+    "r": 104,
     "u": "http://www.explainxkcd.com/wiki/index.php?search=%s&title=Special%3ASearch"
   },
   {
     "t": "explainxkcd",
     "s": "explain xkcd",
     "c": "Entertainment",
-    "r": 32,
+    "r": 26,
     "u": "https://www.explainxkcd.com/wiki/index.php?search=%s"
   },
   {
@@ -2901,7 +2782,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Flickr",
     "c": "Online Services",
-    "r": 712,
+    "r": 769,
     "u": "https://www.flickr.com/search/?q=%s"
   },
   {
@@ -2911,7 +2792,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "FilmAffinity",
     "c": "Entertainment",
-    "r": 398,
+    "r": 371,
     "u": "https://www.filmaffinity.com/es/search.php?stext=%s&stype=all"
   },
   {
@@ -2924,31 +2805,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Firefox Addons",
     "c": "Tech",
-    "r": 127,
+    "r": 97,
     "u": "https://addons.mozilla.org/en-US/firefox/search/?q=%s"
   },
   {
-    "t": "farnell",
-    "s": "Farnell (UK)",
-    "c": "Tech",
-    "r": 25,
-    "u": "https://uk.farnell.com/webapp/wcs/stores/servlet/Search?&st=%s"
-  },
-  {
-    "t": [
-      "fatv",
-      "fanart"
-    ],
-    "s": "Fanart.tv",
-    "c": "Multimedia",
-    "r": 27,
-    "u": "https://fanart.tv/?sect=all&s=%s"
+    "t": "fandom",
+    "s": "Fandom",
+    "c": "Entertainment",
+    "r": 29,
+    "u": "https://www.fandom.com/?s=%s"
   },
   {
     "t": "fauser",
     "s": "FurAffinity User",
     "c": "Multimedia",
-    "r": 49,
+    "r": 34,
     "u": "https://furaffinity.net/user/%s"
   },
   {
@@ -2958,8 +2829,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "FlightAware",
     "c": "Online Services",
-    "r": 41,
+    "r": 52,
     "u": "https://flightaware.com/live/flight/%s"
+  },
+  {
+    "t": "fb",
+    "s": "Facebook",
+    "c": "Online Services",
+    "r": 4389,
+    "u": "https://www.facebook.com/search.php/?q=%s"
   },
   {
     "t": [
@@ -2969,28 +2847,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Facebook",
     "c": "Online Services",
-    "r": 7626,
+    "r": 63,
     "u": "https://www.facebook.com/s.php?q=%s"
-  },
-  {
-    "t": "fb",
-    "s": "Facebook",
-    "c": "Online Services",
-    "r": 3733,
-    "u": "https://www.facebook.com/search.php/?q=%s"
   },
   {
     "t": "fdroid",
     "s": "F-Droid search",
     "c": "Tech",
-    "r": 159,
+    "r": 136,
     "u": "https://search.f-droid.org/?q=%s"
   },
   {
     "t": "fedex",
     "s": "FedEx",
     "c": "Online Services",
-    "r": 170,
+    "r": 155,
     "u": "https://www.fedex.com/fedextrack/?trknbr=%s"
   },
   {
@@ -3001,7 +2872,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "wikiFeet",
     "c": "Multimedia",
-    "r": 37,
+    "r": 35,
     "u": "https://www.wikifeet.com/search/%s"
   },
   {
@@ -3015,7 +2886,7 @@ export const topBangs: BangItem[] = [
     "t": "ffxiv",
     "s": "Final Fantasy XIV A Realm Reborn Wiki",
     "c": "Entertainment",
-    "r": 188,
+    "r": 243,
     "u": "https://ffxiv.consolegameswiki.com/mediawiki/index.php?search=%s"
   },
   {
@@ -3025,35 +2896,46 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Fangraphs",
     "c": "Entertainment",
-    "r": 157,
-    "u": "https://www.fangraphs.com/players.aspx?lastname=%s"
-  },
-  {
-    "t": "fileinfo",
-    "s": "File info",
-    "c": "Tech",
-    "r": 26,
-    "u": "https://fileinfo.com/extension/%s"
+    "r": 184,
+    "u": "http://www.fangraphs.com/players.aspx?lastname=%s"
   },
   {
     "t": "film",
     "s": "filmaffinity",
     "c": "Multimedia",
-    "r": 71,
+    "r": 45,
     "u": "https://www.filmaffinity.com/es/search.php?stext=%s"
+  },
+  {
+    "t": [
+      "fim",
+      "fimfic",
+      "fimfiction"
+    ],
+    "s": "FimFiction.net",
+    "c": "Entertainment",
+    "r": 20,
+    "u": "https://www.fimfiction.net/stories?q=%s"
+  },
+  {
+    "t": "findchips",
+    "s": "FindChips",
+    "c": "Tech",
+    "r": 22,
+    "u": "https://www.findchips.com/avail?part=%s"
   },
   {
     "t": "firefox",
     "s": "Firefox Add-ons",
     "c": "Tech",
-    "r": 113,
+    "r": 94,
     "u": "https://addons.mozilla.org/en-US/firefox/search/?q=%s&cat=all"
   },
   {
     "t": "fj",
     "s": "Funnyjunk",
     "c": "Entertainment",
-    "r": 118,
+    "r": 96,
     "u": "https://funnyjunk.com/search/?q=%s"
   },
   {
@@ -3064,25 +2946,27 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Flipkart",
     "c": "Shopping",
-    "r": 122,
+    "r": 119,
     "u": "https://www.flipkart.com/search?q=%s"
   },
   {
     "t": [
       "fl",
+      "фл",
+      "гмп",
       "gluck",
       "lucky"
     ],
     "s": "Google Feeling Lucky",
     "c": "Online Services",
-    "r": 53,
+    "r": 117,
     "u": "https://www.google.com/search?btnI&q=%s"
   },
   {
     "t": "flashback",
     "s": "Flashback",
     "c": "Online Services",
-    "r": 21,
+    "r": 24,
     "u": "https://www.flashback.org/sok/%s"
   },
   {
@@ -3093,15 +2977,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Flatpak",
     "c": "Online Services",
-    "r": 303,
+    "r": 277,
     "u": "https://flathub.org/apps/search/%s"
-  },
-  {
-    "t": "fly",
-    "s": "FlyBase",
-    "c": "Research",
-    "r": 44,
-    "u": "https://flybase.org/search/%s"
   },
   {
     "t": [
@@ -3111,29 +2988,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "FreeBSD",
     "c": "Tech",
-    "r": 39,
+    "r": 30,
     "u": "https://www.freebsd.org/cgi/man.cgi?query=%s"
   },
   {
     "t": "fnac",
     "s": "fnac",
     "c": "Shopping",
-    "r": 46,
+    "r": 24,
     "u": "https://recherche.fnac.com/SearchResult/ResultList.aspx?Search=%s"
   },
   {
     "t": "forvo",
     "s": "Forvo",
     "c": "Research",
-    "r": 82,
+    "r": 109,
     "u": "https://forvo.com/search/%s/"
-  },
-  {
-    "t": "fot",
-    "s": "FotMob",
-    "c": "Entertainment",
-    "r": 40,
-    "u": "https://www.fotmob.com/search?q=%s"
   },
   {
     "t": [
@@ -3143,25 +3013,26 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Fallout Wikia",
     "c": "Entertainment",
-    "r": 40,
+    "r": 24,
     "u": "https://fallout.wikia.com/wiki/Special:Search?search=%s&fulltext=Search"
   },
   {
     "t": "fox",
     "s": "Fox News",
     "c": "News",
-    "r": 71,
+    "r": 50,
     "u": "https://www.foxnews.com/search-results/search?q=%s&submit=Search"
   },
   {
     "t": [
-      "fports",
-      "freebsd"
+      "fps",
+      "fedpack",
+      "fedorapkg"
     ],
-    "s": "FreeBSD Ports",
+    "s": "Fedora Package Search",
     "c": "Tech",
-    "r": 27,
-    "u": "https://www.freebsd.org/cgi/ports.cgi?query=%s&stype=all"
+    "r": 24,
+    "u": "https://packages.fedoraproject.org/search?query=%s"
   },
   {
     "t": [
@@ -3172,7 +3043,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Larousse French Dictionary",
     "c": "Tech",
-    "r": 104,
+    "r": 50,
     "u": "https://www.larousse.fr/dictionnaires/francais/%s"
   },
   {
@@ -3183,8 +3054,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Flightradar24",
     "c": "Research",
-    "r": 50,
+    "r": 47,
     "u": "https://www.flightradar24.com/data/flights/%s"
+  },
+  {
+    "t": "freebsdman",
+    "s": "FreeBSD Man Pages",
+    "c": "Tech",
+    "r": 34,
+    "u": "http://man.freebsd.org/%s"
   },
   {
     "t": [
@@ -3193,28 +3071,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "GoogleTraduction",
     "c": "Online Services",
-    "r": 48,
+    "r": 36,
     "u": "https://translate.google.com/#fr/en/%s"
   },
   {
     "t": "frinkiac",
     "s": "Frinkiac",
     "c": "Entertainment",
-    "r": 34,
+    "r": 26,
     "u": "https://frinkiac.com/?p=search&q=%s"
   },
   {
     "t": "frwiki",
     "s": "Forgotten Realms Wiki",
     "c": "Entertainment",
-    "r": 24,
+    "r": 33,
     "u": "https://forgottenrealms.fandom.com/wiki/Special:Search?query=%s"
   },
   {
     "t": "ft",
     "s": "Financial Times",
     "c": "News",
-    "r": 140,
+    "r": 125,
     "u": "https://www.ft.com/search?q=%s"
   },
   {
@@ -3224,14 +3102,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Factorio wiki",
     "c": "Entertainment",
-    "r": 56,
+    "r": 28,
     "u": "https://wiki.factorio.com/index.php?search=%s&title=Special%3ASearch&go=Go"
   },
   {
     "t": "furaffinity",
     "s": "FurAffinity",
     "c": "Multimedia",
-    "r": 173,
+    "r": 141,
     "u": "https://www.furaffinity.net/search/?q=%s"
   },
   {
@@ -3241,7 +3119,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Finviz",
     "c": "News",
-    "r": 140,
+    "r": 167,
     "u": "https://finviz.com/quote.ashx?t=%s"
   },
   {
@@ -3254,7 +3132,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google",
     "c": "Online Services",
-    "r": 1719421,
+    "r": 1750254,
     "u": "https://www.google.com/search?q=%s"
   },
   {
@@ -3264,7 +3142,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google (Past 24h)",
     "c": "Online Services",
-    "r": 36,
+    "r": 58,
     "u": "https://www.google.com/search?q=%s&tbs=qdr:d"
   },
   {
@@ -3274,42 +3152,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Australia",
     "c": "Online Services",
-    "r": 1206,
+    "r": 1282,
     "u": "https://www.google.com.au/search?q=%s"
   },
   {
     "t": "galaxus",
     "s": "Galaxus.ch",
     "c": "Shopping",
-    "r": 44,
+    "r": 43,
     "u": "https://www.galaxus.ch/de/Search?searchSectors=0&q=%s"
-  },
-  {
-    "t": "games",
-    "s": "Games",
-    "c": "Entertainment",
-    "r": 79,
-    "u": "https://www.crazygames.com/search?q=%s"
   },
   {
     "t": "gar",
     "s": "Google AR",
     "c": "Online Services",
-    "r": 202,
+    "r": 227,
     "u": "https://www.google.com.ar/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gat",
     "s": "Google AT",
     "c": "Online Services",
-    "r": 159,
+    "r": 143,
     "u": "https://www.google.at/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gau",
     "s": "Google AU",
     "c": "Online Services",
-    "r": 264,
+    "r": 277,
     "u": "https://www.google.com.au/search?&source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
@@ -3320,14 +3191,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Books",
     "c": "Multimedia",
-    "r": 323,
+    "r": 262,
     "u": "https://books.google.com/books?q=%s&btnG=Search+Books"
   },
   {
     "t": "gba",
     "s": "Gmail by account",
     "c": "Online Services",
-    "r": 47,
+    "r": 27,
     "u": "https://mail.google.com/mail/u/%s"
   },
   {
@@ -3337,143 +3208,163 @@ export const topBangs: BangItem[] = [
     ],
     "s": "GameBanana",
     "c": "Entertainment",
-    "r": 48,
+    "r": 25,
     "u": "https://gamebanana.com/skins/search?search=%s"
   },
   {
     "t": "gbe",
     "s": "Google BE",
     "c": "Online Services",
-    "r": 237,
+    "r": 256,
     "u": "https://www.google.be/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gbf",
     "s": "Granblue Fantasy Wiki",
     "c": "Entertainment",
-    "r": 202,
+    "r": 274,
     "u": "https://gbf.wiki/index.php?search=%s"
   },
   {
-    "t": "gbg",
-    "s": "Google BG",
-    "c": "Online Services",
-    "r": 20,
-    "u": "https://www.google.bg/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
-  },
-  {
-    "t": "gbooks",
+    "t": [
+      "gbooks",
+      "гкниги"
+    ],
     "s": "Books.google.com",
     "c": "Research",
-    "r": 81,
+    "r": 92,
     "u": "https://www.google.com/search?nfpr=1&tbm=bks&q=%s"
   },
   {
     "t": "gbr",
     "s": "Google BR",
     "c": "Online Services",
-    "r": 713,
+    "r": 566,
     "u": "https://www.google.com.br/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+  },
+  {
+    "t": "gbugs",
+    "s": "Gentoo's Bugzilla",
+    "c": "Tech",
+    "r": 50,
+    "u": "https://bugs.gentoo.org/buglist.cgi?quicksearch=%s"
   },
   {
     "t": [
       "gc",
       "contacts",
-      "gcontact"
+      "gcontact",
+      "контакты"
     ],
     "s": "Google Contacts",
     "c": "Online Services",
-    "r": 105,
+    "r": 74,
     "u": "https://contacts.google.com/search/%s"
   },
   {
     "t": "gca",
     "s": "Google CA",
     "c": "Online Services",
-    "r": 674,
+    "r": 826,
     "u": "https://www.google.ca/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": [
       "gcal",
-      "calendar"
+      "гкал",
+      "calendar",
+      "календарь"
     ],
     "s": "Google Calendar",
     "c": "Online Services",
-    "r": 1331,
+    "r": 1284,
     "u": "https://calendar.google.com/calendar/b/0/r/search?q=%s"
   },
   {
     "t": "gch",
     "s": "Google CH",
     "c": "Online Services",
-    "r": 106,
+    "r": 194,
     "u": "https://www.google.ch/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gcl",
     "s": "Google CL",
     "c": "Online Services",
-    "r": 439,
+    "r": 533,
     "u": "https://www.google.cl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gcs",
     "s": "Google Cloud Search",
     "c": "Online Services",
-    "r": 33,
+    "r": 22,
     "u": "https://cloudsearch.google.com/cloudsearch/search?q=%s"
+  },
+  {
+    "t": "gcz",
+    "s": "Google CZ",
+    "c": "Online Services",
+    "r": 22,
+    "u": "https://www.google.cz/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": [
       "gd",
-      "gdocs"
+      "гд",
+      "гдок",
+      "gdocs",
+      "гдокс",
+      "гдокументы"
     ],
     "s": "Google Docs",
     "c": "Online Services",
-    "r": 225,
+    "r": 150,
     "u": "https://docs.google.com/document/u/0/?q=%s"
+  },
+  {
+    "t": [
+      "gdd",
+      "godot"
+    ],
+    "s": "Godot Docs",
+    "c": "Tech",
+    "r": 85,
+    "u": "https://docs.godotengine.org/en/stable/search.html?q=%s&check_keywords=yes&area=default"
   },
   {
     "t": "gde",
     "s": "Google DE",
     "c": "Online Services",
-    "r": 4140,
+    "r": 3800,
     "u": "https://www.google.de/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
-  },
-  {
-    "t": "gdef",
-    "s": "Google define",
-    "c": "Online Services",
-    "r": 36,
-    "u": "https://www.google.com/search?hl=en&q=define+%s"
   },
   {
     "t": "gdk",
     "s": "Google DK",
     "c": "Online Services",
-    "r": 140,
+    "r": 90,
     "u": "https://www.google.dk/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gdocs",
     "s": "Google Docs",
     "c": "Tech",
-    "r": 271,
+    "r": 199,
     "u": "https://docs.google.com/document/u/0/?pli=1&tgif=c&q=%s"
   },
   {
     "t": "gdt",
     "s": "Grand Dictionnaire Terminologique",
     "c": "Research",
-    "r": 24,
+    "r": 22,
     "u": "https://gdt.oqlf.gouv.qc.ca/resultat.aspx?terme=%s"
   },
   {
     "t": "ge",
     "s": "Google Encrypted",
     "c": "Online Services",
-    "r": 74,
+    "r": 77,
     "u": "https://google.com/#q=%s"
   },
   {
@@ -3483,28 +3374,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "CoinGecko",
     "c": "Online Services",
-    "r": 58,
+    "r": 31,
     "u": "https://www.coingecko.com/en/search/bang?query=%s"
   },
   {
     "t": "geiz",
     "s": "Geizhals",
     "c": "Shopping",
-    "r": 211,
+    "r": 214,
     "u": "https://geizhals.eu/?fs=%s"
   },
   {
     "t": "geizhalsde",
     "s": "geizhals.de",
     "c": "Shopping",
-    "r": 86,
+    "r": 52,
     "u": "https://geizhals.de/?fs=%s&in="
   },
   {
     "t": "gem",
     "s": "RubyGems",
     "c": "Tech",
-    "r": 247,
+    "r": 169,
     "u": "https://rubygems.org/search?utf8=%E2%9C%93&query=%s"
   },
   {
@@ -3515,29 +3406,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "RubyGems",
     "c": "Tech",
-    "r": 63,
+    "r": 64,
     "u": "https://rubygems.org/search?query=%s"
-  },
-  {
-    "t": "genecards",
-    "s": "GeneCards",
-    "c": "Research",
-    "r": 34,
-    "u": "https://www.genecards.org/index.php?path=/Search/keyword/%s"
-  },
-  {
-    "t": "geoip",
-    "s": "InfoSniper",
-    "c": "Tech",
-    "r": 22,
-    "u": "https://www.infosniper.net/index.php?ip_address=%s"
   },
   {
     "t": "ges",
     "s": "Google Spain",
     "c": "Online Services",
-    "r": 1116,
+    "r": 1062,
     "u": "https://www.google.es/search?q=%s"
+  },
+  {
+    "t": "getchu",
+    "s": "Getchu.com",
+    "c": "Shopping",
+    "r": 25,
+    "u": "https://www.getchu.com/php/nsearch.phtml?search_keyword=%s"
   },
   {
     "t": [
@@ -3547,21 +3431,24 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Finance",
     "c": "Online Services",
-    "r": 1594,
+    "r": 1589,
     "u": "https://finance.google.com/?q=%s&sa=N&tab=fe"
   },
   {
-    "t": "gfg",
-    "s": "geeksforgeeks",
-    "c": "Tech",
-    "r": 23,
-    "u": "https://www.geeksforgeeks.org/?q=%s"
+    "t": [
+      "gfg",
+      "geeks"
+    ],
+    "s": "GeeksforGeeks",
+    "c": "Research",
+    "r": 24,
+    "u": "https://www.geeksforgeeks.org/search/?gq=%s"
   },
   {
     "t": "gfi",
     "s": "Google finland",
     "c": "Online Services",
-    "r": 302,
+    "r": 317,
     "u": "https://www.google.fi/search?q=%s"
   },
   {
@@ -3571,7 +3458,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Flights",
     "c": "Online Services",
-    "r": 50,
+    "r": 31,
     "u": "https://www.google.com/flights/#search;t=%s"
   },
   {
@@ -3582,31 +3469,42 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google font",
     "c": "Online Services",
-    "r": 44,
+    "r": 20,
     "u": "https://fonts.google.com/?query=%s"
+  },
+  {
+    "t": [
+      "gfork",
+      "greasyfork"
+    ],
+    "s": "Greasy Fork",
+    "c": "Online Services",
+    "r": 79,
+    "u": "https://greasyfork.org/en/scripts?q=%s"
   },
   {
     "t": "gfr",
     "s": "Google FR",
     "c": "Online Services",
-    "r": 3471,
+    "r": 3151,
     "u": "https://www.google.fr/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": [
       "gg",
+      "гг",
       "ggroups"
     ],
     "s": "Google Groups",
     "c": "Online Services",
-    "r": 192,
+    "r": 221,
     "u": "https://groups.google.com/groups/search?q=%s&qt_s=Search+Groups"
   },
   {
     "t": "ggif",
     "s": "Google Images (Animated)",
     "c": "Multimedia",
-    "r": 47,
+    "r": 74,
     "u": "https://google.com/search?q=%s&site=webhp&tbm=isch&tbs=itp%3Aanimated"
   },
   {
@@ -3616,7 +3514,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "GitHub",
     "c": "Tech",
-    "r": 13825,
+    "r": 11610,
     "u": "https://github.com/search?utf8=%E2%9C%93&q=%s"
   },
   {
@@ -3632,26 +3530,36 @@ export const topBangs: BangItem[] = [
   },
   {
     "t": [
+      "ghat",
+      "geizhalsat"
+    ],
+    "s": "Geizhals",
+    "c": "Shopping",
+    "r": 33,
+    "u": "https://geizhals.at/?in=&fs=%s"
+  },
+  {
+    "t": [
       "ghc",
       "ghcode"
     ],
     "s": "GitHub Code",
     "c": "Tech",
-    "r": 32,
+    "r": 54,
     "u": "https://github.com/search?utf8=✓&q=%s&type=Code"
   },
   {
     "t": "ghde",
     "s": "Geizhals",
     "c": "Shopping",
-    "r": 268,
+    "r": 211,
     "u": "https://geizhals.de/?fs=%s"
   },
   {
     "t": "ghk",
     "s": "Google HK",
     "c": "Online Services",
-    "r": 1085,
+    "r": 762,
     "u": "https://www.google.com.hk/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
@@ -3661,8 +3569,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "GitHub Repo",
     "c": "Tech",
-    "r": 64,
+    "r": 78,
     "u": "https://github.com/%s"
+  },
+  {
+    "t": "ghu",
+    "s": "Google HU",
+    "c": "Online Services",
+    "r": 31,
+    "u": "https://www.google.hu/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+  },
+  {
+    "t": "ghus",
+    "s": "Github User",
+    "c": "Tech",
+    "r": 25,
+    "u": "https://github.com/%s/"
   },
   {
     "t": [
@@ -3675,21 +3597,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Images",
     "c": "Online Services",
-    "r": 45448,
+    "r": 45713,
     "u": "https://google.com/search?tbm=isch&q=%s&tbs=imgo:1"
-  },
-  {
-    "t": "gib",
-    "s": "Gibiru",
-    "c": "Online Services",
-    "r": 20,
-    "u": "https://gibiru.com/results.html?q=%s&cx=partner-pub-5956360965567042%3A8627692578&cof=FORID%3A11&ie=UTF-8"
   },
   {
     "t": "gie",
     "s": "Google IE",
     "c": "Online Services",
-    "r": 60,
+    "r": 47,
     "u": "https://www.google.ie/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
@@ -3700,7 +3615,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Geizhals",
     "c": "Shopping",
-    "r": 88,
+    "r": 108,
     "u": "http://geizhals.at/eu/?in=&fs=%s"
   },
   {
@@ -3717,8 +3632,28 @@ export const topBangs: BangItem[] = [
     "t": "gifl",
     "s": "Google: I'm Feeling Lucky",
     "c": "Online Services",
-    "r": 89,
+    "r": 91,
     "u": "https://google.com/search?btnI=1&q=%s"
+  },
+  {
+    "t": "gii",
+    "s": "Gesetze im Internet",
+    "c": "Research",
+    "r": 39,
+    "u": "https://www.gesetze-im-internet.de/cgi-bin/htsearch?config=Gesamt_bmjhome2005&method=and&words=%s"
+  },
+  {
+    "t": [
+      "gim",
+      "gimg",
+      "gimages",
+      "googleimg",
+      "googleimages"
+    ],
+    "s": "Google Images",
+    "c": "Online Services",
+    "r": 729,
+    "u": "https://www.google.com/search?q=%s&tbs=imgo:1&udm=2"
   },
   {
     "t": [
@@ -3727,15 +3662,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google India",
     "c": "Online Services",
-    "r": 33,
+    "r": 66,
     "u": "https://www.google.co.in/search?q=%s"
   },
   {
     "t": "gis",
     "s": "Google Image Search",
     "c": "Online Services",
-    "r": 311,
-    "u": "https://www.google.com/search?site=imghp&tbm=isch&q=%s"
+    "r": 295,
+    "u": "https://www.google.com/search?site=imghp&q=%s&udm=2"
   },
   {
     "t": [
@@ -3744,35 +3679,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Images (Safe Off)",
     "c": "Online Services",
-    "r": 138,
+    "r": 105,
     "u": "https://www.google.com/images?safe=off&q=%s"
   },
   {
     "t": "gist",
     "s": "Github Gists",
     "c": "Tech",
-    "r": 28,
+    "r": 70,
     "u": "https://gist.github.com/search?q=%s"
   },
   {
     "t": "github",
     "s": "GitHub.com",
     "c": "Tech",
-    "r": 1549,
+    "r": 1223,
     "u": "https://github.com/search?q=%s&type=Everything&repo=&langOverride=&start_value=1"
   },
   {
     "t": "gitl",
     "s": "Google IT",
     "c": "Online Services",
-    "r": 134,
+    "r": 112,
     "u": "https://www.google.it/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gitlab",
     "s": "GitLab",
     "c": "Tech",
-    "r": 35,
+    "r": 20,
     "u": "https://gitlab.com/search?utf8=%E2%9C%93&search=%s&group_id=&repository_ref="
   },
   {
@@ -3782,29 +3717,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Japan",
     "c": "Online Services",
-    "r": 1516,
+    "r": 1102,
     "u": "https://www.google.co.jp/search?q=%s"
   },
   {
     "t": "gjp",
     "s": "Google JP",
     "c": "Online Services",
-    "r": 128,
+    "r": 95,
     "u": "https://www.google.co.jp/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gl",
     "s": "OpenGL",
     "c": "Tech",
-    "r": 29,
+    "r": 36,
     "u": "https://www.opengl.org/search/?cx=017055583490642512057%3Ahwpumfa180i&cof=FORID%3A9&q=%s"
-  },
-  {
-    "t": "glab",
-    "s": "GitLab",
-    "c": "Tech",
-    "r": 33,
-    "u": "https://gitlab.com/search?utf8=✓&search=%s"
   },
   {
     "t": [
@@ -3813,119 +3741,128 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Feeling Lucky",
     "c": "Online Services",
-    "r": 716,
+    "r": 371,
     "u": "https://www.google.com/search?q=%s&btnI"
   },
   {
     "t": "gm",
     "s": "Google Maps",
     "c": "Online Services",
-    "r": 53757,
+    "r": 59700,
     "u": "https://google.com/maps/place/%s"
   },
   {
     "t": "gmail",
     "s": "GMail.com",
     "c": "Online Services",
-    "r": 5820,
+    "r": 5612,
     "u": "https://mail.google.com/mail/#search/%s"
+  },
+  {
+    "t": [
+      "gmap",
+      "maps",
+      "googlemap",
+      "googlemaps"
+    ],
+    "s": "Google Maps",
+    "c": "Online Services",
+    "r": 34549,
+    "u": "https://www.google.com/maps?q=%s"
   },
   {
     "t": "gmau",
     "s": "Google Maps Australia",
     "c": "Online Services",
-    "r": 57,
+    "r": 29,
     "u": "https://www.google.com.au/maps/search/%s"
   },
   {
-    "t": "gmc",
-    "s": "Google Maps Classic",
+    "t": [
+      "gmde",
+      "gmnl",
+      "mapsde"
+    ],
+    "s": "Google Maps DE",
     "c": "Online Services",
-    "r": 22,
-    "u": "https://www.google.com/maps?q=%s&output=classic"
+    "r": 103,
+    "u": "https://www.google.de/maps/place/%s"
   },
   {
     "t": "gmfr",
     "s": "maps.google.com",
     "c": "Online Services",
-    "r": 26,
+    "r": 21,
     "u": "https://www.google.fr/maps/search/%s"
   },
   {
-    "t": "gmonth",
-    "s": "Google (Past Month)",
+    "t": "gmtw",
+    "s": "Google map (Taiwan)",
     "c": "Online Services",
-    "r": 22,
-    "u": "https://www.google.com/search?q=%s&tbs=qdr:m"
+    "r": 37,
+    "u": "https://www.google.com.tw/maps?hl=zh-TW&q=%s"
   },
   {
     "t": "gmuk",
     "s": "Google Maps",
     "c": "Research",
-    "r": 44,
+    "r": 39,
     "u": "https://www.google.co.uk/maps/place/%s"
   },
   {
     "t": "gn",
     "s": "Google News",
     "c": "News",
-    "r": 8932,
+    "r": 7389,
     "u": "https://news.google.com/news/search/section/q/%s"
   },
   {
     "t": "gncr",
     "s": "Google No Country Redirect",
     "c": "Online Services",
-    "r": 30,
+    "r": 24,
     "u": "https://www.google.com/search?gws_rd=cr&gl=us&hl=en&num=20&q=%s"
   },
   {
     "t": "gnde",
     "s": "Google News Germany",
     "c": "News",
-    "r": 142,
+    "r": 217,
     "u": "https://news.google.com/news/search/section/q/%s?hl=de&ned=de"
   },
   {
     "t": "gnews",
     "s": "Google News",
     "c": "News",
-    "r": 1411,
+    "r": 1086,
     "u": "https://news.google.com/news/search/section/q/%s/%s"
   },
   {
     "t": "gnfr",
     "s": "Google News French",
     "c": "Online Services",
-    "r": 37,
+    "r": 26,
     "u": "https://www.google.fr/search?aq=f&hl=fr&gl=fr&tbm=nws&btnmeta_news_search=1&q=%s"
-  },
-  {
-    "t": "gnit",
-    "s": "Google News Italian",
-    "c": "News",
-    "r": 27,
-    "u": "https://www.google.it/search?q=%s&hl=it&source=lnms&tbm=nws"
   },
   {
     "t": "gnl",
     "s": "Google NL",
     "c": "Online Services",
-    "r": 452,
+    "r": 349,
     "u": "https://www.google.nl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gno",
     "s": "Google NO",
     "c": "Online Services",
-    "r": 28,
+    "r": 71,
     "u": "https://www.google.no/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gnz",
     "s": "Google New Zealand",
     "c": "Online Services",
-    "r": 57,
+    "r": 98,
     "u": "https://www.google.co.nz/search?&source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
@@ -3936,99 +3873,81 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Gmail",
     "c": "Online Services",
-    "r": 1152,
+    "r": 1833,
     "u": "https://mail.google.com/mail/u/0/#search/%s"
   },
   {
     "t": "godoc",
     "s": "GoDoc",
     "c": "Tech",
-    "r": 105,
+    "r": 108,
     "u": "https://godoc.org/?q=%s"
-  },
-  {
-    "t": "godot",
-    "s": "Godot Docs",
-    "c": "Tech",
-    "r": 72,
-    "u": "https://docs.godotengine.org/en/stable/search.html?q=%s&check_keywords=yes&area=default"
   },
   {
     "t": "gog",
     "s": "GOG.com",
     "c": "Entertainment",
-    "r": 169,
+    "r": 180,
     "u": "https://www.gog.com/games?search=%s"
   },
   {
     "t": "gogdb",
     "s": "GOG Database",
     "c": "Entertainment",
-    "r": 31,
+    "r": 39,
     "u": "https://www.gogdb.org/products?search=%s"
   },
   {
     "t": "goo",
     "s": "goo検索",
     "c": "Online Services",
-    "r": 24,
+    "r": 42,
     "u": "https://search.goo.ne.jp/web.jsp?MT=%s&IE=UTF-8&OE=UTF-8"
-  },
-  {
-    "t": "goodreads",
-    "s": "GoodReads",
-    "c": "Multimedia",
-    "r": 431,
-    "u": "https://www.goodreads.com/search/search?search_type=books&search[query]=%s"
   },
   {
     "t": "goog",
     "s": "unencrypted google search",
     "c": "Online Services",
-    "r": 153,
+    "r": 197,
     "u": "https://www.google.com/?q=%s"
   },
   {
     "t": "googlescholar",
     "s": "Google Scholar",
     "c": "Research",
-    "r": 147,
+    "r": 39,
     "u": "http://scholar.google.com/scholar?hl=en&q=%s"
   },
   {
     "t": "googleuk",
     "s": "Google UK",
     "c": "Online Services",
-    "r": 20,
+    "r": 21,
     "u": "https://www.google.co.uk/search?&source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
-  },
-  {
-    "t": "got",
-    "s": "Gathering of Tweakers",
-    "c": "Tech",
-    "r": 24,
-    "u": "https://gathering.tweakers.net/forum/find?keyword=%s"
-  },
-  {
-    "t": "govuk",
-    "s": "GOV.UK",
-    "c": "Research",
-    "r": 24,
-    "u": "https://www.gov.uk/search?q= %s"
   },
   {
     "t": [
       "gp",
       "gapp",
       "play",
+      "плей",
       "gplay",
+      "гплей",
+      "плейстор",
       "playstore",
       "googleplay"
     ],
     "s": "Google Store",
     "c": "Shopping",
-    "r": 155,
+    "r": 234,
     "u": "https://play.google.com/store/search?q=%s"
+  },
+  {
+    "t": "gpat",
+    "s": "Google Patents",
+    "c": "Online Services",
+    "r": 42,
+    "u": "https://www.google.com/patents?q=%s&btnG=Search+Patents"
   },
   {
     "t": [
@@ -4037,22 +3956,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Patents",
     "c": "Research",
-    "r": 142,
+    "r": 33,
     "u": "https://patents.google.com/?oq=%s"
-  },
-  {
-    "t": "gpat",
-    "s": "Google Patents",
-    "c": "Online Services",
-    "r": 44,
-    "u": "https://www.google.com/patents?q=%s&btnG=Search+Patents"
-  },
-  {
-    "t": "gphotos",
-    "s": "Google Photos",
-    "c": "Multimedia",
-    "r": 156,
-    "u": "https://photos.google.com/search/%s"
   },
   {
     "t": [
@@ -4061,14 +3966,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "golang.org",
     "c": "Tech",
-    "r": 103,
+    "r": 87,
     "u": "https://golang.org/pkg/%s"
   },
   {
     "t": "gpl",
     "s": "Google PL",
     "c": "Online Services",
-    "r": 240,
+    "r": 235,
     "u": "https://www.google.pl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
@@ -4083,7 +3988,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Gentoo Packages",
     "c": "Tech",
-    "r": 202,
+    "r": 92,
     "u": "https://packages.gentoo.org/packages/search?q=%s"
   },
   {
@@ -4094,39 +3999,32 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Gentoo Packages",
     "c": "Shopping",
-    "r": 32,
+    "r": 53,
     "u": "http://gpo.zugaina.org/Search?search=%s"
   },
   {
     "t": "gpt",
     "s": "Google PT",
     "c": "Online Services",
-    "r": 181,
+    "r": 218,
     "u": "https://www.google.pt/search?q=%s"
   },
   {
     "t": [
-      "gq+",
-      "gotquestions"
+      "gr",
+      "goodreads"
     ],
-    "s": "GotQuestions",
-    "c": "Research",
-    "r": 20,
-    "u": "https://www.gotquestions.org/search.php?zoom_query=%s"
-  },
-  {
-    "t": "gr",
-    "s": "Goodreads",
+    "s": "GoodReads",
     "c": "Multimedia",
-    "r": 1718,
+    "r": 2255,
     "u": "https://www.goodreads.com/search?q=%s"
   },
   {
     "t": "greddit",
     "s": "Reddit Google search",
     "c": "Online Services",
-    "r": 683,
-    "u": "https://google.com/search?q=site%3Areddit.com+%s"
+    "r": 612,
+    "u": "https://www.google.com/search?q=site%3Areddit.com+%s"
   },
   {
     "t": [
@@ -4135,14 +4033,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Reverse Image Search",
     "c": "Multimedia",
-    "r": 99,
+    "r": 123,
     "u": "https://images.google.com/searchbyimage?image_url=%s"
+  },
+  {
+    "t": "gro",
+    "s": "Google RO",
+    "c": "Online Services",
+    "r": 20,
+    "u": "https://www.google.ro/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gru",
     "s": "Google RU",
     "c": "Online Services",
-    "r": 100,
+    "r": 52,
     "u": "https://google.ru/search?hl=ru&q=%s"
   },
   {
@@ -4154,7 +4059,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Shopping",
     "c": "Online Services",
-    "r": 770,
+    "r": 1409,
     "u": "https://www.google.com/search?udm=28&q=%s"
   },
   {
@@ -4165,7 +4070,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Scholar",
     "c": "Online Services",
-    "r": 5348,
+    "r": 4311,
     "u": "http://scholar.google.com/scholar?q=%s&btnG=Search&as_sdt=800000000001&as_sdtp=on"
   },
   {
@@ -4180,48 +4085,29 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google Scholar",
     "c": "Research",
-    "r": 930,
+    "r": 711,
     "u": "https://scholar.google.com/scholar?&q=%s"
   },
   {
     "t": "gschol",
     "s": "Google Scholar",
     "c": "Research",
-    "r": 133,
+    "r": 50,
     "u": "http://scholar.google.com/scholar?q=%s"
   },
   {
     "t": "gse",
     "s": "Google SE",
     "c": "Online Services",
-    "r": 139,
+    "r": 112,
     "u": "https://www.google.se/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
-  },
-  {
-    "t": [
-      "gsh",
-      "gsheet",
-      "gsheets",
-      "gspreadsheets"
-    ],
-    "s": "Google Spreadsheets",
-    "c": "Online Services",
-    "r": 23,
-    "u": "https://docs.google.com/spreadsheets/u/0/?q=%s"
   },
   {
     "t": "gsk",
     "s": "Google SK",
     "c": "Online Services",
-    "r": 35,
+    "r": 53,
     "u": "https://www.google.sk/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
-  },
-  {
-    "t": "gslides",
-    "s": "Google Slides",
-    "c": "Online Services",
-    "r": 20,
-    "u": "https://slides.google.com/presentation/u/0/?q=%s"
   },
   {
     "t": [
@@ -4231,20 +4117,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "GSM Arena",
     "c": "Tech",
-    "r": 374,
+    "r": 224,
     "u": "https://www.gsmarena.com/results.php3?sName=%s"
   },
   {
     "t": "gsuk",
     "s": "Google Shopping UK",
     "c": "Shopping",
-    "r": 54,
+    "r": 60,
     "u": "https://www.google.co.uk/search?udm=28&q=%s"
   },
   {
     "t": [
       "gt",
       "tr",
+      "гп",
       "gten",
       "gtenglish",
       "translate",
@@ -4253,31 +4140,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Detect language to English",
     "c": "Translation",
-    "r": 14164,
+    "r": 13327,
     "u": "https://translate.google.com/#auto/en/%s"
-  },
-  {
-    "t": [
-      "gtbg",
-      "gtbulgarian",
-      "gt-bulgarian"
-    ],
-    "s": "Detect language to Bulgarian",
-    "c": "Translation",
-    "r": 22,
-    "u": "https://translate.google.com/#auto/bg/%s"
-  },
-  {
-    "t": [
-      "gtcs",
-      "gtcz",
-      "gtczech",
-      "gt-czech"
-    ],
-    "s": "Detect language to Czech",
-    "c": "Translation",
-    "r": 20,
-    "u": "https://translate.google.com/#auto/cs/%s"
   },
   {
     "t": [
@@ -4288,7 +4152,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Detect language to German",
     "c": "Translation",
-    "r": 56,
+    "r": 40,
     "u": "https://translate.google.com/#auto/de/%s"
   },
   {
@@ -4299,7 +4163,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Detect language to Spanish",
     "c": "Translation",
-    "r": 85,
+    "r": 130,
     "u": "https://translate.google.com/#auto/es/%s"
   },
   {
@@ -4311,19 +4175,19 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Detect language to French",
     "c": "Translation",
-    "r": 140,
+    "r": 99,
     "u": "https://translate.google.com/#auto/fr/%s"
   },
   {
     "t": [
-      "gthr",
-      "gtcroatian",
-      "gt-croatian"
+      "gtit",
+      "gtitalian",
+      "gt-italian"
     ],
-    "s": "Detect language to Croatian",
+    "s": "Detect language to Italian",
     "c": "Translation",
     "r": 21,
-    "u": "https://translate.google.com/#auto/hr/%s"
+    "u": "https://translate.google.com/#auto/it/%s"
   },
   {
     "t": [
@@ -4334,7 +4198,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Detect language to Japanese",
     "c": "Translation",
-    "r": 33,
+    "r": 35,
     "u": "https://translate.google.com/#auto/ja/%s"
   },
   {
@@ -4345,8 +4209,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Detect language to Portuguese",
     "c": "Translation",
-    "r": 38,
+    "r": 34,
     "u": "https://translate.google.com/#auto/pt/%s"
+  },
+  {
+    "t": "gtr",
+    "s": "Google TR",
+    "c": "Online Services",
+    "r": 24,
+    "u": "https://www.google.com.tr/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": [
@@ -4356,42 +4227,42 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Detect language to Russian",
     "c": "Translation",
-    "r": 63,
+    "r": 79,
     "u": "https://translate.google.com/#auto/ru/%s"
   },
   {
     "t": "gturl",
     "s": "Google Translate URL",
     "c": "Translation",
-    "r": 38,
+    "r": 170,
     "u": "http://translate.google.com/translate?js=n&prev=_t&ie=UTF-8&layout=2&eotf=1&sl=auto&tl=en&u=%s&act=url"
   },
   {
     "t": "gtw",
     "s": "Google TW",
     "c": "Online Services",
-    "r": 1639,
+    "r": 1650,
     "u": "https://www.google.com.tw/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gu",
     "s": "theguardian.com",
     "c": "News",
-    "r": 67,
+    "r": 170,
     "u": "https://duckduckgo.com/?q=site%3Awww.theguardian.com+%s"
   },
   {
     "t": "gua",
     "s": "Google UA",
     "c": "Online Services",
-    "r": 53,
+    "r": 74,
     "u": "https://www.google.com.ua/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "guardian",
     "s": "The Guardian",
     "c": "News",
-    "r": 139,
+    "r": 164,
     "u": "https://www.theguardian.com/%s"
   },
   {
@@ -4402,22 +4273,36 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google UK",
     "c": "Online Services",
-    "r": 3523,
+    "r": 3844,
     "u": "https://www.google.co.uk/search?q=%s"
+  },
+  {
+    "t": "gumtree",
+    "s": "gmtr",
+    "c": "Shopping",
+    "r": 24,
+    "u": "http://www.gumtree.com.au/s-melbourne/%s /k0l3001317"
   },
   {
     "t": "gus",
     "s": "Google US",
     "c": "Online Services",
-    "r": 131,
+    "r": 93,
     "u": "https://www.google.com/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
     "t": "gv",
     "s": "Google Video",
     "c": "Online Services",
-    "r": 1810,
-    "u": "https://www.google.com/search?tbm=vid&q=%s"
+    "r": 1997,
+    "u": "https://www.google.com/search?q=%s&udm=7"
+  },
+  {
+    "t": "gvb",
+    "s": "Google Verbatim",
+    "c": "Online Services",
+    "r": 74,
+    "u": "https://google.com/search?&tbs=li:1&q=%s"
   },
   {
     "t": [
@@ -4426,7 +4311,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Gentoo Wiki",
     "c": "Tech",
-    "r": 392,
+    "r": 362,
     "u": "https://wiki.gentoo.org/index.php?title=Special%3ASearch&search=%s&go=Go"
   },
   {
@@ -4439,7 +4324,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Gentoo Wiki",
     "c": "Tech",
-    "r": 262,
+    "r": 275,
     "u": "https://wiki.gentoo.org/index.php?search=%s"
   },
   {
@@ -4449,42 +4334,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Guild Wars 2 Wiki",
     "c": "Entertainment",
-    "r": 305,
+    "r": 385,
     "u": "https://wiki.guildwars2.com/index.php?search=%s"
-  },
-  {
-    "t": "gw2wiki",
-    "s": "Guild Wars 2 Wiki",
-    "c": "Entertainment",
-    "r": 24,
-    "u": "http://wiki.guildwars2.com/index.php?title=Special%3ASearch&search=%s&go=Go"
   },
   {
     "t": "gweek",
     "s": "Google (Past Week)",
     "c": "Online Services",
-    "r": 33,
+    "r": 23,
     "u": "https://www.google.com/search?q=%s&tbs=qdr:w"
   },
   {
     "t": "gwm",
     "s": "Girls with muscle",
     "c": "Multimedia",
-    "r": 36,
+    "r": 33,
     "u": "https://www.girlswithmuscle.com/images/?name=%s"
   },
   {
     "t": "gww",
     "s": "Guild Wars Wiki",
     "c": "Entertainment",
-    "r": 26,
+    "r": 214,
     "u": "https://wiki.guildwars.com/index.php?search=%s"
   },
   {
     "t": "gy",
     "s": "Google",
     "c": "Online Services",
-    "r": 62,
+    "r": 37,
     "u": "https://google.com/search?q=%s &tbs=qdr:y"
   },
   {
@@ -4494,14 +4372,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Google (Past Year)",
     "c": "Online Services",
-    "r": 21,
+    "r": 20,
     "u": "https://www.google.com/search?q=%s&tbs=qdr:y"
   },
   {
     "t": "gza",
     "s": "Google ZA",
     "c": "Online Services",
-    "r": 37,
+    "r": 27,
     "u": "https://www.google.co.za/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
   },
   {
@@ -4513,21 +4391,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "hoogle",
     "c": "Tech",
-    "r": 1628,
+    "r": 1852,
     "u": "https://www.haskell.org/hoogle/?hoogle=%s"
-  },
-  {
-    "t": "habr",
-    "s": "HabraHabr",
-    "c": "Tech",
-    "r": 25,
-    "u": "https://habr.com/ru/search/?&q=%s"
   },
   {
     "t": "hatebu",
     "s": "Hatena Bookmark",
     "c": "Online Services",
-    "r": 81,
+    "r": 73,
     "u": "https://b.hatena.ne.jp/search/text?q=%s"
   },
   {
@@ -4537,14 +4408,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Humblebundle",
     "c": "Entertainment",
-    "r": 32,
+    "r": 52,
     "u": "https://www.humblebundle.com/store/search?search=%s"
   },
   {
     "t": "hdblog",
     "s": "Hdblog",
     "c": "News",
-    "r": 46,
+    "r": 72,
     "u": "https://www.hdblog.it/?sName=%s"
   },
   {
@@ -4555,8 +4426,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Home Depot",
     "c": "Shopping",
-    "r": 152,
+    "r": 211,
     "u": "https://www.homedepot.com/s/%s"
+  },
+  {
+    "t": "heb",
+    "s": "HEB Grocery Company",
+    "c": "Shopping",
+    "r": 25,
+    "u": "https://www.heb.com/search/?q=%s"
   },
   {
     "t": [
@@ -4565,63 +4443,56 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo Help",
     "c": "Online Services",
-    "r": 24,
+    "r": 20,
     "u": "https://help.duckduckgo.com/search?q=%s"
   },
   {
     "t": "here",
     "s": "Here WeGo",
     "c": "Online Services",
-    "r": 50,
+    "r": 24,
     "u": "https://wego.here.com/search/%s"
   },
   {
     "t": "heureka",
     "s": "Heureka!",
     "c": "Shopping",
-    "r": 93,
+    "r": 121,
     "u": "https://www.heureka.cz/?h[fraze]=%s"
-  },
-  {
-    "t": "heurekask",
-    "s": "Heureka.sk",
-    "c": "Shopping",
-    "r": 21,
-    "u": "https://www.heureka.sk/?h[fraze]=%s"
   },
   {
     "t": "hexdocs",
     "s": "Hex Docs",
     "c": "Tech",
-    "r": 193,
+    "r": 123,
     "u": "https://hexdocs.pm/%s"
+  },
+  {
+    "t": "hft",
+    "s": "Harbor Freight Tools",
+    "c": "Shopping",
+    "r": 22,
+    "u": "http://www.harborfreight.com/catalogsearch/result?q=%s"
   },
   {
     "t": "hg",
     "s": "Mecurial",
     "c": "Tech",
-    "r": 59,
+    "r": 41,
     "u": "https://www.mercurial-scm.org/wiki/Mercurial?action=fullsearch&context=180&value=%s&titlesearch=Title"
-  },
-  {
-    "t": "hintafi",
-    "s": "Hinta.fi",
-    "c": "Shopping",
-    "r": 32,
-    "u": "https://hinta.fi/haku?q=%s"
   },
   {
     "t": "history",
     "s": "History",
     "c": "Research",
-    "r": 4557,
+    "r": 4480,
     "u": "https://www.history.com/search?search-field=%s&x=0&y=0"
   },
   {
     "t": "hitta",
     "s": "Hitta.se",
     "c": "Online Services",
-    "r": 38,
+    "r": 23,
     "u": "https://www.hitta.se/sök?vad=%s"
   },
   {
@@ -4632,7 +4503,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Hackage",
     "c": "Tech",
-    "r": 178,
+    "r": 96,
     "u": "https://hackage.haskell.org/packages/search?terms=%s"
   },
   {
@@ -4643,7 +4514,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "How Long to Beat",
     "c": "Entertainment",
-    "r": 602,
+    "r": 532,
     "u": "https://howlongtobeat.com/?q=%s"
   },
   {
@@ -4657,14 +4528,14 @@ export const topBangs: BangItem[] = [
     "t": "hltv",
     "s": "HLTV.org",
     "c": "Entertainment",
-    "r": 201,
+    "r": 191,
     "u": "https://www.hltv.org/search?query=%s"
   },
   {
     "t": "hm",
     "s": "HERE maps",
     "c": "Online Services",
-    "r": 43,
+    "r": 27,
     "u": "https://wego.here.com/search/%s?"
   },
   {
@@ -4677,35 +4548,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Hacker News",
     "c": "Tech",
-    "r": 3079,
+    "r": 2603,
     "u": "https://hn.algolia.com/?q=%s"
   },
   {
     "t": "hoogle",
     "s": "hoogle",
     "c": "Tech",
-    "r": 440,
+    "r": 394,
     "u": "https://hoogle.haskell.org/?hoogle=%s&scope=set%3Astackage"
-  },
-  {
-    "t": "hover",
-    "s": "Hover",
-    "c": "Tech",
-    "r": 35,
-    "u": "https://www.hover.com/domains/results?q=%s"
   },
   {
     "t": "how",
     "s": "howCode",
     "c": "Tech",
-    "r": 27,
+    "r": 48,
     "u": "https://howcode.org/search?q=%s"
   },
   {
     "t": "hpv",
     "s": "Heise.de Preisvergleich",
     "c": "Shopping",
-    "r": 41,
+    "r": 33,
     "u": "https://www.heise.de/preisvergleich/?fs=%s"
   },
   {
@@ -4720,7 +4584,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Hooktube",
     "c": "Multimedia",
-    "r": 25,
+    "r": 24,
     "u": "https://hooktube.com/results?search_query=%s"
   },
   {
@@ -4730,7 +4594,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "How-To Geek",
     "c": "Tech",
-    "r": 38,
+    "r": 69,
     "u": "https://www.howtogeek.com/search/?q=%s"
   },
   {
@@ -4741,14 +4605,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo (HTML)",
     "c": "Online Services",
-    "r": 264,
+    "r": 340,
     "u": "https://duckduckgo.com/html/?q=%s"
   },
   {
     "t": "http",
     "s": "HTTP Status Codes",
     "c": "Tech",
-    "r": 54,
+    "r": 44,
     "u": "https://httpstatuses.com/%s"
   },
   {
@@ -4758,15 +4622,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Hotukdeals",
     "c": "Shopping",
-    "r": 170,
+    "r": 76,
     "u": "https://www.hotukdeals.com/search?action=search&keywords=%s"
-  },
-  {
-    "t": "hv",
-    "s": "Hinnavaatlus",
-    "c": "Shopping",
-    "r": 20,
-    "u": "https://www.hinnavaatlus.ee/search/?Type=products&Query=%s"
   },
   {
     "t": [
@@ -4775,15 +4632,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Hex.pm",
     "c": "Tech",
-    "r": 113,
+    "r": 59,
     "u": "https://hex.pm/packages?search=%s&sort=downloads"
   },
   {
     "t": "hymnary",
     "s": "Hymnary.org",
     "c": "Research",
-    "r": 27,
+    "r": 22,
     "u": "https://hymnary.org/search?qu=%s"
+  },
+  {
+    "t": "hysb",
+    "s": "Hypixel Skyblock Wiki",
+    "c": "Entertainment",
+    "r": 89,
+    "u": "https://hypixel-skyblock.fandom.com/wiki/Special:Search?query=%s"
   },
   {
     "t": [
@@ -4798,7 +4662,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo ",
     "c": "Online Services",
-    "r": 107843,
+    "r": 151919,
     "u": "https://duckduckgo.com/?q=%s&ia=images&iax=images"
   },
   {
@@ -4813,7 +4677,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wayback Machine",
     "c": "Online Services",
-    "r": 2518,
+    "r": 2470,
     "u": "https://web.archive.org/web/*/%s"
   },
   {
@@ -4825,8 +4689,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Idealo",
     "c": "Shopping",
-    "r": 458,
+    "r": 599,
     "u": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=%s"
+  },
+  {
+    "t": "iep",
+    "s": "Internet Encyclopedia of Philosophy",
+    "c": "Research",
+    "r": 40,
+    "u": "https://www.iep.utm.edu/%s"
+  },
+  {
+    "t": "ifixit",
+    "s": "iFixit",
+    "c": "Research",
+    "r": 25,
+    "u": "https://www.ifixit.com/search?x=0&y=0&query=%s"
   },
   {
     "t": [
@@ -4837,21 +4715,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Instagram",
     "c": "Online Services",
-    "r": 5297,
+    "r": 4650,
     "u": "https://www.instagram.com/explore/tags/%s/"
   },
   {
     "t": "igdb",
     "s": "IGDB - Internet Game Database",
     "c": "Entertainment",
-    "r": 20,
+    "r": 34,
     "u": "https://www.igdb.com/search?q=%s"
   },
   {
     "t": "ign",
     "s": "IGN",
     "c": "Entertainment",
-    "r": 82,
+    "r": 86,
     "u": "https://www.ign.com/search?q=%s"
   },
   {
@@ -4861,63 +4739,70 @@ export const topBangs: BangItem[] = [
     ],
     "s": "InspireHEP",
     "c": "Research",
-    "r": 295,
+    "r": 149,
     "u": "https://inspirehep.net/search?p=%s"
   },
   {
     "t": "ikea",
     "s": "Ikea",
     "c": "Shopping",
-    "r": 38,
+    "r": 73,
     "u": "https://www.ikea.com/us/en/search/?query=%s"
+  },
+  {
+    "t": "ikeade",
+    "s": "Ikea Germany",
+    "c": "Shopping",
+    "r": 20,
+    "u": "https://www.ikea.com/de/de/search/products/?q=%s"
+  },
+  {
+    "t": "il",
+    "s": "DuckDuckGo Images",
+    "c": "Online Services",
+    "r": 26,
+    "u": "https://duckduckgo.com/?q=%s&ia=images&iax=images&iaf=size%3Aimagesize-large"
   },
   {
     "t": "imd",
     "s": "IMDb",
     "c": "Entertainment",
-    "r": 376,
+    "r": 448,
     "u": "https://www.imdb.com/find?q=%s+&s=all"
   },
   {
     "t": "imdb",
     "s": "IMDB",
     "c": "Multimedia",
-    "r": 19600,
+    "r": 19599,
     "u": "https://www.imdb.com/find?s=all&q=%s"
-  },
-  {
-    "t": "imdbm",
-    "s": "IMDb Mobile",
-    "c": "Entertainment",
-    "r": 36,
-    "u": "https://m.imdb.com/find?q=%s"
   },
   {
     "t": "imfdb",
     "s": "Internet Movie Firearms Database",
     "c": "Entertainment",
-    "r": 43,
+    "r": 42,
     "u": "http://www.imfdb.org/w/index.php?title=Special%3ASearch&search=%s&go=Go"
   },
   {
     "t": "imgflip",
     "s": "Imgflip",
     "c": "Entertainment",
-    "r": 34,
+    "r": 30,
     "u": "https://imgflip.com/search?q=%s"
   },
   {
     "t": "imgur",
     "s": "Imgur",
     "c": "Multimedia",
-    "r": 229,
+    "r": 134,
     "u": "https://imgur.com/search?q=%s"
   },
   {
     "t": "imslp",
     "s": "IMSLP",
     "c": "Multimedia",
-    "r": 122,
+    "r": 108,
     "u": "https://imslp.org/index.php?title=Special:Search&search=%s"
   },
   {
@@ -4931,28 +4816,42 @@ export const topBangs: BangItem[] = [
     ],
     "s": "https://invidio.us",
     "c": "Multimedia",
-    "r": 374,
+    "r": 310,
     "u": "https://invidio.us/search?q=%s"
   },
   {
     "t": "inat",
     "s": "iNaturalist",
     "c": "Research",
-    "r": 20,
+    "r": 70,
     "u": "https://www.inaturalist.org/search?q=%s"
   },
   {
     "t": "infoseek",
     "s": "Rakuten Infoseek",
     "c": "Online Services",
-    "r": 115,
+    "r": 92,
     "u": "https://websearch.rakuten.co.jp/Web?qt=%s"
+  },
+  {
+    "t": "ing",
+    "s": "ING DiBa",
+    "c": "Online Services",
+    "r": 23,
+    "u": "https://www.ing.de/suche/?query=%s"
+  },
+  {
+    "t": "inkipedia",
+    "s": "Inkipedia",
+    "c": "Entertainment",
+    "r": 27,
+    "u": "https://splatoonwiki.org/w/index.php?search=%s&go=Go"
   },
   {
     "t": "inn",
     "s": "Israel National News - Arutz Sheva 7",
     "c": "News",
-    "r": 35,
+    "r": 36,
     "u": "https://www.israelnationalnews.com/Search.aspx?string=%s"
   },
   {
@@ -4962,28 +4861,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Instagram",
     "c": "Multimedia",
-    "r": 1196,
+    "r": 825,
     "u": "https://instagram.com/explore/tags/%s"
   },
   {
     "t": "ip",
     "s": "WhatIsMyIPAddress.com",
     "c": "Tech",
-    "r": 403,
+    "r": 312,
     "u": "https://whatismyipaddress.com/ip/%s"
   },
   {
     "t": "ipinfo",
     "s": "ipinfo.io",
     "c": "Tech",
-    "r": 49,
+    "r": 48,
     "u": "https://ipinfo.io/%s"
   },
   {
     "t": "is",
     "s": "Ilmainen Sanakirja",
     "c": "Online Services",
-    "r": 21,
+    "r": 26,
     "u": "https://ilmainensanakirja.fi/sanakirja/%s?"
   },
   {
@@ -4994,7 +4893,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DistroWatch",
     "c": "Tech",
-    "r": 50,
+    "r": 26,
     "u": "https://distrowatch.com/table.php?distribution=%s"
   },
   {
@@ -5004,7 +4903,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo Italy",
     "c": "Online Services",
-    "r": 65,
+    "r": 48,
     "u": "https://duckduckgo.com/?q=%s&kl=it-it"
   },
   {
@@ -5021,18 +4920,8 @@ export const topBangs: BangItem[] = [
     "t": "itch",
     "s": "itch.io",
     "c": "Entertainment",
-    "r": 56,
+    "r": 78,
     "u": "https://itch.io/search?q=%s"
-  },
-  {
-    "t": [
-      "iten",
-      "gtiten"
-    ],
-    "s": "Google Translate it->en",
-    "c": "Online Services",
-    "r": 22,
-    "u": "https://translate.google.com/#it/en/%s"
   },
   {
     "t": [
@@ -5041,7 +4930,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Yandex Images",
     "c": "Multimedia",
-    "r": 77,
+    "r": 135,
     "u": "https://yandex.com/images/search?text=%s"
   },
   {
@@ -5051,8 +4940,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Jet.com",
     "c": "Shopping",
-    "r": 58,
+    "r": 95,
     "u": "https://jet.com/search?term=%s"
+  },
+  {
+    "t": "jacobin",
+    "s": "Jacobin Magazine",
+    "c": "News",
+    "r": 38,
+    "u": "https://jacobinmag.com/search?query=%s"
   },
   {
     "t": [
@@ -5061,7 +4957,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Jisho.org",
     "c": "Research",
-    "r": 1876,
+    "r": 1951,
     "u": "https://jisho.org/search/%s"
   },
   {
@@ -5071,29 +4967,25 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Indeed",
     "c": "Online Services",
-    "r": 55,
+    "r": 51,
     "u": "https://www.indeed.com/jobs?q=%s"
   },
   {
-    "t": "jpc",
-    "s": "JPC",
-    "c": "Shopping",
-    "r": 31,
-    "u": "https://www.jpc.de/s/%s"
+    "t": "jorudan",
+    "s": "Jorudan",
+    "c": "Online Services",
+    "r": 28,
+    "u": "https://www.jorudan.co.jp/jt/cgi/qsearch/qsearch.cgi?s=%s"
   },
   {
-    "t": "jpd",
+    "t": [
+      "jpd",
+      "japandict"
+    ],
     "s": "Japan Dict",
     "c": "Online Services",
-    "r": 48,
+    "r": 43,
     "u": "https://www.japandict.com/?s=%s"
-  },
-  {
-    "t": "jr",
-    "s": "JoyReactor",
-    "c": "Entertainment",
-    "r": 31,
-    "u": "https://joyreactor.cc/search?q=%s"
   },
   {
     "t": [
@@ -5102,29 +4994,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Mozilla Developer Network",
     "c": "Tech",
-    "r": 95,
+    "r": 178,
     "u": "https://developer.mozilla.org/en-US/search?topic=api&topic=js&q=%s"
   },
   {
-    "t": "jsr",
-    "s": "JSR",
-    "c": "Tech",
-    "r": 27,
-    "u": "https://jsr.io/packages?search=%s"
-  },
-  {
-    "t": "jstor",
-    "s": "JSTOR",
+    "t": "justwatchuk",
+    "s": "JustWatch UK",
     "c": "Multimedia",
-    "r": 48,
-    "u": "https://www.jstor.org/action/doBasicSearch?Query=%s"
-  },
-  {
-    "t": "juls",
-    "s": "http://slovniky.juls.savba.sk/",
-    "c": "Online Services",
-    "r": 27,
-    "u": "https://slovniky.juls.savba.sk/?w=%s&s=exact&c=608a&d=kssj4&d=psp&d=sssj&d=scs&d=sss&d=peciar&d=ma&d=hssjV&d=bernolak&d=obce&d=priezviska&d=un&d=locutio&d=pskcs&d=psken&d=noundb&ie=utf-8&oe=utf-8#"
+    "r": 20,
+    "u": "https://www.justwatch.com/uk/search?q=%s"
   },
   {
     "t": [
@@ -5135,14 +5013,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "JeuxVideo",
     "c": "Multimedia",
-    "r": 85,
+    "r": 53,
     "u": "https://www.jeuxvideo.com/recherche.php?q=%s"
   },
   {
     "t": "jw",
     "s": "Jehovah's Witnesses",
     "c": "Research",
-    "r": 24,
+    "r": 30,
     "u": "https://www.jw.org/en/search/?q=%s"
   },
   {
@@ -5152,15 +5030,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "JustWatch",
     "c": "Entertainment",
-    "r": 314,
+    "r": 354,
     "u": "https://www.justwatch.com/us/search?q=%s"
-  },
-  {
-    "t": "jwi",
-    "s": "JustWatch India",
-    "c": "Entertainment",
-    "r": 27,
-    "u": "https://www.justwatch.com/in/search?q=%s"
   },
   {
     "t": [
@@ -5169,7 +5040,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Konsolentreff.de",
     "c": "Entertainment",
-    "r": 75,
+    "r": 64,
     "u": "https://www.konsolentreff.de/search/1/?q=%s"
   },
   {
@@ -5179,7 +5050,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Kubernetes",
     "c": "Tech",
-    "r": 29,
+    "r": 22,
     "u": "https://kubernetes.io/search/?q=%s"
   },
   {
@@ -5197,73 +5068,42 @@ export const topBangs: BangItem[] = [
     "t": "kakaku",
     "s": "kakaku.com",
     "c": "Shopping",
-    "r": 40,
+    "r": 73,
     "u": "http://kakaku.com/search_results/%s"
-  },
-  {
-    "t": "kbn",
-    "s": "Korben",
-    "c": "Tech",
-    "r": 21,
-    "u": "https://korben.info/?s=%s"
-  },
-  {
-    "t": "keep",
-    "s": "Google Keep",
-    "c": "Online Services",
-    "r": 175,
-    "u": "https://keep.google.com/#search/text=%s"
   },
   {
     "t": "keepa",
     "s": "Keepa",
     "c": "Shopping",
-    "r": 84,
+    "r": 128,
     "u": "https://keepa.com/#search/x-%s"
-  },
-  {
-    "t": "kicker",
-    "s": "kicker online",
-    "c": "Entertainment",
-    "r": 66,
-    "u": "https://www.kicker.de/home/suchergebnisse.html?suchbegriff=%s"
   },
   {
     "t": "kindle",
     "s": "Amazon Kindle",
     "c": "Multimedia",
-    "r": 26,
+    "r": 24,
     "u": "https://www.amazon.com/s?k=%s&i=digital-text"
-  },
-  {
-    "t": [
-      "kino",
-      "kpoisk"
-    ],
-    "s": "Kinopoisk",
-    "c": "Multimedia",
-    "r": 25,
-    "u": "https://www.kinopoisk.ru/index.php?first=no&what=&kp_query=%s"
   },
   {
     "t": "kjv",
     "s": "King James Bible Online",
     "c": "Research",
-    "r": 28,
+    "r": 24,
     "u": "https://www.kingjamesbibleonline.org/search.php?q=%s"
   },
   {
     "t": "klein",
     "s": "eBay Kleinanzeigen",
     "c": "Shopping",
-    "r": 212,
+    "r": 120,
     "u": "https://www.ebay-kleinanzeigen.de/%s/k0"
   },
   {
     "t": "kobo",
     "s": "Kobo",
     "c": "Multimedia",
-    "r": 24,
+    "r": 49,
     "u": "https://www.kobo.com/us/en/search?Query=%s"
   },
   {
@@ -5273,33 +5113,59 @@ export const topBangs: BangItem[] = [
     ],
     "s": "The KoLwiki",
     "c": "Entertainment",
-    "r": 34,
+    "r": 36,
     "u": "https://kol.coldfront.net/thekolwiki/index.php/Special:Search?search=%s&go=Go"
+  },
+  {
+    "t": [
+      "kotoba",
+      "kotobank"
+    ],
+    "s": "コトバンク",
+    "c": "Online Services",
+    "r": 30,
+    "u": "https://kotobank.jp/word/%s"
   },
   {
     "t": "kp",
     "s": "Kupujemprodajem",
     "c": "Shopping",
-    "r": 102,
+    "r": 89,
     "u": "https://www.kupujemprodajem.com/search.php?action=list&data%5Bad_kind%5D=&data%5Bad_type%5D=&data%5Bfollow%5D=&data%5Bad_kind_type%5D=&data%5Btip_oglasa%5D=&data%5Bcategory_id%5D=&data%5Bgroup_id%5D=&data%5Blocation_id%5D=&data%5Blocation_radius%5D=&data%5Bhas_photo%5D=&data%5Bcondition%5D=&data%5Bperiod%5D=&data%5Border%5D=&data%5Bcar_model%5D=&data%5Bvehicle_power_min%5D=&data%5Bvehicle_power_max%5D=&data%5Bvehicle_cc_min%5D=&data%5Bvehicle_cc_max%5D=&data%5Bvehicle_km_min%5D=&data%5Bvehicle_km_max%5D=&data%5Bvehicle_make_year_min%5D=&data%5Bvehicle_make_year_max%5D=&data%5Bcar_body_type%5D=&data%5Bcar_fuel_type%5D=&data%5Bcar_doors%5D=&data%5Bcar_gearbox%5D=&data%5Bvehicle_aircondition%5D=&data%5Bvehicle_drive%5D=&data%5Bprice_from%5D=&data%5Bprice_to%5D=&dummy=name&data%5Bkeywords%5D=%s &=&=&=&=&=&=&return_url=aW5kZXgucGhw"
   },
   {
-    "t": [
-      "kr",
-      "kro",
-      "kroger"
-    ],
-    "s": "Kroger",
-    "c": "Shopping",
-    "r": 23,
-    "u": "https://www.kroger.com/search?query=%s"
+    "t": "kpop",
+    "s": "allkpop",
+    "c": "Multimedia",
+    "r": 20,
+    "u": "https://www.allkpop.com/search/articles/%s"
   },
   {
     "t": "ks",
     "s": "Kickstarter",
     "c": "Online Services",
-    "r": 60,
+    "r": 48,
     "u": "http://www.kickstarter.com/projects/search?utf8=✓&term=%s+"
+  },
+  {
+    "t": [
+      "ksp",
+      "kspwiki"
+    ],
+    "s": "Kerbal Space Program Wiki",
+    "c": "Entertainment",
+    "r": 24,
+    "u": "https://wiki.kerbalspaceprogram.com/index.php?search=%s"
+  },
+  {
+    "t": [
+      "ktk",
+      "kotaku"
+    ],
+    "s": "Kotaku",
+    "c": "Entertainment",
+    "r": 21,
+    "u": "https://kotaku.com/search?q=%s"
   },
   {
     "t": "kts",
@@ -5316,22 +5182,29 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Know Your Meme",
     "c": "Research",
-    "r": 610,
+    "r": 498,
     "u": "https://knowyourmeme.com/search?utf8=%E2%9C%93&q=%s"
   },
   {
     "t": "lang",
     "s": "LanguageTool",
     "c": "Research",
-    "r": 32,
+    "r": 63,
     "u": "https://LanguageTool.org/?text=%s"
   },
   {
     "t": "laravel",
     "s": "Laravel",
     "c": "Tech",
-    "r": 21,
+    "r": 27,
     "u": "https://laravel.com/docs/%s"
+  },
+  {
+    "t": "last.fm",
+    "s": "Last.fm",
+    "c": "Multimedia",
+    "r": 30,
+    "u": "http://www.last.fm/search?q=%s&from=ac"
   },
   {
     "t": [
@@ -5340,7 +5213,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Last.fm",
     "c": "Multimedia",
-    "r": 153,
+    "r": 117,
     "u": "https://www.last.fm/search?q=%s"
   },
   {
@@ -5352,14 +5225,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Lazada Philippines",
     "c": "Shopping",
-    "r": 103,
+    "r": 89,
     "u": "https://www.lazada.com.ph/catalog/?q=%s"
   },
   {
     "t": "lb",
     "s": "letterboxd",
     "c": "Entertainment",
-    "r": 1881,
+    "r": 2281,
     "u": "https://letterboxd.com/search/%s/"
   },
   {
@@ -5371,7 +5244,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Letterboxd",
     "c": "Entertainment",
-    "r": 134,
+    "r": 213,
     "u": "https://letterboxd.com/search/%s"
   },
   {
@@ -5381,49 +5254,55 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Le Bon Coin",
     "c": "Shopping",
-    "r": 579,
+    "r": 463,
     "u": "https://www.leboncoin.fr/recherche/?text=%s"
   },
   {
     "t": "lcsc",
     "s": "LCSC",
     "c": "Shopping",
-    "r": 88,
+    "r": 113,
     "u": "https://lcsc.com/search?q=%s"
   },
   {
     "t": "ld",
     "s": "Longman Dictionary of Contemporary English",
     "c": "Research",
-    "r": 70,
+    "r": 60,
     "u": "https://www.ldoceonline.com/search/?q=%s"
   },
   {
-    "t": "lef",
-    "s": "Linguee EN FR",
-    "c": "Online Services",
-    "r": 22,
-    "u": "https://www.linguee.com/english-french/search?source=french&query=%s"
+    "t": "lddb",
+    "s": "LaserDisc Database",
+    "c": "Entertainment",
+    "r": 20,
+    "u": "https://www.lddb.com/search.php?search=%s"
   },
   {
-    "t": "legal",
-    "s": "Google Scholar - Legal Opinion Section",
-    "c": "Online Services",
-    "r": 32,
-    "u": "http://scholar.google.com/scholar?hl=en&q=%s&btnG=Search&as_sdt=2%2C5&as_ylo=&as_vis=0"
+    "t": "lds",
+    "s": "LDS.org",
+    "c": "Research",
+    "r": 21,
+    "u": "https://www.lds.org/search?lang=eng&query=%s"
   },
   {
     "t": "leo",
     "s": "dict.leo.org",
     "c": "Research",
-    "r": 3989,
+    "r": 3448,
     "u": "https://dict.leo.org/englisch-deutsch/%s"
   },
   {
     "t": "leoe",
     "s": "LEO Dictionary English",
-    "r": 287,
+    "r": 303,
     "u": "https://dict.leo.org/ende?lp=ende&search=%s"
+  },
+  {
+    "t": "leof",
+    "s": "LEO Dictionary French",
+    "r": 76,
+    "u": "http://dict.leo.org/frde?lp=frde&search=%s"
   },
   {
     "t": [
@@ -5432,25 +5311,19 @@ export const topBangs: BangItem[] = [
     ],
     "s": "LEO Dictionary French",
     "c": "Online Services",
-    "r": 61,
+    "r": 47,
     "u": "https://dict.leo.org/französisch-deutsch/%s"
-  },
-  {
-    "t": "leof",
-    "s": "LEO Dictionary French",
-    "r": 54,
-    "u": "http://dict.leo.org/frde?lp=frde&search=%s"
   },
   {
     "t": "leoi",
     "s": "LEO Dictionary Italian",
-    "r": 48,
+    "r": 46,
     "u": "https://dict.leo.org/itde?lp=itde&search=%s"
   },
   {
     "t": "leos",
     "s": "LEO Dictionary Spanish",
-    "r": 96,
+    "r": 115,
     "u": "https://dict.leo.org/esde?lp=esde&search=%s"
   },
   {
@@ -5463,21 +5336,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Linguee",
     "c": "Online Services",
-    "r": 56,
+    "r": 75,
     "u": "https://www.linguee.es/espanol-ingles/search?source=auto&query=%s"
   },
   {
     "t": "letterboxd",
     "s": "Letterboxd",
     "c": "Entertainment",
-    "r": 382,
+    "r": 477,
     "u": "http://letterboxd.com/search/films/%s/"
   },
   {
     "t": "lexicanum",
     "s": "Lexicanum",
     "c": "Entertainment",
-    "r": 39,
+    "r": 140,
     "u": "http://wh40k.lexicanum.com/mediawiki/index.php?title=Special%3ASearch&search=%s"
   },
   {
@@ -5487,7 +5360,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "last.fm",
     "c": "Multimedia",
-    "r": 205,
+    "r": 172,
     "u": "https://www.last.fm/music/%s/"
   },
   {
@@ -5497,7 +5370,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "LinkedIn",
     "c": "Online Services",
-    "r": 3069,
+    "r": 2500,
     "u": "https://www.linkedin.com/search/results/all/?keywords=%s"
   },
   {
@@ -5511,7 +5384,7 @@ export const topBangs: BangItem[] = [
     "t": "librs",
     "s": "https://lib.rs/",
     "c": "Tech",
-    "r": 459,
+    "r": 363,
     "u": "https://lib.rs/search?q=%s"
   },
   {
@@ -5521,25 +5394,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Linguee (Deutsch/Englisch)",
     "c": "Online Services",
-    "r": 288,
+    "r": 175,
     "u": "https://www.linguee.de/deutsch-englisch/search?source=auto&query=%s"
-  },
-  {
-    "t": [
-      "lidf",
-      "lingf"
-    ],
-    "s": "Linguee Deutsch <-> Français (German  <-> French)",
-    "c": "Translation",
-    "r": 32,
-    "u": "https://www.linguee.de/deutsch-franzoesisch/search?source=auto&query=%s"
-  },
-  {
-    "t": "lied",
-    "s": "linguee.com German - English",
-    "c": "Online Services",
-    "r": 46,
-    "u": "https://www.linguee.de/deutsch-englisch/search?source=englisch&query=%s"
   },
   {
     "t": [
@@ -5548,36 +5404,26 @@ export const topBangs: BangItem[] = [
     ],
     "s": "linguee",
     "c": "Research",
-    "r": 41,
+    "r": 48,
     "u": "https://www.linguee.com/english-french/search?source=auto&query=%s"
   },
   {
     "t": "linbr",
     "s": "Linguee",
     "c": "Research",
-    "r": 27,
+    "r": 39,
     "u": "https://www.linguee.com.br/portugues-ingles/search?source=auto&query=%s"
   },
   {
-    "t": "linen",
-    "s": "Linguee English - Dutch",
-    "c": "Research",
-    "r": 23,
-    "u": "https://www.linguee.com/english-dutch/search?source=auto&query=%s"
-  },
-  {
-    "t": "ling",
-    "s": "Ling.pl Angielsko-Polski",
-    "c": "Research",
-    "r": 29,
-    "u": "https://ling.pl/slownik/angielsko-polski/%s"
-  },
-  {
-    "t": "linge",
-    "s": "linguee",
+    "t": [
+      "lineg",
+      "liende",
+      "tlenge"
+    ],
+    "s": "Linguee",
     "c": "Online Services",
-    "r": 25,
-    "u": "https://www.linguee.com/deutsch-englisch/search?source=auto&query=%s"
+    "r": 20,
+    "u": "https://www.linguee.com/english-german/search?source=auto&query=%s"
   },
   {
     "t": [
@@ -5586,52 +5432,48 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Linguee (Fr-En)",
     "c": "Research",
-    "r": 25,
+    "r": 20,
     "u": "https://www.linguee.fr/francais-anglais/search?source=auto&query=%s"
   },
   {
     "t": "lite",
     "s": "DuckDuckGo Lite",
     "c": "Online Services",
-    "r": 234,
+    "r": 172,
     "u": "https://duckduckgo.com/lite?q=%s"
-  },
-  {
-    "t": "livec",
-    "s": "LiveChart.me",
-    "c": "Multimedia",
-    "r": 22,
-    "u": "https://www.livechart.me/search?q=%s"
   },
   {
     "t": "lobsters",
     "s": "Lobsters",
     "c": "News",
-    "r": 70,
+    "r": 38,
     "u": "https://lobste.rs/search?q=%s"
   },
   {
     "t": [
-      "log",
-      "logeion"
+      "local",
+      "glocal"
     ],
-    "s": "Logeion",
-    "c": "Research",
-    "r": 35,
-    "u": "https://logeion.uchicago.edu/%s"
+    "s": "Google Local",
+    "c": "Online Services",
+    "r": 25,
+    "u": "https://local.google.com/maps?f=q&source=s_q&geocode=&q=%s"
   },
   {
-    "t": "lor",
+    "t": [
+      "lor",
+      "лор"
+    ],
     "s": "Linux.org.ru",
     "c": "Tech",
-    "r": 62,
+    "r": 25,
     "u": "https://www.linux.org.ru/search.jsp?q=%s&range=ALL&interval=ALL&user=&_usertopic=on"
   },
   {
     "t": "lowes",
     "s": "Lowes",
     "c": "Shopping",
-    "r": 124,
+    "r": 123,
     "u": "https://www.lowes.com/SearchCatalogDisplay?Ntt=%s#!"
   },
   {
@@ -5642,7 +5484,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "LibraryThing",
     "c": "Multimedia",
-    "r": 23,
+    "r": 163,
     "u": "https://www.librarything.com/search.php?searchtype=work&search=%s"
   },
   {
@@ -5652,33 +5494,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Lurkmoar",
     "c": "Entertainment",
-    "r": 25,
+    "r": 31,
     "u": "http://lurkmore.to/index.php?search=%s"
   },
   {
     "t": "lutris",
     "s": "Lutris - Open Gaming Platform",
     "c": "Entertainment",
-    "r": 41,
-    "u": "https://lutris.net/games/?q=%s"
-  },
-  {
-    "t": "lycos",
-    "s": "Lycos",
-    "c": "Online Services",
     "r": 20,
-    "u": "https://search.lycos.com/web?q=%s"
-  },
-  {
-    "t": [
-      "lyrics",
-      "lyricwiki",
-      "lyricswiki"
-    ],
-    "s": "Lyric Wiki",
-    "c": "Multimedia",
-    "r": 27,
-    "u": "https://lyrics.wikia.com/Special:Search?search=%s&fulltext=Search"
+    "u": "https://lutris.net/games/?q=%s"
   },
   {
     "t": [
@@ -5687,27 +5511,35 @@ export const topBangs: BangItem[] = [
       "map",
       "gmap",
       "gmaps",
+      "гкарты",
       "googlemap",
       "googlemaps"
     ],
     "s": "Google Maps",
     "c": "Online Services",
-    "r": 27656,
+    "r": 29363,
     "u": "https://maps.google.com/maps?q=%s"
   },
   {
     "t": "ma",
     "s": "Memory Alpha",
     "c": "Entertainment",
-    "r": 237,
+    "r": 215,
     "u": "http://en.memory-alpha.org/wiki/Special:Search?search=%s&fulltext=Search"
   },
   {
     "t": "mab",
     "s": "Encyclopaedia metallum",
     "c": "Multimedia",
-    "r": 143,
+    "r": 117,
     "u": "https://www.metal-archives.com/search?type=band_name&searchString=%s"
+  },
+  {
+    "t": "mabiwiki",
+    "s": "Mabinogi World Wiki",
+    "c": "Entertainment",
+    "r": 49,
+    "u": "https://wiki.mabinogiworld.com/index.php?search=%s"
   },
   {
     "t": [
@@ -5716,40 +5548,39 @@ export const topBangs: BangItem[] = [
     ],
     "s": "MAC address lookup",
     "c": "Tech",
-    "r": 34,
+    "r": 23,
     "u": "https://www.macvendorlookup.com/search/%s"
-  },
-  {
-    "t": "macrumors",
-    "s": "MacRumors",
-    "c": "Tech",
-    "r": 33,
-    "u": "https://www.macrumors.com/search/?s=%s"
   },
   {
     "t": "mail",
     "s": "Google Mail",
     "c": "Online Services",
-    "r": 1045,
+    "r": 994,
     "u": "https://mail.google.com/mail/u/0/#inbox%s:"
-  },
-  {
-    "t": "mailru",
-    "s": "go.mail.ru",
-    "c": "Online Services",
-    "r": 25,
-    "u": "https://go.mail.ru/search?fm=1&q=%s"
   },
   {
     "t": [
       "mal",
+      "mala",
       "malist",
       "myanimelist"
     ],
     "s": "MyAnimeList",
     "c": "News",
-    "r": 1430,
+    "r": 1688,
     "u": "https://myanimelist.net/anime.php?q=%s"
+  },
+  {
+    "t": [
+      "mal",
+      "malall",
+      "malist",
+      "myanimelist"
+    ],
+    "s": "MyAnimeList Search All",
+    "c": "Entertainment",
+    "r": 22,
+    "u": "https://myanimelist.net/search/all?q=%s"
   },
   {
     "t": [
@@ -5759,7 +5590,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Arch manual pages",
     "c": "Tech",
-    "r": 483,
+    "r": 262,
     "u": "https://man.archlinux.org/search?q=%s&go=Go"
   },
   {
@@ -5769,63 +5600,42 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Man Page",
     "c": "Tech",
-    "r": 302,
+    "r": 257,
     "u": "https://manpage.me/?q=%s"
   },
   {
     "t": "man7",
     "s": "The Linux man-pages project",
     "c": "Tech",
-    "r": 40,
+    "r": 33,
     "u": "https://duckduckgo.com/?q=%s+site%3Aman7.org%2Flinux%2Fman-pages"
-  },
-  {
-    "t": "mangadex",
-    "s": "https://mangadex.org/",
-    "c": "Entertainment",
-    "r": 32,
-    "u": "https://mangadex.org/search?tag_mode_exc=any&tag_mode_inc=all&title=%s"
   },
   {
     "t": "mankier",
     "s": "Mankier",
     "c": "Tech",
-    "r": 66,
-    "u": "https://www.mankier.com/?q=%s"
-  },
-  {
-    "t": "manned",
-    "s": "Manned",
-    "c": "Tech",
-    "r": 30,
-    "u": "https://manned.org/browse/search?q=%s"
-  },
-  {
-    "t": "maps",
-    "s": "Google Maps",
-    "c": "Online Services",
-    "r": 32117,
-    "u": "https://google.com/maps?q=%s"
+    "r": 32,
+    "u": "http://www.mankier.com/?q=%s"
   },
   {
     "t": "mapsfr",
     "s": "Google Maps FR",
     "c": "Research",
-    "r": 41,
+    "r": 90,
     "u": "https://maps.google.com/maps?hl=fr&q=%s"
   },
   {
     "t": "mapsuk",
     "s": "Google Maps UK",
     "c": "Online Services",
-    "r": 54,
+    "r": 60,
     "u": "https://maps.google.co.uk/maps?q=%s"
   },
   {
     "t": "mapy",
     "s": "Mapy.cz",
     "c": "Online Services",
-    "r": 228,
+    "r": 257,
     "u": "https://mapy.cz/zakladni?q=%s"
   },
   {
@@ -5835,7 +5645,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Marktplaats",
     "c": "Shopping",
-    "r": 83,
+    "r": 64,
     "u": "https://www.marktplaats.nl/z.html?query=%s"
   },
   {
@@ -5848,28 +5658,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Metal Archives",
     "c": "Multimedia",
-    "r": 667,
+    "r": 617,
     "u": "https://www.metal-archives.com/search?searchString=%s&type=band_name"
   },
   {
     "t": "mario",
     "s": "Super Mario Wiki",
     "c": "Entertainment",
-    "r": 68,
+    "r": 53,
     "u": "https://www.mariowiki.com/%s"
-  },
-  {
-    "t": "mariowiki",
-    "s": "Super Mario Wiki",
-    "c": "Entertainment",
-    "r": 32,
-    "u": "http://www.mariowiki.com/index.php?title=Special%3ASearch&search=%s&go=Go"
   },
   {
     "t": "maven",
     "s": "Maven Central Repository",
     "c": "Tech",
-    "r": 48,
+    "r": 54,
     "u": "http://search.maven.org/#search|ga|1|%s"
   },
   {
@@ -5879,24 +5682,31 @@ export const topBangs: BangItem[] = [
     ],
     "s": "MusicBrainz",
     "c": "Multimedia",
-    "r": 284,
+    "r": 269,
     "u": "https://musicbrainz.org/search/textsearch.html?type=artist&query=%s&handlearguments=1"
   },
   {
+    "t": "mbartist",
+    "s": "MusicBrainz Artists",
+    "c": "Multimedia",
+    "r": 47,
+    "u": "https://musicbrainz.org/search?query=%s&type=artist"
+  },
+  {
     "t": [
-      "mbfc",
-      "mediabias"
+      "mblue",
+      "meteoblue"
     ],
-    "s": "Media Bias Fact Check",
+    "s": "meteoblue",
     "c": "News",
-    "r": 24,
-    "u": "https://mediabiasfactcheck.com/?s=%s"
+    "r": 26,
+    "u": "https://www.meteoblue.com/?q=%s"
   },
   {
     "t": "mbr",
     "s": "MusicBrainz Releases",
     "c": "Multimedia",
-    "r": 46,
+    "r": 36,
     "u": "http://musicbrainz.org/search?type=release&query=%s&handlearguments=1"
   },
   {
@@ -5906,15 +5716,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Metacritic",
     "c": "Online Services",
-    "r": 170,
-    "u": "http://www.metacritic.com/search/all/%s/results"
-  },
-  {
-    "t": "mch",
-    "s": "Karten der Schweiz",
-    "c": "Online Services",
-    "r": 29,
-    "u": "https://map.geo.admin.ch/?swisssearch=%s"
+    "r": 178,
+    "u": "https://www.metacritic.com/search/all/%s/results"
   },
   {
     "t": [
@@ -5925,18 +5728,31 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Magic Card Market",
     "c": "Shopping",
-    "r": 80,
+    "r": 84,
     "u": "https://www.cardmarket.com/en/Magic/Products/Search?searchString=%s"
+  },
+  {
+    "t": "mcmods",
+    "s": "Curseforge",
+    "c": "Entertainment",
+    "r": 21,
+    "u": "https://www.curseforge.com/minecraft/mc-mods/search?search=%s"
+  },
+  {
+    "t": "mcu",
+    "s": "Marvel Cinematic Universe wiki",
+    "c": "Entertainment",
+    "r": 34,
+    "u": "https://marvelcinematicuniverse.wikia.com/wiki/Special:Search?query=%s"
   },
   {
     "t": [
       "mcw",
-      "mcwiki",
-      "minecratwiki"
+      "mcwiki"
     ],
     "s": "Official Minecraft Wiki",
     "c": "Research",
-    "r": 155,
+    "r": 119,
     "u": "https://minecraft.gamepedia.com/index.php?search=%s"
   },
   {
@@ -5946,27 +5762,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Mapy.cz",
     "c": "Online Services",
-    "r": 28,
+    "r": 32,
     "u": "https://mapy.cz/?q=%s"
-  },
-  {
-    "t": [
-      "md",
-      "msd",
-      "posh",
-      "msdocs",
-      "dotnet"
-    ],
-    "s": "Microsoft Docs",
-    "c": "Tech",
-    "r": 46,
-    "u": "https://learn.microsoft.com/en-us/search/?terms=%s"
   },
   {
     "t": "mdbg",
     "s": "MDBG Dictionary",
     "c": "Research",
-    "r": 58,
+    "r": 107,
     "u": "https://www.mdbg.net/chinese/dictionary?page=worddict&wdrst=0&wdqb=%s"
   },
   {
@@ -5977,84 +5780,63 @@ export const topBangs: BangItem[] = [
     ],
     "s": "JavaScript Docs",
     "c": "Tech",
-    "r": 3963,
+    "r": 2940,
     "u": "https://developer.mozilla.org/search?q=%s"
   },
   {
     "t": "mdl",
     "s": "MyDramaList",
     "c": "Entertainment",
-    "r": 95,
+    "r": 129,
     "u": "http://mydramalist.com/browse/all?sort[]=relevance&q=%s"
-  },
-  {
-    "t": "mdu",
-    "s": "Manual do Usuário",
-    "c": "News",
-    "r": 33,
-    "u": "https://manualdousuario.net/?s=%s"
-  },
-  {
-    "t": "mdx",
-    "s": "Mangadex",
-    "c": "Entertainment",
-    "r": 38,
-    "u": "https://mangadex.org/search?title=%s"
-  },
-  {
-    "t": "me",
-    "s": "Mass Effect Wiki",
-    "c": "Entertainment",
-    "r": 22,
-    "u": "https://masseffect.wikia.com/wiki/Special:Search?search=%s&fulltext=Search"
   },
   {
     "t": "mediawiki",
     "s": "MediaWiki",
     "c": "Tech",
-    "r": 28,
+    "r": 34,
     "u": "https://www.mediawiki.org/w/index.php?search=%s"
   },
   {
     "t": "menards",
     "s": "Menards",
     "c": "Shopping",
-    "r": 32,
+    "r": 87,
     "u": "https://www.menards.com/main/search.html?search=%s"
   },
   {
     "t": "mercadolibrear",
     "s": "MercadoLibre",
     "c": "Shopping",
-    "r": 36,
+    "r": 39,
     "u": "http://listado.mercadolibre.com.ar/%s#D[A:%s]"
-  },
-  {
-    "t": "mercadolibrecl",
-    "s": "Mercadolibre.cl",
-    "c": "Shopping",
-    "r": 52,
-    "u": "http://listado.mercadolibre.cl/%s#D[A:%s]"
   },
   {
     "t": "mercari",
     "s": "mercari US",
     "c": "Shopping",
-    "r": 30,
+    "r": 51,
     "u": "https://www.mercari.com/search/?keyword=%s"
   },
   {
     "t": "mercarijp",
     "s": "mercari JP",
     "c": "Shopping",
-    "r": 53,
+    "r": 40,
     "u": "https://www.mercari.com/jp/search/?keyword=%s"
+  },
+  {
+    "t": "meteofr",
+    "s": "Météo-France",
+    "c": "News",
+    "r": 26,
+    "u": "https://www.meteofrance.com/recherche/resultats?facet=previsions&lieuId=&lieuType=&search-type=previsions&query=%s"
   },
   {
     "t": "mfc",
     "s": "MyFigureCollection",
     "c": "Online Services",
-    "r": 30,
+    "r": 46,
     "u": "https://myfigurecollection.net/browse.v4.php?keywords=%s"
   },
   {
@@ -6075,14 +5857,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "myinstants",
     "c": "Multimedia",
-    "r": 32,
+    "r": 23,
     "u": "https://www.myinstants.com/search/?name=%s"
   },
   {
     "t": "microcenter",
     "s": "Micro Center",
     "c": "Shopping",
-    "r": 41,
+    "r": 50,
     "u": "https://www.microcenter.com/search/search_results.phtml?Ntt=%s"
   },
   {
@@ -6092,28 +5874,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Official Minecraft Wiki",
     "c": "Entertainment",
-    "r": 644,
+    "r": 651,
     "u": "http://minecraft.wiki?search=%s"
   },
   {
     "t": "minecraftwiki",
     "s": "Minecraft Wiki",
     "c": "Entertainment",
-    "r": 110,
+    "r": 102,
     "u": "http://minecraft.wiki?search=%s&title=Special%3ASearch&go=Go"
   },
   {
     "t": "mktw",
     "s": "MarketWatch",
     "c": "News",
-    "r": 120,
+    "r": 171,
     "u": "http://www.marketwatch.com/investing/stock/%s"
+  },
+  {
+    "t": "ml",
+    "s": "Google Maps Lite",
+    "c": "Online Services",
+    "r": 28,
+    "u": "https://google.com/maps/search/%s?force=canvas"
   },
   {
     "t": "mlar",
     "s": "Mercado Libre Argentina",
     "c": "Shopping",
-    "r": 470,
+    "r": 303,
     "u": "http://listado.mercadolibre.com.ar/%s"
   },
   {
@@ -6124,7 +5913,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Mercado Livre",
     "c": "Online Services",
-    "r": 226,
+    "r": 275,
     "u": "https://lista.mercadolivre.com.br/%s"
   },
   {
@@ -6134,7 +5923,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Mercado Libre Colombia",
     "c": "Shopping",
-    "r": 24,
+    "r": 70,
     "u": "https://listado.mercadolibre.com.co/%s"
   },
   {
@@ -6150,14 +5939,14 @@ export const topBangs: BangItem[] = [
       "mercadolibremx"
     ],
     "s": "Mercadolibre México",
-    "r": 114,
+    "r": 118,
     "u": "https://listado.mercadolibre.com.mx/%s"
   },
   {
     "t": "mlve",
     "s": "Mercado Libre Venezuela",
     "c": "Shopping",
-    "r": 31,
+    "r": 27,
     "u": "https://listado.mercadolibre.com.ve/%s"
   },
   {
@@ -6167,29 +5956,33 @@ export const topBangs: BangItem[] = [
     ],
     "s": "McMaster-Carr",
     "c": "Shopping",
-    "r": 122,
+    "r": 118,
     "u": "https://www.mcmaster.com/#%s"
+  },
+  {
+    "t": [
+      "mml",
+      "malm",
+      "manga"
+    ],
+    "s": "MyAnimeList Manga",
+    "c": "Multimedia",
+    "r": 102,
+    "u": "https://myanimelist.net/manga.php?q=%s"
   },
   {
     "t": "moby",
     "s": "MobyGames",
     "c": "Entertainment",
-    "r": 244,
+    "r": 214,
     "u": "https://www.mobygames.com/search/quick?q=%s"
   },
   {
     "t": "mobygames",
     "s": "Moby Games",
     "c": "Entertainment",
-    "r": 91,
+    "r": 72,
     "u": "https://www.mobygames.com/search/quick?q=%s&x=0&y=0"
-  },
-  {
-    "t": "mojeek",
-    "s": "mojeek",
-    "c": "Online Services",
-    "r": 42,
-    "u": "https://www.mojeek.com/search?q=%s"
   },
   {
     "t": [
@@ -6198,36 +5991,46 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Le Monde",
     "c": "News",
-    "r": 66,
+    "r": 77,
     "u": "https://www.lemonde.fr/recherche/?search_keywords=%s"
   },
   {
     "t": "mouser",
     "s": "Mouser Electronics",
     "c": "Shopping",
-    "r": 55,
+    "r": 37,
     "u": "http://www.mouser.com/Search/Refine.aspx?Keyword=%s"
   },
   {
     "t": "mr",
     "s": "Mac Rumors",
     "c": "Tech",
-    "r": 68,
+    "r": 100,
     "u": "https://www.macrumors.com/search?s=%s"
   },
   {
     "t": "msg",
     "s": "messenger.com",
     "c": "Online Services",
-    "r": 123,
+    "r": 121,
     "u": "https://www.messenger.com/t/%s"
   },
   {
     "t": "msocial",
     "s": "Mastodon Social",
     "c": "Online Services",
-    "r": 107,
+    "r": 154,
     "u": "https://mastodon.social/tags/%s"
+  },
+  {
+    "t": [
+      "mt",
+      "multitran"
+    ],
+    "s": "Multitran",
+    "c": "Research",
+    "r": 30,
+    "u": "https://www.multitran.com/m.exe?s=%s"
   },
   {
     "t": [
@@ -6242,14 +6045,42 @@ export const topBangs: BangItem[] = [
     ],
     "s": "magiccards.info",
     "c": "Entertainment",
-    "r": 4447,
+    "r": 3951,
     "u": "https://scryfall.com/search?q=%s"
+  },
+  {
+    "t": [
+      "mtgg",
+      "magic",
+      "gatherer"
+    ],
+    "s": "Gatherer",
+    "c": "Entertainment",
+    "r": 24,
+    "u": "https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%s]"
+  },
+  {
+    "t": "mtgwiki",
+    "s": "MTG Salvation",
+    "c": "Entertainment",
+    "r": 31,
+    "u": "https://mtgsalvation.gamepedia.com/index.php?search=%s"
+  },
+  {
+    "t": [
+      "muo",
+      "makeuseof"
+    ],
+    "s": "MakeUseOf",
+    "c": "Tech",
+    "r": 31,
+    "u": "https://www.makeuseof.com/?s=%s"
   },
   {
     "t": "musescore",
     "s": "MuseScore.com",
     "c": "Multimedia",
-    "r": 69,
+    "r": 57,
     "u": "https://musescore.com/sheetmusic?text=%s"
   },
   {
@@ -6259,7 +6090,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "The Maven Repository",
     "c": "Tech",
-    "r": 192,
+    "r": 172,
     "u": "https://mvnrepository.com/search?q=%s"
   },
   {
@@ -6273,40 +6104,34 @@ export const topBangs: BangItem[] = [
     ],
     "s": "http://www.merriam-webster.com/",
     "c": "Research",
-    "r": 4060,
+    "r": 3804,
     "u": "https://www.merriam-webster.com/dictionary/%s"
   },
   {
     "t": "mwt",
     "s": "Thesaurus by Merriam-Webster ",
     "c": "Research",
-    "r": 183,
+    "r": 163,
     "u": "https://www.merriam-webster.com/thesaurus/%s"
   },
   {
     "t": "mydealz",
     "s": "MyDealz",
     "c": "Shopping",
-    "r": 41,
+    "r": 36,
     "u": "https://www.mydealz.de/search?q=%s"
-  },
-  {
-    "t": "mysql",
-    "s": "MySQL.com",
-    "c": "Tech",
-    "r": 21,
-    "u": "/?q=%s+site:dev.mysql.com"
   },
   {
     "t": [
       "myt",
       "ytm",
+      "ютм",
       "ytmu",
       "ytmusic"
     ],
     "s": "YouTube Music",
     "c": "Multimedia",
-    "r": 5263,
+    "r": 5294,
     "u": "https://music.youtube.com/search?q=%s"
   },
   {
@@ -6319,49 +6144,49 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo news",
     "c": "News",
-    "r": 777,
+    "r": 642,
     "u": "https://duckduckgo.com/?q=%s&iar=news&ia=news"
   },
   {
     "t": "namemc",
     "s": "NameMC",
     "c": "Entertainment",
-    "r": 97,
+    "r": 109,
     "u": "https://de.namemc.com/s?%s"
   },
   {
     "t": "namu",
     "s": "namuwiki",
     "c": "Research",
-    "r": 2344,
+    "r": 2620,
     "u": "https://namu.wiki/go/%s"
   },
   {
     "t": "naob",
     "s": "NAOB – Det Norske Akademis ordbok",
     "c": "Research",
-    "r": 57,
+    "r": 68,
     "u": "https://www.naob.no/s%C3%B8k/%s"
   },
   {
     "t": "naver",
     "s": "Naver",
     "c": "Online Services",
-    "r": 4005,
-    "u": "http://search.naver.com/search.naver?where=nexearch&sm=osd&ie={inputEncoding}&query=%s"
+    "r": 3633,
+    "u": "https://search.naver.com/search.naver?where=nexearch&sm=osd&ie={inputEncoding}&query=%s"
   },
   {
     "t": "nba",
     "s": "NBA.com",
     "c": "Entertainment",
-    "r": 66,
+    "r": 27,
     "u": "https://www.nba.com/search#/%s"
   },
   {
     "t": "nbc",
     "s": "NotebookCheck",
     "c": "Tech",
-    "r": 26,
+    "r": 41,
     "u": "https://www.notebookcheck.net/Google-Search.36690.0.html?q=%s"
   },
   {
@@ -6371,28 +6196,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Namecheap",
     "c": "Shopping",
-    "r": 31,
+    "r": 21,
     "u": "https://www.namecheap.com/domains/registration/results.aspx?domain=%s"
   },
   {
     "t": "ncbi",
     "s": "NCBI",
     "c": "Research",
-    "r": 28,
+    "r": 33,
     "u": "https://www.ncbi.nlm.nih.gov/gquery/?term=%s"
   },
   {
-    "t": "ncvi",
-    "s": "Nicovideo jp",
-    "c": "Multimedia",
-    "r": 26,
-    "u": "https://www.nicovideo.jp/search/%s?track=nicouni_search_keyword"
+    "t": "ndic",
+    "s": "Naver English Dictionary",
+    "c": "Research",
+    "r": 46,
+    "u": "https://endic.naver.com/search.nhn?query=%s"
   },
   {
     "t": "ndtv",
     "s": "NDTV",
     "c": "News",
-    "r": 49,
+    "r": 47,
     "u": "https://ndtv.com/topic/%s"
   },
   {
@@ -6402,14 +6227,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Newegg",
     "c": "Shopping",
-    "r": 210,
+    "r": 79,
     "u": "https://www.newegg.com/Product/ProductList.aspx?Submit=ENE&DEPA=0&Description=%s"
   },
   {
     "t": "newgrounds",
     "s": "Newgrounds",
     "c": "Entertainment",
-    "r": 41,
+    "r": 35,
     "u": "https://www.newgrounds.com/search/summary?suitabilities=etm&terms=%s"
   },
   {
@@ -6420,7 +6245,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Netflix",
     "c": "Entertainment",
-    "r": 254,
+    "r": 250,
     "u": "https://www.netflix.com/search?q=%s"
   },
   {
@@ -6431,8 +6256,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "NetHack Wiki",
     "c": "Entertainment",
-    "r": 20,
+    "r": 82,
     "u": "https://nethackwiki.com/mediawiki/index.php?search=%s"
+  },
+  {
+    "t": "nhk",
+    "s": "NHK News Web",
+    "c": "News",
+    "r": 25,
+    "u": "https://cgi2.nhk.or.jp/news/nsearch/query.cgi?col=news&st=1&rf=1&charset=utf-8&qt=%s&search.x=-318&search.y=-183"
   },
   {
     "t": [
@@ -6441,14 +6273,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Nico Nico Douga",
     "c": "Multimedia",
-    "r": 741,
+    "r": 1032,
     "u": "https://www.nicovideo.jp/search/%s"
   },
   {
     "t": "nicodic",
     "s": "Nico Nico Pedia",
     "c": "Entertainment",
-    "r": 22,
+    "r": 62,
     "u": "https://dic.nicovideo.jp/s/al/t/%s/rev_created/desc/1-"
   },
   {
@@ -6459,15 +6291,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "NixOs Wiki",
     "c": "Tech",
-    "r": 181,
+    "r": 96,
     "u": "https://nixos.wiki/index.php?search=%s"
   },
   {
     "t": "nixopt",
     "s": "NixOS options",
     "c": "Tech",
-    "r": 212,
-    "u": "https://nixos.org/nixos/options.html#%s"
+    "r": 386,
+    "u": "https://search.nixos.org/options?query=%s"
   },
   {
     "t": [
@@ -6476,8 +6308,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "NixOS Packages",
     "c": "Tech",
-    "r": 4127,
+    "r": 3375,
     "u": "https://nixos.org/nixos/packages.html?query=%s"
+  },
+  {
+    "t": "njuskalo",
+    "s": "Njuskalo.hr",
+    "c": "Shopping",
+    "r": 22,
+    "u": "https://www.njuskalo.hr/?ctl=search_ads&keywords=%s"
   },
   {
     "t": [
@@ -6487,32 +6326,24 @@ export const topBangs: BangItem[] = [
     ],
     "s": "nLab",
     "c": "Research",
-    "r": 87,
+    "r": 78,
     "u": "https://ncatlab.org/nlab/search?query=%s"
-  },
-  {
-    "t": [
-      "nlife",
-      "ninlife",
-      "nintendolife"
-    ],
-    "s": "Nintendo Life",
-    "c": "Tech",
-    "r": 47,
-    "u": "https://www.nintendolife.com/search?q=%s&submit=Go"
   },
   {
     "t": "nm",
     "s": "Nexus Mods",
     "c": "Entertainment",
-    "r": 113,
+    "r": 50,
     "u": "https://www.nexusmods.com/search/?gsearch=%s&gsearchtype=mods"
   },
   {
-    "t": "nmap",
+    "t": [
+      "nmap",
+      "navm"
+    ],
     "s": "Naver Map",
     "c": "Online Services",
-    "r": 39,
+    "r": 51,
     "u": "https://map.naver.com/?query=%s"
   },
   {
@@ -6522,35 +6353,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Minecraft Name History",
     "c": "Entertainment",
-    "r": 23,
+    "r": 29,
     "u": "https://namemc.com/s?%s"
   },
   {
     "t": "node",
     "s": "node.js docs",
     "c": "Tech",
-    "r": 66,
+    "r": 40,
     "u": "https://nodejs.org/api/%s.html"
   },
   {
     "t": "nook",
     "s": "Nookipedia",
     "c": "Entertainment",
-    "r": 55,
+    "r": 66,
     "u": "http://nookipedia.com/w/index.php?title=Special%3ASearch&search=%s"
   },
   {
     "t": "nos",
     "s": "NOS",
     "c": "News",
-    "r": 43,
+    "r": 31,
     "u": "https://nos.nl/zoeken/?q=%s"
   },
   {
     "t": "note",
     "s": "note",
     "c": "Entertainment",
-    "r": 103,
+    "r": 43,
     "u": "https://note.mu/search?context=note&mode=search&q=%s"
   },
   {
@@ -6560,28 +6391,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "npm",
     "c": "Tech",
-    "r": 3263,
+    "r": 2053,
     "u": "https://www.npmjs.com/search?q=%s"
   },
   {
     "t": "npmd",
     "s": "NPM Direct",
     "c": "Tech",
-    "r": 115,
+    "r": 82,
     "u": "https://npmjs.com/package/%s"
   },
   {
     "t": "npr",
     "s": "NPR.org",
     "c": "News",
-    "r": 158,
+    "r": 123,
     "u": "https://www.npr.org/search/index.php?query=%s"
   },
   {
     "t": "nr",
     "s": "Nixpkgs Repository",
     "c": "Tech",
-    "r": 90,
+    "r": 256,
     "u": "https://github.com/NixOS/nixpkgs/search?q=%s"
   },
   {
@@ -6591,79 +6422,64 @@ export const topBangs: BangItem[] = [
     ],
     "s": "NetrunnerDB",
     "c": "Entertainment",
-    "r": 641,
+    "r": 209,
     "u": "https://netrunnerdb.com/find/?q=%s"
   },
   {
     "t": "nrk",
     "s": "NRK",
     "c": "News",
-    "r": 142,
+    "r": 89,
     "u": "https://www.nrk.no/sok/?q=%s"
-  },
-  {
-    "t": [
-      "nsf",
-      "safeweb",
-      "nortonsafe",
-      "nortonsafeweb"
-    ],
-    "s": "Norton Safe Web",
-    "c": "Online Services",
-    "r": 41,
-    "u": "https://safeweb.norton.com/report/show?url=%s"
   },
   {
     "t": "nsfw",
     "s": "DuckDuckGo Safe Off",
     "c": "Online Services",
-    "r": 44,
+    "r": 99,
     "u": "https://duckduckgo.com/?q=%s&kp=-2&ia=web"
   },
   {
     "t": "nsn",
     "s": "NationStates",
     "c": "Entertainment",
-    "r": 21,
+    "r": 436,
     "u": "https://nationstates.net/nation=%s"
   },
   {
     "t": "nu",
     "s": "Nu.nl",
     "c": "News",
-    "r": 30,
+    "r": 25,
     "u": "http://www.nu.nl/zoeken/?q=%s"
   },
   {
     "t": "nuget",
     "s": "nuget gallery",
     "c": "Tech",
-    "r": 127,
+    "r": 115,
     "u": "https://nuget.org/packages?q=%s&sortOrder=package-download-count"
+  },
+  {
+    "t": "numista",
+    "s": "Numista",
+    "c": "Research",
+    "r": 23,
+    "u": "https://en.numista.com/catalogue/index.php?r=%s&mode=simplifie&p=1"
   },
   {
     "t": "numpy",
     "s": "numpy",
     "c": "Tech",
-    "r": 41,
+    "r": 37,
     "u": "https://docs.scipy.org/doc/numpy/search.html?q=%s&check_keywords=yes&area=default"
   },
   {
     "t": "nv",
     "s": "Naver",
     "c": "Online Services",
-    "r": 196,
+    "r": 182,
     "u": "http://m.search.naver.com/search.naver?query=%s):"
-  },
-  {
-    "t": [
-      "nvu",
-      "novelupdates"
-    ],
-    "s": "Novel updates",
-    "c": "Multimedia",
-    "r": 61,
-    "u": "https://www.novelupdates.com/?s=%s&post_type=seriesplans"
   },
   {
     "t": [
@@ -6673,64 +6489,60 @@ export const topBangs: BangItem[] = [
     ],
     "s": "NOAA",
     "c": "News",
-    "r": 194,
+    "r": 171,
     "u": "https://forecast.weather.gov/zipcity.php?inputstring=%s"
   },
   {
     "t": "nxi",
     "s": "Next INpact",
     "c": "News",
-    "r": 40,
+    "r": 33,
     "u": "https://www.nextinpact.com/recherche?_search=%s"
   },
   {
     "t": "nypost",
     "s": "NYPost",
     "c": "News",
-    "r": 74,
+    "r": 89,
     "u": "https://nypost.com/search/%s/"
   },
   {
     "t": "nyt",
     "s": "New York Times",
     "c": "News",
-    "r": 1141,
-    "u": "https://query.nytimes.com/search/sitesearch?query=%s&srchst=cse"
+    "r": 762,
+    "u": "http://query.nytimes.com/search/sitesearch?query=%s&srchst=cse"
   },
   {
-    "t": "nytimes",
+    "t": [
+      "nyt",
+      "nytimes"
+    ],
     "s": "The New York Times",
     "c": "News",
-    "r": 121,
+    "r": 53,
     "u": "https://www.nytimes.com/search?query=%s"
   },
   {
     "t": "o",
     "s": "OneLook.com",
     "c": "Research",
-    "r": 358,
+    "r": 393,
     "u": "https://onelook.com/?w=%s&ls=a"
   },
   {
     "t": "oald",
     "s": "Oxford Advanced Learner's Dictionary",
     "c": "Research",
-    "r": 122,
+    "r": 156,
     "u": "https://www.oxfordlearnersdictionaries.com/search/english/?q=%s"
   },
   {
     "t": "obs",
     "s": "openSUSE Build Service",
     "c": "Tech",
-    "r": 21,
+    "r": 39,
     "u": "https://build.opensuse.org/search?search_text=%s"
-  },
-  {
-    "t": "ocaml",
-    "s": "OCaml Lib Ref",
-    "c": "Tech",
-    "r": 40,
-    "u": "https://caml.inria.fr/pub/docs/manual-ocaml/libref/%s.html"
   },
   {
     "t": [
@@ -6739,22 +6551,43 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Octopart",
     "c": "Shopping",
-    "r": 69,
+    "r": 53,
     "u": "https://octopart.com/search?q=%s"
+  },
+  {
+    "t": "odoo",
+    "s": "Odoo Apps",
+    "c": "Tech",
+    "r": 35,
+    "u": "https://www.odoo.com/apps?search=%s"
   },
   {
     "t": "oed",
     "s": "OED - Oxford English Dictionary",
     "c": "Research",
-    "r": 110,
+    "r": 66,
     "u": "https://www.oed.com/search?searchType=dictionary&q=%s&_searchBtn=Search"
   },
   {
     "t": "oeis",
     "s": "The On-Line Encyclopedia of Integer Sequences",
     "c": "Online Services",
-    "r": 91,
+    "r": 90,
     "u": "https://oeis.org/search?q=%s&language=english&go=Search"
+  },
+  {
+    "t": "ofdb",
+    "s": "Online Film Datenbank",
+    "c": "Entertainment",
+    "r": 39,
+    "u": "https://www.ofdb.de/view.php?SText=%s&Kat=All&page=suchergebnis"
+  },
+  {
+    "t": "ol",
+    "s": "OregonLive",
+    "c": "News",
+    "r": 23,
+    "u": "https://search.oregonlive.com/%s"
   },
   {
     "t": [
@@ -6764,15 +6597,26 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Onelook Reverse Dictionary",
     "c": "Research",
-    "r": 21,
+    "r": 28,
     "u": "https://www.onelook.com/reverse-dictionary.shtml?s=%s"
   },
   {
     "t": "olx",
     "s": "OLX Poland",
     "c": "Shopping",
-    "r": 78,
+    "r": 91,
     "u": "https://www.olx.pl/oferty/q- %s/"
+  },
+  {
+    "t": [
+      "olx",
+      "olxpl",
+      "olxpoland"
+    ],
+    "s": "OLX.pl",
+    "c": "Shopping",
+    "r": 23,
+    "u": "https://www.olx.pl/oferty/q-%s/"
   },
   {
     "t": [
@@ -6782,46 +6626,29 @@ export const topBangs: BangItem[] = [
     ],
     "s": "OMG! Ubuntu!",
     "c": "News",
-    "r": 84,
+    "r": 27,
     "u": "https://www.omgubuntu.co.uk/?s=%s"
   },
   {
     "t": "onelook",
     "s": "OneLook",
     "c": "Research",
-    "r": 152,
+    "r": 101,
     "u": "https://onelook.com/?w=%s"
   },
   {
-    "t": [
-      "onion",
-      "theonion"
-    ],
-    "s": "The Onion",
+    "t": "oni",
+    "s": "Oxygen Not Included Wiki",
     "c": "Entertainment",
-    "r": 24,
-    "u": "https://www.theonion.com/search/?q=%s"
-  },
-  {
-    "t": "onvista",
-    "s": "Onvista",
-    "c": "Online Services",
-    "r": 41,
-    "u": "https://www.onvista.de/suche/?onvHeaderSearchBoxAction=true&searchValue=%s"
+    "r": 35,
+    "u": "http://oxygennotincluded.gamepedia.com/index.php?search=%s"
   },
   {
     "t": "openbsd",
     "s": "OpenBSD",
     "c": "Tech",
-    "r": 27,
+    "r": 54,
     "u": "https://man.openbsd.org/?query=%s"
-  },
-  {
-    "t": "openbsdman",
-    "s": "man.openbsd.org",
-    "c": "Tech",
-    "r": 30,
-    "u": "https://man.openbsd.org/?query=%s&apropos=0&sec=0&arch=default&manpath=OpenBSD-current"
   },
   {
     "t": [
@@ -6830,14 +6657,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "OpenStreetMap",
     "c": "Online Services",
-    "r": 28,
+    "r": 25,
     "u": "http://www.openstreetmap.org/?query=%s"
   },
   {
     "t": "ored",
     "s": "old reddit",
     "c": "Entertainment",
-    "r": 1460,
+    "r": 578,
     "u": "https://old.reddit.com/search?q=%s&sort=relevance&t=all"
   },
   {
@@ -6858,7 +6685,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "openSUSE",
     "c": "Tech",
-    "r": 23,
+    "r": 24,
     "u": "http://software.opensuse.org/search?utf8=✓&q=%s&search_devel=false&search_unsupported=false&baseproject=openSUSE:13.1"
   },
   {
@@ -6872,14 +6699,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Open Street Maps",
     "c": "Online Services",
-    "r": 7553,
+    "r": 8324,
     "u": "https://www.openstreetmap.org/search?query=%s"
   },
   {
     "t": "osmw",
     "s": "OpenStreetMap Wiki",
     "c": "Online Services",
-    "r": 348,
+    "r": 279,
     "u": "http://wiki.openstreetmap.org/w/index.php?title=Special%3ASearch&search=%s"
   },
   {
@@ -6889,21 +6716,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "OpenStreetMap Wiki",
     "c": "Online Services",
-    "r": 90,
+    "r": 142,
     "u": "https://wiki.openstreetmap.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": "osr",
     "s": "Old Reddit (subreddit)",
     "c": "Entertainment",
-    "r": 3308,
+    "r": 3431,
     "u": "https://old.reddit.com/r/%s"
   },
   {
     "t": "osrs",
     "s": "Old School RuneScape Wiki",
     "c": "Entertainment",
-    "r": 4514,
+    "r": 4782,
     "u": "https://oldschool.runescape.wiki/?search=%s&title=Special%3ASearch"
   },
   {
@@ -6913,21 +6740,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Old School Runescape Wiki",
     "c": "Entertainment",
-    "r": 41,
+    "r": 38,
     "u": "https://oldschool.runescape.wiki/?search=%s"
   },
   {
     "t": "osu",
     "s": "osu!",
     "c": "Entertainment",
-    "r": 328,
+    "r": 257,
     "u": "https://osu.ppy.sh/home/search?query=%s"
   },
   {
     "t": "outlook",
     "s": "Outlook",
     "c": "Online Services",
-    "r": 206,
+    "r": 170,
     "u": "https://mail.live.com/default.aspx?skws=hello#fid=flsearch&srch=1&skws=%s&sdr=4&satt=0"
   },
   {
@@ -6940,14 +6767,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "StackOverflow",
     "c": "Tech",
-    "r": 405,
+    "r": 400,
     "u": "https://stackoverflow.com/search?q=%s"
+  },
+  {
+    "t": "owm",
+    "s": "Open Weather Map",
+    "c": "News",
+    "r": 27,
+    "u": "https://openweathermap.org/find?q=%s"
   },
   {
     "t": "oxl",
     "s": "Oxford Advanced Learners' dictionary",
     "c": "Research",
-    "r": 97,
+    "r": 57,
     "u": "https://www.oxfordlearnersdictionaries.com/definition/english/%s_1?isEntryInOtherDict=false"
   },
   {
@@ -6957,14 +6791,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "OzBargain",
     "c": "Shopping",
-    "r": 250,
+    "r": 163,
     "u": "https://www.ozbargain.com.au/search/node/%s"
   },
   {
     "t": "ozon",
     "s": "OZON.ru",
     "c": "Shopping",
-    "r": 54,
+    "r": 59,
     "u": "http://www.ozon.ru/?context=search&text=%s"
   },
   {
@@ -6974,7 +6808,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Pinterest",
     "c": "Online Services",
-    "r": 1713,
+    "r": 1629,
     "u": "https://www.pinterest.com/search/pins/?q=%s"
   },
   {
@@ -6984,7 +6818,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Pitchfork Media",
     "c": "Tech",
-    "r": 36,
+    "r": 67,
     "u": "https://pitchfork.com/search/?query=%s"
   },
   {
@@ -6995,8 +6829,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Arch Package Search",
     "c": "Tech",
-    "r": 781,
-    "u": "https://www.archlinux.org/packages/?sort=&q=%s&maintainer=&flagged="
+    "r": 690,
+    "u": "https://archlinux.org/packages/?sort=&q=%s&maintainer=&flagged="
   },
   {
     "t": [
@@ -7005,21 +6839,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Packagist",
     "c": "Tech",
-    "r": 61,
+    "r": 35,
     "u": "https://packagist.org/search/?q=%s"
   },
   {
     "t": "pandas",
     "s": "Pandas",
     "c": "Tech",
-    "r": 72,
+    "r": 41,
     "u": "https://pandas.pydata.org/pandas-docs/stable/search.html?q=%s&check_keywords=yes&area=default"
   },
   {
     "t": "papers",
     "s": "Google Scholar",
     "c": "Research",
-    "r": 41,
+    "r": 31,
     "u": "http://scholar.google.com/scholar?as_ylo=2000&q=%s&as_sdt=1,5&as_vis=1&num=100"
   },
   {
@@ -7030,8 +6864,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Pinboard",
     "c": "Online Services",
-    "r": 31,
+    "r": 44,
     "u": "https://pinboard.in/search/?query=%s&mine=Search+Mine"
+  },
+  {
+    "t": "pcg",
+    "s": "PC Gamer",
+    "c": "Entertainment",
+    "r": 31,
+    "u": "https://www.pcgamer.com/search/?searchTerm=%s"
   },
   {
     "t": [
@@ -7040,7 +6881,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "PCGamingWiki",
     "c": "Entertainment",
-    "r": 824,
+    "r": 640,
     "u": "https://pcgamingwiki.com/w/index.php?search=%s"
   },
   {
@@ -7050,59 +6891,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "PCPartPicker",
     "c": "Shopping",
-    "r": 61,
+    "r": 36,
     "u": "https://pcpartpicker.com/search/?q=%s"
   },
   {
     "t": "pcs",
     "s": "Pro Cycling Stats",
     "c": "Entertainment",
-    "r": 190,
+    "r": 296,
     "u": "https://www.procyclingstats.com/search.php?term=%s"
-  },
-  {
-    "t": "pd",
-    "s": "The People's Dictionary",
-    "c": "Research",
-    "r": 26,
-    "u": "https://folkets-lexikon.csc.kth.se/folkets/folkets.en.html#lookup&%s&0"
   },
   {
     "t": "pdf",
     "s": "PDFs",
     "c": "Online Services",
-    "r": 67,
+    "r": 70,
     "u": "/?q=%s+filetype:pdf"
-  },
-  {
-    "t": "pep",
-    "s": "Python PEP",
-    "c": "Tech",
-    "r": 30,
-    "u": "https://www.python.org/dev/peps/pep-%s/"
   },
   {
     "t": "per",
     "s": "Personality Database",
     "c": "Entertainment",
-    "r": 33,
+    "r": 26,
     "u": "https://personality-database.com/search?q=%s"
-  },
-  {
-    "t": [
-      "perl",
-      "perlmod"
-    ],
-    "s": "p3rl.org",
-    "c": "Tech",
-    "r": 22,
-    "u": "https://p3rl.org/%s"
   },
   {
     "t": "pexels",
     "s": "Pexels",
     "c": "Multimedia",
-    "r": 26,
+    "r": 38,
     "u": "https://www.pexels.com/search/%s/"
   },
   {
@@ -7112,14 +6929,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "PrintFriendly & PDF",
     "c": "Online Services",
-    "r": 38,
+    "r": 26,
     "u": "https://www.printfriendly.com/print/?source=site&url=%s"
   },
   {
     "t": "pfr",
     "s": "pro-football-reference.com",
     "c": "Entertainment",
-    "r": 44,
+    "r": 32,
     "u": "https://www.pro-football-reference.com/search/search.fcgi?search=%s&pid="
   },
   {
@@ -7130,7 +6947,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Project Gutenberg",
     "c": "Multimedia",
-    "r": 25,
+    "r": 31,
     "u": "https://www.gutenberg.org/ebooks/search/?query=%s"
   },
   {
@@ -7140,22 +6957,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Product Hunt",
     "c": "Shopping",
-    "r": 75,
+    "r": 83,
     "u": "https://www.producthunt.com/search?q=%s"
-  },
-  {
-    "t": "philpapers",
-    "s": "PhilPapers",
-    "c": "Research",
-    "r": 22,
-    "u": "https://philpapers.org/s/%s"
-  },
-  {
-    "t": "phoronix",
-    "s": "Phoronix",
-    "c": "News",
-    "r": 92,
-    "u": "https://www.phoronix.com/scan.php?page=search&q=%s"
   },
   {
     "t": [
@@ -7164,15 +6967,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "PHP.net",
     "c": "Tech",
-    "r": 608,
+    "r": 393,
     "u": "https://secure.php.net/manual-lookup.php?pattern=%s"
-  },
-  {
-    "t": "pikipedia",
-    "s": "Pikipedia",
-    "c": "Entertainment",
-    "r": 25,
-    "u": "http://www.pikminwiki.com/index.php?title=Special%3ASearch&search=%s&go=Go"
   },
   {
     "t": "pinterest",
@@ -7189,14 +6985,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "pypi.org",
     "c": "Tech",
-    "r": 1461,
+    "r": 1003,
     "u": "https://pypi.org/search/?q=%s"
   },
   {
     "t": "pip",
     "s": "pip",
     "c": "Tech",
-    "r": 560,
+    "r": 259,
     "u": "https://pypi.python.org/pypi?:action=search&term=%s&submit=search"
   },
   {
@@ -7206,15 +7002,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Plena Ilustrita Vortaro",
     "c": "Research",
-    "r": 28,
+    "r": 62,
     "u": "https://vortaro.net/#%s"
   },
   {
     "t": "pixiv",
     "s": "Pixiv",
     "c": "Multimedia",
-    "r": 1183,
-    "u": "https://www.pixiv.net/search.php?word=%s"
+    "r": 585,
+    "u": "https://www.pixiv.net/tags/%s/artworks"
   },
   {
     "t": [
@@ -7224,14 +7020,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Prisjakt",
     "c": "Shopping",
-    "r": 75,
+    "r": 43,
     "u": "https://www.prisjakt.nu/search?search=%s"
   },
   {
     "t": "pkgs",
     "s": "Linux Packages Search",
     "c": "Tech",
-    "r": 24,
+    "r": 29,
     "u": "http://pkgs.org/search/?keyword=%s"
   },
   {
@@ -7241,27 +7037,38 @@ export const topBangs: BangItem[] = [
     ],
     "s": "PLOS",
     "c": "Research",
-    "r": 56,
+    "r": 55,
     "u": "https://journals.plos.org/plosone/search?unformattedQuery=everything:\"%s\""
   },
   {
     "t": "plurk",
     "s": "Plurk",
     "c": "Online Services",
-    "r": 71,
+    "r": 82,
     "u": "https://www.plurk.com/search?q=%s"
+  },
+  {
+    "t": [
+      "plw",
+      "wpl",
+      "plwiki",
+      "wikipl"
+    ],
+    "s": "Polish Wikipedia",
+    "c": "Online Services",
+    "r": 21,
+    "u": "https://pl.wikipedia.org/w/index.php?search=%s"
   },
   {
     "t": [
       "pm",
       "pmd",
-      "pub",
       "pmid",
       "pubmed"
     ],
     "s": "Pubmed",
     "c": "Research",
-    "r": 200,
+    "r": 150,
     "u": "https://www.ncbi.nlm.nih.gov/pubmed/?term=%s"
   },
   {
@@ -7271,129 +7078,105 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Path of Exile Gamepedia",
     "c": "Entertainment",
-    "r": 95,
+    "r": 176,
     "u": "https://pathofexile.gamepedia.com/index.php?search=%s"
   },
   {
-    "t": "pokepedia",
-    "s": "Pokepedia",
+    "t": "poedb",
+    "s": "Path of Exile Database",
     "c": "Entertainment",
-    "r": 42,
-    "u": "http://www.pokepedia.fr/index.php?title=Special%3ARecherche&search=%s"
+    "r": 29,
+    "u": "https://poedb.tw/us/search.php?Search=%s"
+  },
+  {
+    "t": "pokewiki",
+    "s": "PokéWiki",
+    "c": "Entertainment",
+    "r": 40,
+    "u": "http://www.pokewiki.de/index.php?search=%s&button=&title=Spezial%3ASuche"
   },
   {
     "t": "politico",
     "s": "Politico",
     "c": "News",
-    "r": 39,
+    "r": 26,
     "u": "https://www.politico.com/search?q=%s"
   },
   {
     "t": "polygon",
     "s": "Polygon ",
     "c": "Entertainment",
-    "r": 40,
+    "r": 60,
     "u": "https://www.polygon.com/search?q=%s"
-  },
-  {
-    "t": "pons",
-    "s": "pons.eu",
-    "c": "Online Services",
-    "r": 20,
-    "u": "https://en.pons.com/translate?q=%s"
-  },
-  {
-    "t": "posix",
-    "s": "The Open Group",
-    "c": "Tech",
-    "r": 78,
-    "u": "http://pubs.opengroup.org/cgi/kman4.cgi?value=%s"
   },
   {
     "t": "powt",
     "s": "Power Thesaurus ",
     "c": "Research",
-    "r": 24,
+    "r": 44,
     "u": "https://www.powerthesaurus.org/%s/synonyms"
-  },
-  {
-    "t": [
-      "ppg",
-      "nvenkr"
-    ],
-    "s": "Naver Papago",
-    "c": "Translation",
-    "r": 33,
-    "u": "https://papago.naver.com/?st=%s"
   },
   {
     "t": "pr0",
     "s": "Pr0gramm",
     "c": "Entertainment",
-    "r": 106,
+    "r": 86,
     "u": "https://pr0gramm.com/top/%s"
   },
   {
     "t": "protonmail",
     "s": "ProtonMail",
     "c": "Online Services",
-    "r": 506,
+    "r": 551,
     "u": "https://mail.protonmail.com/search?keyword=%s"
-  },
-  {
-    "t": "prusa",
-    "s": "Prusa Printers",
-    "c": "Tech",
-    "r": 26,
-    "u": "https://www.prusaprinters.org/search/all?q=%s"
   },
   {
     "t": "psnde",
     "s": "PlayStation Store Deutschland",
     "c": "Shopping",
-    "r": 20,
+    "r": 22,
     "u": "https://store.playstation.com/de-de/search/%s"
   },
   {
     "t": "psql",
     "s": "PostgreSQL (Docs)",
     "c": "Tech",
-    "r": 38,
+    "r": 44,
     "u": "http://www.postgresql.org/search/?q=%s &a=1&submit=Search"
   },
   {
     "t": "pss",
     "s": "PlayStation Store",
     "c": "Entertainment",
-    "r": 39,
+    "r": 25,
     "u": "https://store.playstation.com/en-us/search/%s"
   },
   {
     "t": "psy",
     "s": "PsychonautWiki",
     "c": "Research",
-    "r": 44,
+    "r": 50,
     "u": "https://psychonautwiki.org/w/index.php?search=%s&title=Special:Search"
   },
   {
     "t": "pt",
     "s": "Power Thesaurus ",
     "c": "Research",
-    "r": 204,
+    "r": 164,
     "u": "https://www.powerthesaurus.org/%s"
   },
   {
     "t": "ptcg",
     "s": "PkmnCards",
     "c": "Entertainment",
-    "r": 44,
+    "r": 52,
     "u": "https://pkmncards.com/?s=%s&display=card&sort=date"
   },
   {
     "t": "pten",
     "s": "Google Translate - pt-en",
     "c": "Online Services",
-    "r": 30,
+    "r": 54,
     "u": "https://translate.google.com/#pt/en/%s"
   },
   {
@@ -7405,43 +7188,54 @@ export const topBangs: BangItem[] = [
     ],
     "s": "ProtonDB",
     "c": "Entertainment",
-    "r": 657,
+    "r": 644,
     "u": "https://www.protondb.com/search?q=%s"
   },
   {
     "t": "ptt",
     "s": "PTT",
     "c": "Entertainment",
-    "r": 269,
+    "r": 383,
     "u": "https://www.ptt.cc/bbs/%s"
   },
   {
-    "t": "pub",
-    "s": "Pubmed",
+    "t": "pubchem",
+    "s": "PubChem",
     "c": "Research",
-    "r": 31,
-    "u": "https://www.ncbi.nlm.nih.gov/pubmed?EntrezSystem2.PEntrez.Pubmed.SearchBar.Db=pubmed&term=%s"
+    "r": 32,
+    "u": "https://www.ncbi.nlm.nih.gov/pccompound/?term=%s"
   },
   {
     "t": "pubdev",
     "s": "pub.dev",
     "c": "Tech",
-    "r": 39,
+    "r": 30,
     "u": "https://pub.dev/packages?q=%s"
   },
   {
     "t": "puzzse",
     "s": "Puzzling",
     "c": "Online Services",
-    "r": 45,
+    "r": 28,
     "u": "https://puzzling.stackexchange.com/search?q=%s"
   },
   {
-    "t": "pwde",
-    "s": "http://www.pokewiki.de/",
-    "c": "Entertainment",
-    "r": 29,
-    "u": "http://www.pokewiki.de/index.php?search=%s&title=Spezial%3ASuche&go=Seite"
+    "t": "pv",
+    "s": "Prime Video",
+    "c": "Multimedia",
+    "r": 28,
+    "u": "https://www.primevideo.com/region/eu/search/ref=dv_web_nav_search?phrase=%s&ie=UTF8"
+  },
+  {
+    "t": [
+      "px",
+      "pxb",
+      "pixabay"
+    ],
+    "s": "Pixabay",
+    "c": "Multimedia",
+    "r": 22,
+    "u": "https://pixabay.com/en/photos/?q=%s"
   },
   {
     "t": [
@@ -7453,8 +7247,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Python 3 Docs",
     "c": "Tech",
-    "r": 977,
+    "r": 767,
     "u": "https://docs.python.org/3/search.html?q=%s"
+  },
+  {
+    "t": "pytorch",
+    "s": "pytorch.org",
+    "c": "Research",
+    "r": 40,
+    "u": "https://pytorch.org/docs/stable/search.html?q=%s&check_keywords=yes&area=default"
+  },
+  {
+    "t": "pzw",
+    "s": "Project Zomboid Wiki",
+    "c": "Entertainment",
+    "r": 36,
+    "u": "https://pzwiki.net/w/index.php?search=%s"
   },
   {
     "t": [
@@ -7464,36 +7272,29 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Quora",
     "c": "Online Services",
-    "r": 200,
+    "r": 161,
     "u": "https://www.quora.com/search?q=%s"
-  },
-  {
-    "t": "qat",
-    "s": "Quinapalus",
-    "c": "Entertainment",
-    "r": 22,
-    "u": "https://quinapalus.com/cgi-bin/qat?pat=%s"
   },
   {
     "t": "qobuz",
     "s": "Qobuz",
     "c": "Multimedia",
-    "r": 117,
+    "r": 110,
     "u": "https://www.qobuz.com/recherche?q=%s"
   },
   {
     "t": "qr",
     "s": "QR Code Search",
     "c": "Online Services",
-    "r": 663,
+    "r": 697,
     "u": "https://api.qrserver.com/v1/create-qr-code/?qzone=1&data=%s"
   },
   {
     "t": "qrz",
     "s": "QRZ.com",
     "c": "Entertainment",
-    "r": 33,
-    "u": "https://www.qrz.com/db/?callsign=%s&cmd=Search"
+    "r": 26,
+    "u": "http://www.qrz.com/db/?callsign=%s&cmd=Search"
   },
   {
     "t": [
@@ -7503,7 +7304,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Qwant",
     "c": "Online Services",
-    "r": 112,
+    "r": 228,
     "u": "https://www.qwant.com/?q=%s"
   },
   {
@@ -7513,7 +7314,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Reddit",
     "c": "News",
-    "r": 53416,
+    "r": 56751,
     "u": "https://www.reddit.com/search?q=%s"
   },
   {
@@ -7523,57 +7324,85 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Rakuten Ichiba",
     "c": "Shopping",
-    "r": 98,
+    "r": 136,
     "u": "https://search.rakuten.co.jp/search/mall/%s/"
   },
   {
     "t": "rad",
     "s": "Radiopaedia",
     "c": "Multimedia",
-    "r": 39,
+    "r": 48,
     "u": "https://radiopaedia.org/search?utf8=✓&q=%s&scope=all"
+  },
+  {
+    "t": "rag",
+    "s": "Real Academia Galega",
+    "c": "Research",
+    "r": 21,
+    "u": "https://academia.gal/dicionario/-/termo/busca/%s"
   },
   {
     "t": "rails",
     "s": "Rails API",
     "c": "Tech",
-    "r": 94,
+    "r": 30,
     "u": "https://api.rubyonrails.org/?q=%s"
   },
   {
     "t": "rateyourmusic",
     "s": "Rate Your Music",
     "c": "Multimedia",
-    "r": 41,
+    "r": 48,
     "u": "http://rateyourmusic.com/search?searchterm=%s&searchtype=a"
   },
   {
     "t": "rationalwiki",
     "s": "RationalWiki",
     "c": "Research",
-    "r": 54,
+    "r": 25,
     "u": "http://rationalwiki.org/w/index.php?search=%s&button=&title=Special:Search&go=Go"
+  },
+  {
+    "t": "ravelry",
+    "s": "Ravelry",
+    "c": "Research",
+    "r": 20,
+    "u": "https://www.ravelry.com/patterns/search#query=%s"
   },
   {
     "t": "rblx",
     "s": "Roblox",
     "c": "Entertainment",
-    "r": 182,
+    "r": 249,
     "u": "http://www.roblox.com/Catalog/Lists.aspx?m=TopFavorites&c=9&t=AllTime&d=All&q=%s"
   },
   {
     "t": "rbt",
     "s": "RebeccaBlackTech",
     "c": "Online Services",
-    "r": 260,
+    "r": 187,
     "u": "https://rbt.asia/_/search/text/%s"
+  },
+  {
+    "t": "rcdb",
+    "s": "Roller Coaster Database",
+    "c": "Entertainment",
+    "r": 44,
+    "u": "https://rcdb.com/qs.htm?qs=%s"
   },
   {
     "t": "rcfe",
     "s": "Reverso Context French-English",
     "c": "Online Services",
-    "r": 21,
+    "r": 41,
     "u": "https://context.reverso.net/translation/french-english/%s"
+  },
+  {
+    "t": "redbot",
+    "s": "REDbot",
+    "c": "Online Services",
+    "r": 34,
+    "u": "https://redbot.org/?uri=%s"
   },
   {
     "t": [
@@ -7582,21 +7411,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Reverso German - English",
     "c": "Research",
-    "r": 38,
+    "r": 89,
     "u": "https://dictionary.reverso.net/german-english/%s"
+  },
+  {
+    "t": "redfin",
+    "s": "RedFin",
+    "c": "Online Services",
+    "r": 29,
+    "u": "https://www.redfin.com/homes-for-sale#!search_location=%s"
   },
   {
     "t": "reelgood",
     "s": "Reelgood",
     "c": "Multimedia",
-    "r": 49,
+    "r": 22,
     "u": "https://reelgood.com/search?q=%s"
   },
   {
     "t": "rei",
     "s": "REI",
     "c": "Shopping",
-    "r": 67,
+    "r": 56,
     "u": "https://www.rei.com/search?q=%s"
   },
   {
@@ -7606,21 +7442,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "RemyWiki",
     "c": "Entertainment",
-    "r": 26,
-    "u": "https://remywiki.com/index.php?title=Special:Search&search=%s"
-  },
-  {
-    "t": "remy",
-    "s": "https://remywiki.com",
-    "c": "Entertainment",
     "r": 22,
-    "u": "https://remywiki.com/index.php?search=%s"
+    "u": "https://remywiki.com/index.php?title=Special:Search&search=%s"
   },
   {
     "t": "reu",
     "s": "Reddit User",
     "c": "Multimedia",
-    "r": 40,
+    "r": 24,
     "u": "https://www.reddit.com/user/%s"
   },
   {
@@ -7630,28 +7459,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Reuters",
     "c": "News",
-    "r": 109,
+    "r": 96,
     "u": "https://www.reuters.com/search/news?blob=%s"
   },
   {
     "t": "reverb",
     "s": "Reverb",
     "c": "Shopping",
-    "r": 200,
+    "r": 292,
     "u": "https://reverb.com/marketplace?query=%s"
   },
   {
     "t": "revo",
     "s": "Reta Vortaro",
     "c": "Online Services",
-    "r": 20,
+    "r": 36,
     "u": "http://www.reta-vortaro.de/cgi-bin/sercxu.pl?sercxata=%s&x=on&kadroj=1"
   },
   {
     "t": "rfc",
     "s": "IETF RFC",
     "c": "Tech",
-    "r": 138,
+    "r": 95,
     "u": "https://tools.ietf.org/html/rfc%s"
   },
   {
@@ -7663,7 +7492,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Genius",
     "c": "Entertainment",
-    "r": 2126,
+    "r": 2007,
     "u": "https://genius.com/search?q=%s"
   },
   {
@@ -7673,25 +7502,32 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Rap Genius",
     "c": "Multimedia",
-    "r": 166,
+    "r": 220,
     "u": "http://rapgenius.com/search?q=%s"
+  },
+  {
+    "t": "rh",
+    "s": "Robin Hood",
+    "c": "News",
+    "r": 20,
+    "u": "https://robinhood.com/stocks/%s"
   },
   {
     "t": "ricardo",
     "s": "Ricardo",
     "c": "Shopping",
-    "r": 70,
+    "r": 39,
     "u": "https://www.ricardo.ch/de/s/%s"
   },
   {
     "t": [
-      "riten",
-      "reviten"
+      "ripe",
+      "ripestat"
     ],
-    "s": "Reverso Context",
-    "c": "Online Services",
-    "r": 21,
-    "u": "https://context.reverso.net/translation/italian-english/%s"
+    "s": "RIPEstat - Internet Measurments and Analysis",
+    "c": "Tech",
+    "r": 22,
+    "u": "https://stat.ripe.net/%s"
   },
   {
     "t": [
@@ -7700,15 +7536,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Racket",
     "c": "Tech",
-    "r": 22,
+    "r": 100,
     "u": "https://docs.racket-lang.org/search/index.html?q=%s"
-  },
-  {
-    "t": "rmw",
-    "s": "Rimworld Wiki",
-    "c": "Entertainment",
-    "r": 36,
-    "u": "https://rimworldwiki.com/index.php?search=%s&title=Special%3ASearch"
   },
   {
     "t": [
@@ -7719,7 +7548,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Old Reddit",
     "c": "Online Services",
-    "r": 430,
+    "r": 660,
     "u": "https://old.reddit.com/search?q=%s"
   },
   {
@@ -7729,7 +7558,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Rock Paper Shotgun",
     "c": "News",
-    "r": 21,
+    "r": 20,
     "u": "https://www.rockpapershotgun.com/?s=%s"
   },
   {
@@ -7741,15 +7570,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "RuneScape Wiki",
     "c": "Entertainment",
-    "r": 716,
+    "r": 497,
     "u": "https://runescape.wiki/?search=%s"
-  },
-  {
-    "t": "rsc",
-    "s": "RS Components",
-    "c": "Shopping",
-    "r": 25,
-    "u": "https://uk.rs-online.com/web/c/?searchTerm=%s"
   },
   {
     "t": [
@@ -7759,15 +7581,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Roblox Games",
     "c": "Entertainment",
-    "r": 191,
+    "r": 108,
     "u": "https://www.roblox.com/games/?Keyword=%s"
   },
   {
     "t": "rsw",
     "s": "RuneScape Wiki",
     "c": "Research",
-    "r": 64,
+    "r": 203,
     "u": "https://runescape.wiki/?search=%s&title=Special:Search&go=Go"
+  },
+  {
+    "t": "rt",
+    "s": "Rotten Tomatoes",
+    "c": "Multimedia",
+    "r": 2366,
+    "u": "https://www.rottentomatoes.com/search?search=%s"
   },
   {
     "t": [
@@ -7777,35 +7606,40 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Rotten Tomatoes",
     "c": "Multimedia",
-    "r": 2011,
+    "r": 72,
     "u": "https://www.rottentomatoes.com/search/?search=%s"
   },
   {
-    "t": "rtings",
-    "s": "Rtings.com",
-    "c": "Shopping",
-    "r": 23,
-    "u": "https://www.rtings.com/search?cx=partner-pub-9742413462301870%3A7201788216&cof=FORID%3A10&ie=UTF-8&silo=&q=%s"
-  },
-  {
-    "t": "rts",
-    "s": "Radio télévision suisse",
+    "t": "rtbf",
+    "s": "RTBF Info",
     "c": "News",
-    "r": 27,
-    "u": "https://www.rts.ch/services/recherche/?q=%s"
+    "r": 30,
+    "u": "https://www.rtbf.be/info/recherche?q=%s"
   },
   {
     "t": "ruby",
     "s": "Ruby-lang.org",
     "c": "Tech",
-    "r": 35,
+    "r": 22,
     "u": "https://www.google.com/cse?q=%s&cx=013598269713424429640:g5orptiw95w&ie=UTF-8&sa=Search"
+  },
+  {
+    "t": [
+      "ruen",
+      "кгут",
+      "руан",
+      "руен"
+    ],
+    "s": "Google Translate",
+    "c": "Research",
+    "r": 38,
+    "u": "https://translate.google.com/#ru/en/%s"
   },
   {
     "t": "rumble",
     "s": "Rumble",
     "c": "Multimedia",
-    "r": 163,
+    "r": 139,
     "u": "https://rumble.com/all/q/%s/?type=videos"
   },
   {
@@ -7817,22 +7651,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "RustDocs",
     "c": "Tech",
-    "r": 2264,
+    "r": 2054,
     "u": "https://doc.rust-lang.org/std/?search=%s"
   },
   {
     "t": "rustn",
     "s": "Rust Nightly Standard Library Documentation",
     "c": "Tech",
-    "r": 29,
+    "r": 66,
     "u": "https://doc.rust-lang.org/nightly/std/?search=%s"
-  },
-  {
-    "t": "rutube",
-    "s": "RuTube",
-    "c": "Multimedia",
-    "r": 27,
-    "u": "https://rutube.ru/search.html?page=index&search=%s&search_type=track"
   },
   {
     "t": [
@@ -7841,25 +7668,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "RationalWiki",
     "c": "Research",
-    "r": 173,
+    "r": 175,
     "u": "https://rationalwiki.org/w/index.php?search=%s"
   },
   {
     "t": [
       "rym",
-      "rymf",
       "rateyourmusic"
     ],
     "s": "Rate Your Music",
     "c": "Entertainment",
-    "r": 4380,
+    "r": 4694,
     "u": "https://rateyourmusic.com/search?searchterm=%s"
   },
   {
-    "t": "rymf",
+    "t": [
+      "rymf",
+      "rymfilms",
+      "rateyourfilms"
+    ],
     "s": "Rate Your Music",
     "c": "Entertainment",
-    "r": 74,
+    "r": 84,
     "u": "https://rateyourmusic.com/search?searchtype=F&searchterm=%s"
   },
   {
@@ -7869,7 +7699,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "RhymeZone",
     "c": "Research",
-    "r": 65,
+    "r": 49,
     "u": "https://www.rhymezone.com/r/rhyme.cgi?Word=%s&typeofrhyme=perfect&org1=syl&org2=l&org3=y"
   },
   {
@@ -7879,7 +7709,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "StartPage",
     "c": "Online Services",
-    "r": 10677,
+    "r": 10667,
     "u": "https://startpage.com/do/metasearch.pl?query=%s"
   },
   {
@@ -7889,7 +7719,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo Safe Search Off",
     "c": "Online Services",
-    "r": 52,
+    "r": 42,
     "u": "https://duckduckgo.com/?q=%s&kp=-2"
   },
   {
@@ -7899,43 +7729,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo Safe Search: On",
     "c": "Online Services",
-    "r": 31,
+    "r": 25,
     "u": "https://duckduckgo.com/?q=%s&kp=1"
-  },
-  {
-    "t": [
-      "s2",
-      "smsc",
-      "ssch",
-      "semantic"
-    ],
-    "s": "Semantic Scholar",
-    "c": "Research",
-    "r": 36,
-    "u": "https://www.semanticscholar.org/search?q=%s"
-  },
-  {
-    "t": [
-      "safe",
-      "safeon"
-    ],
-    "s": "DDG Safesearch On",
-    "c": "Online Services",
-    "r": 47,
-    "u": "/?q=%s&kp=1"
   },
   {
     "t": "safeoff",
     "s": "Safe search off",
     "c": "Online Services",
-    "r": 2664,
+    "r": 2927,
     "u": "/?q=%s&kp=-2"
+  },
+  {
+    "t": "sahibinden",
+    "s": "sahibinden.com",
+    "c": "Shopping",
+    "r": 28,
+    "u": "https://www.sahibinden.com/kelime-ile-arama?query_text=%s"
   },
   {
     "t": "samsclub",
     "s": "Sam's Club",
     "c": "Shopping",
-    "r": 23,
+    "r": 37,
     "u": "https://www.samsclub.com/sams/search/searchResults.jsp?searchTerm=%s&searchCategoryId=all"
   },
   {
@@ -7945,7 +7760,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Sanakirja.org",
     "c": "Research",
-    "r": 31,
+    "r": 73,
     "u": "https://www.sanakirja.org/search.php?q=%s"
   },
   {
@@ -7955,7 +7770,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Svenska Akademiens Ordböcker",
     "c": "Online Services",
-    "r": 65,
+    "r": 45,
     "u": "https://svenska.se/tre/?sok=%s&pz=1"
   },
   {
@@ -7965,29 +7780,40 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Svenska akademieons ordlista",
     "c": "Online Services",
-    "r": 44,
+    "r": 36,
     "u": "https://svenska.se/tre/?sok=%s"
   },
   {
-    "t": "sapnote",
-    "s": "SAP notes",
+    "t": "sap",
+    "s": "SAP Launchpad",
     "c": "Tech",
     "r": 37,
-    "u": "https://launchpad.support.sap.com/#/notes/%s/E"
+    "u": "https://launchpad.support.sap.com/#/solutions/notesv2/?q=%s"
+  },
+  {
+    "t": "sarna",
+    "s": "Sarna",
+    "c": "Entertainment",
+    "r": 40,
+    "u": "https://www.sarna.net/wiki/index.php?search=%s"
   },
   {
     "t": "saucenao",
     "s": "SauceNAO",
     "c": "Multimedia",
-    "r": 83,
+    "r": 37,
     "u": "https://saucenao.com/search.php?db=999&url=%s"
   },
   {
-    "t": "sbb",
-    "s": "SBB",
-    "c": "Online Services",
-    "r": 20,
-    "u": "https://www.sbb.ch/de/kaufen/pages/fahrplan/fahrplan.xhtml?nach=%s&suche=false"
+    "t": [
+      "sb2",
+      "scratch",
+      "discussscratch"
+    ],
+    "s": "Scratch",
+    "c": "Tech",
+    "r": 41,
+    "u": "https://scratch.mit.edu/search/projects?q=%s"
   },
   {
     "t": [
@@ -7998,14 +7824,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "SlackBuilds.org",
     "c": "Tech",
-    "r": 28,
+    "r": 21,
     "u": "https://slackbuilds.org/result/?search=%s"
   },
   {
     "t": "sbyt",
     "s": "Socialblade Youtube",
     "c": "Online Services",
-    "r": 34,
+    "r": 27,
     "u": "https://socialblade.com/youtube/user/%s"
   },
   {
@@ -8018,15 +7844,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "SoundCloud",
     "c": "Entertainment",
-    "r": 1545,
+    "r": 1181,
     "u": "https://soundcloud.com/search?q=%s"
   },
   {
     "t": "scp",
     "s": "SCP Foundation",
     "c": "Entertainment",
-    "r": 30,
-    "u": "https://www.scp-wiki.net/search:site/a/p/q/%s"
+    "r": 21,
+    "u": "http://www.scp-wiki.net/search:site/a/p/q/%s"
   },
   {
     "t": [
@@ -8037,7 +7863,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "SensCritique",
     "c": "Entertainment",
-    "r": 60,
+    "r": 37,
     "u": "https://www.senscritique.com/recherche?query=%s"
   },
   {
@@ -8047,7 +7873,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "SlickDeals",
     "c": "Shopping",
-    "r": 482,
+    "r": 278,
     "u": "https://slickdeals.net/newsearch.php?q=%s&searcharea=deals&searchin=first"
   },
   {
@@ -8060,7 +7886,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "SpanishDict",
     "c": "Research",
-    "r": 442,
+    "r": 363,
     "u": "https://www.spanishdict.com/translate/%s"
   },
   {
@@ -8072,7 +7898,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Official Stardew Valley Wiki",
     "c": "Entertainment",
-    "r": 184,
+    "r": 225,
     "u": "https://stardewvalleywiki.com/mediawiki/index.php?search=%s"
   },
   {
@@ -8084,21 +7910,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "StackExchange",
     "c": "Online Services",
-    "r": 160,
+    "r": 132,
     "u": "https://stackexchange.com/search?q=%s"
   },
   {
     "t": "seb",
     "s": "Sebsauvage",
     "c": "Tech",
-    "r": 38,
+    "r": 48,
     "u": "https://sebsauvage.net/rhaa/index.php?q=%s"
   },
   {
     "t": "seekingalpha",
     "s": "Seeking Alpha",
     "c": "News",
-    "r": 252,
+    "r": 474,
     "u": "https://seekingalpha.com/search/?q=%s"
   },
   {
@@ -8108,14 +7934,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Stanford Encyclopedia of Philosophy",
     "c": "Research",
-    "r": 88,
+    "r": 121,
     "u": "https://plato.stanford.edu/search/searcher.py?query=%s"
   },
   {
     "t": "serebii",
     "s": "Serebii",
     "c": "Entertainment",
-    "r": 88,
+    "r": 78,
     "u": "http://www.serebii.net/search.shtml?cx=018410473690156091934%3A6gahkiyodbi&cof=FORID%3A11&q=%s&sa=Search&siteurl=www.serebii.net%2Findex2.shtml"
   },
   {
@@ -8125,14 +7951,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "The Session",
     "c": "Multimedia",
-    "r": 24,
+    "r": 39,
     "u": "https://thesession.org/search?where=&q=%s"
   },
   {
     "t": "sfpl",
     "s": "San Francisco Public Library",
     "c": "Research",
-    "r": 26,
+    "r": 52,
     "u": "https://sfpl.bibliocommons.com/v2/search?searchType=smart&query=%s"
   },
   {
@@ -8142,7 +7968,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Sourcegraph",
     "c": "Tech",
-    "r": 53,
+    "r": 42,
     "u": "https://sourcegraph.com/search?q=%s"
   },
   {
@@ -8152,66 +7978,56 @@ export const topBangs: BangItem[] = [
     ],
     "s": "shodan",
     "c": "Tech",
-    "r": 94,
+    "r": 190,
     "u": "https://www.shodan.io/search?query=%s"
   },
   {
     "t": "shopeeph",
     "s": "Shopee",
     "c": "Shopping",
-    "r": 27,
+    "r": 48,
     "u": "https://shopee.ph/search?keyword=%s"
   },
   {
     "t": "showdown",
     "s": "Pokémon Showdown",
     "c": "Entertainment",
-    "r": 21,
+    "r": 50,
     "u": "https://dex.pokemonshowdown.com/?q=%s"
-  },
-  {
-    "t": "shs",
-    "s": "SecondHandSongs",
-    "c": "Multimedia",
-    "r": 30,
-    "u": "https://secondhandsongs.com/search?search_text=%s"
   },
   {
     "t": "simbad",
     "s": "SIMBAD Astronomical Database",
     "c": "Research",
-    "r": 27,
-    "u": "https://simbad.u-strasbg.fr/simbad/sim-basic?Ident=%s"
-  },
-  {
-    "t": [
-      "sin",
-      "sinonimos"
-    ],
-    "s": "Dicionário de Sinônimos",
-    "c": "Research",
     "r": 23,
-    "u": "https://www.sinonimos.com.br/%s"
+    "u": "https://simbad.u-strasbg.fr/simbad/sim-basic?Ident=%s"
   },
   {
     "t": "site",
     "s": "DuckDuckGo site: search operator shortcut",
     "c": "Online Services",
-    "r": 205,
+    "r": 114,
     "u": "https://duckduckgo.com/?q=site%3A%s"
   },
   {
     "t": "sjp",
     "s": "Słownik Języka Polskiego",
     "c": "Research",
-    "r": 64,
+    "r": 62,
     "u": "https://sjp.pwn.pl/szukaj/%s.html"
+  },
+  {
+    "t": "skenfi",
+    "s": "Sanakirja.org en-fi",
+    "c": "Online Services",
+    "r": 20,
+    "u": "https://www.sanakirja.org/search.php?l=3&l2=17&q=%s"
   },
   {
     "t": "skroutz",
     "s": "Skroutz",
     "c": "Shopping",
-    "r": 105,
+    "r": 103,
     "u": "https://www.skroutz.gr/search?keyphrase=%s"
   },
   {
@@ -8221,14 +8037,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Setlist.fm",
     "c": "Entertainment",
-    "r": 103,
+    "r": 116,
     "u": "https://www.setlist.fm/search?query=%s"
   },
   {
     "t": "slovnik",
     "s": "Seznam Slovník",
     "c": "Research",
-    "r": 71,
+    "r": 44,
     "u": "https://slovnik.seznam.cz/en/?q=%s"
   },
   {
@@ -8238,63 +8054,56 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Smogon Dex Sun and Moon",
     "c": "Entertainment",
-    "r": 111,
+    "r": 57,
     "u": "https://www.smogon.com/dex/sm/pokemon/%s"
+  },
+  {
+    "t": "smh",
+    "s": "The Sydney Morning Herald",
+    "c": "News",
+    "r": 20,
+    "u": "https://www.smh.com.au/search?text=%s"
   },
   {
     "t": "smile",
     "s": "Amazon Smile",
     "c": "Shopping",
-    "r": 65,
+    "r": 66,
     "u": "https://smile.amazon.com/s?field-keywords=%s"
   },
   {
     "t": "smw",
     "s": "Super Mario Wiki",
     "c": "Entertainment",
-    "r": 76,
+    "r": 65,
     "u": "http://www.mariowiki.com/index.php?title=Special%3ASearch&search=%s"
   },
   {
     "t": "snl",
     "s": "Store Norske Leksikon",
     "c": "Research",
-    "r": 47,
+    "r": 34,
     "u": "https://snl.no/.search?e=snl&query=%s"
-  },
-  {
-    "t": "snm",
-    "s": "Skyrim NexusMods",
-    "c": "Entertainment",
-    "r": 77,
-    "u": "https://www.nexusmods.com/skyrim/search/?gsearch=%s&gsearchtype=mods"
-  },
-  {
-    "t": "sod",
-    "s": "Stackoverflow with DuckDuckGo",
-    "c": "Tech",
-    "r": 66,
-    "u": "https://duckduckgo.com/?q=site:stackoverflow.com+%s"
   },
   {
     "t": "soff",
     "s": "DuckDuckGo SafeOff",
     "c": "Online Services",
-    "r": 49,
+    "r": 53,
     "u": "https://duckduckgo.com/?kp=-2&q=%s"
   },
   {
-    "t": "solo",
-    "s": "SOLO: Search Oxford Libraries Online",
-    "c": "Research",
-    "r": 33,
-    "u": "https://solo.bodleian.ox.ac.uk/primo-explore/search?query=any,contains,%s&tab=local&search_scope=LSCOP_ALL&vid=SOLO&lang=en_US&offset=0"
+    "t": "sofifa",
+    "s": "SOFIFA",
+    "c": "Entertainment",
+    "r": 20,
+    "u": "https://sofifa.com/players?keyword=%s"
   },
   {
     "t": "speedrun",
     "s": "Speedrun.com",
     "c": "Entertainment",
-    "r": 45,
+    "r": 30,
     "u": "https://speedrun.com/%s"
   },
   {
@@ -8304,8 +8113,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Startpage Images",
     "c": "Online Services",
-    "r": 127,
+    "r": 161,
     "u": "https://startpage.com/do/search?cat=pics&cmd=process_search&query=%s"
+  },
+  {
+    "t": "spl",
+    "s": "The Seattle Public Library",
+    "c": "Multimedia",
+    "r": 20,
+    "u": "https://seattle.bibliocommons.com/search?utf8=%E2%9C%93&t=smart&search_category=keyword&commit=Search&q=%s"
+  },
+  {
+    "t": "splatoon",
+    "s": "Inkpedia",
+    "c": "Entertainment",
+    "r": 60,
+    "u": "https://splatoonwiki.org/w/index.php?search=%s"
   },
   {
     "t": [
@@ -8314,15 +8137,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Spiegel Online",
     "c": "News",
-    "r": 105,
+    "r": 77,
     "u": "https://www.spiegel.de/suche/index.html?suchbegriff=%s"
-  },
-  {
-    "t": "spp",
-    "s": "StartPage safeoff eng",
-    "c": "Online Services",
-    "r": 44,
-    "u": "https://startpage.com/do/search?prf=2cc506ab255c98e10570b7d50ef6b1c8&cat=web&query=%s"
   },
   {
     "t": [
@@ -8331,7 +8147,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Spotify",
     "c": "Multimedia",
-    "r": 67,
+    "r": 169,
     "u": "https://open.spotify.com/search/results/%s"
   },
   {
@@ -8341,7 +8157,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Startpage Videos",
     "c": "Online Services",
-    "r": 59,
+    "r": 155,
     "u": "https://www.startpage.com/do/search?cat=video&cmd=process_search&query=%s"
   },
   {
@@ -8353,7 +8169,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Spotify",
     "c": "Multimedia",
-    "r": 391,
+    "r": 386,
     "u": "https://open.spotify.com/search/%s"
   },
   {
@@ -8369,7 +8185,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Subreddit on Reddit",
     "c": "Online Services",
-    "r": 11691,
+    "r": 11110,
     "u": "https://www.reddit.com/r/%s"
   },
   {
@@ -8379,31 +8195,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Reddit",
     "c": "Online Services",
-    "r": 25,
+    "r": 50,
     "u": "https://www.reddit.com/search?q=subreddit:%s"
   },
   {
     "t": "ssb",
     "s": "SmashWiki",
     "c": "Entertainment",
-    "r": 48,
+    "r": 36,
     "u": "http://www.ssbwiki.com/index.php?title=Special%3ASearch&search=%s&go=Go"
-  },
-  {
-    "t": [
-      "ssch",
-      "semantic"
-    ],
-    "s": "Semantic Scholar",
-    "c": "Research",
-    "r": 56,
-    "u": "https://www.semanticscholar.org/search?q=%s&sort=relevance&ae=false"
   },
   {
     "t": "st",
     "s": "stocktwits",
     "c": "News",
-    "r": 86,
+    "r": 121,
     "u": "https://stocktwits.com/search?q=%s"
   },
   {
@@ -8413,21 +8219,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Songsterr",
     "c": "Entertainment",
-    "r": 96,
+    "r": 106,
     "u": "https://www.songsterr.com/a/wa/search?pattern=%s"
   },
   {
     "t": "start",
     "s": "startpage.com",
     "c": "Online Services",
-    "r": 313,
+    "r": 260,
     "u": "https://www.startpage.com/do/dsearch?query=%s"
   },
   {
     "t": "startpage",
     "s": "Startpage",
     "c": "Online Services",
-    "r": 570,
+    "r": 527,
     "u": "https://www.startpage.com/do/dsearch?query=%s&cat=web&pl=opensearch"
   },
   {
@@ -8438,52 +8244,42 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Steam",
     "c": "Entertainment",
-    "r": 3056,
+    "r": 2886,
     "u": "https://store.steampowered.com/search/?term=%s"
-  },
-  {
-    "t": "steamcharts",
-    "s": "Steam Charts",
-    "c": "Entertainment",
-    "r": 20,
-    "u": "https://steamcharts.com/search/?q=%s"
   },
   {
     "t": "steamdb",
     "s": "Steam Database",
     "c": "Entertainment",
-    "r": 907,
+    "r": 797,
     "u": "https://steamdb.info/search/?a=app&q=%s"
+  },
+  {
+    "t": "strava",
+    "s": "Strava",
+    "c": "Online Services",
+    "r": 29,
+    "u": "https://www.strava.com/athletes/search?utf8=✓&text=%s&gsf=1"
   },
   {
     "t": "strib",
     "s": "Star Tribune",
     "c": "News",
-    "r": 41,
+    "r": 43,
     "u": "https://www.startribune.com/search/?q=%s"
   },
   {
     "t": "subito",
     "s": "Subito.it",
     "c": "Shopping",
-    "r": 46,
+    "r": 52,
     "u": "https://www.subito.it/annunci-italia/vendita/usato/?q=%s"
-  },
-  {
-    "t": [
-      "sum",
-      "dict-ua"
-    ],
-    "s": "Dictionary of Ukrainian Language (Словник української мови)",
-    "c": "Online Services",
-    "r": 62,
-    "u": "https://sum.in.ua/?swrd=%s"
   },
   {
     "t": "sw",
     "s": "Simple English Wikipedia",
     "c": "Research",
-    "r": 24,
+    "r": 34,
     "u": "https://simple.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
@@ -8493,8 +8289,25 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Sweetwater",
     "c": "Shopping",
-    "r": 33,
+    "r": 73,
     "u": "https://www.sweetwater.com/store/search.php?s=%s"
+  },
+  {
+    "t": [
+      "synoniem",
+      "synoniemen"
+    ],
+    "s": "Synoniemen.net",
+    "c": "Research",
+    "r": 61,
+    "u": "https://synoniemen.net/index.php?zoekterm=%s"
+  },
+  {
+    "t": "sz",
+    "s": "Süddeutsche Zeitung",
+    "c": "News",
+    "r": 22,
+    "u": "https://suche.sueddeutsche.de/news?search=%s"
   },
   {
     "t": [
@@ -8509,29 +8322,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Thesaurus.com",
     "c": "Research",
-    "r": 1689,
-    "u": "https://thesaurus.com/browse/%s"
+    "r": 1678,
+    "u": "https://www.thesaurus.com/browse/%s"
   },
   {
     "t": "ta",
     "s": "tripadvisor",
     "c": "Research",
-    "r": 27,
+    "r": 85,
     "u": "https://www.tripadvisor.com/Search?q=%s"
-  },
-  {
-    "t": "tagesschau",
-    "s": "Tagesschau",
-    "c": "News",
-    "r": 26,
-    "u": "http://www.tagesschau.de/suche2.html?query=%s"
-  },
-  {
-    "t": "taginfo",
-    "s": "OpenStreetMap Taginfo",
-    "c": "Online Services",
-    "r": 30,
-    "u": "https://taginfo.openstreetmap.org/search?q=%s"
   },
   {
     "t": [
@@ -8540,42 +8339,32 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Takoboto",
     "c": "Research",
-    "r": 27,
+    "r": 29,
     "u": "https://takoboto.jp/?q=%s"
-  },
-  {
-    "t": [
-      "tal",
-      "anarchistlib"
-    ],
-    "s": "The Anarchist Library",
-    "c": "Research",
-    "r": 24,
-    "u": "https://theanarchistlibrary.org/search?query=%s"
   },
   {
     "t": "tarkov",
     "s": "Escape From Tarkov Wiki",
     "c": "Entertainment",
-    "r": 33,
+    "r": 46,
     "u": "https://escapefromtarkov.gamepedia.com/index.php?search=%s"
   },
   {
     "t": "tba",
     "s": "The Blue Alliance",
     "c": "Research",
-    "r": 141,
+    "r": 64,
     "u": "https://www.thebluealliance.com/search?q=%s"
   },
   {
     "t": [
-      "tbc",
-      "tibia"
+      "tc",
+      "techcrunch"
     ],
-    "s": "Tibia",
-    "c": "Entertainment",
-    "r": 27,
-    "u": "https://www.tibia.com/community/?subtopic=characters&name=%s"
+    "s": "Techcrunch",
+    "c": "Tech",
+    "r": 62,
+    "u": "https://techcrunch.com/search/%s"
   },
   {
     "t": [
@@ -8584,56 +8373,49 @@ export const topBangs: BangItem[] = [
     ],
     "s": "TCGPlayer",
     "c": "Shopping",
-    "r": 27,
+    "r": 73,
     "u": "https://shop.tcgplayer.com/productcatalog/product/show?newSearch=false&ProductType=All&IsProductNameExact=false&ProductName=%s"
   },
   {
     "t": "tcrf",
     "s": "The Cutting Room Floor",
     "c": "Entertainment",
-    "r": 104,
+    "r": 107,
     "u": "https://tcrf.net/index.php?search=%s"
+  },
+  {
+    "t": "td",
+    "s": "TimeAndDate",
+    "c": "Online Services",
+    "r": 51,
+    "u": "https://www.timeanddate.com/search/results.html?query=%s"
   },
   {
     "t": "tdk",
     "s": "Türk Dil Kurumu",
     "c": "Research",
-    "r": 51,
+    "r": 44,
     "u": "https://sozluk.gov.tr/?kelime=%s"
   },
   {
     "t": "tenor",
     "s": "tenor",
     "c": "Multimedia",
-    "r": 500,
-    "u": "https://tenor.com/search/%s"
-  },
-  {
-    "t": "ter",
-    "s": "TYPO3 Extension repository",
-    "c": "Tech",
-    "r": 24,
-    "u": "https://extensions.typo3.org/?L=0&id=1&tx_solr[q]=%s"
+    "r": 617,
+    "u": "https://tenor.com/search/%s-gifs"
   },
   {
     "t": "terraria",
     "s": "Official Terraria Wiki",
     "c": "Entertainment",
-    "r": 80,
-    "u": "https://terraria.gamepedia.com/index.php?title=Special%3ASearch&profile=default&search=%s&fulltext=Search"
-  },
-  {
-    "t": "tesco",
-    "s": "Tesco UK",
-    "c": "Shopping",
     "r": 22,
-    "u": "https://www.tesco.com/groceries/product/search/default.aspx?searchBox=%s"
+    "u": "https://terraria.gamepedia.com/index.php?title=Special%3ASearch&profile=default&search=%s&fulltext=Search"
   },
   {
     "t": "texdoc",
     "s": "Texdoc",
     "c": "Tech",
-    "r": 25,
+    "r": 45,
     "u": "https://texdoc.net/pkg/%s"
   },
   {
@@ -8643,25 +8425,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "TF2 Wiki",
     "c": "Entertainment",
-    "r": 46,
+    "r": 22,
     "u": "http://wiki.teamfortress.com/w/index.php?title=Special%3ASearch&search=%s&go=Go"
   },
   {
-    "t": [
-      "tf2bp",
-      "backpack"
-    ],
-    "s": "BackPack.tf",
-    "c": "Online Services",
-    "r": 29,
-    "u": "https://backpack.tf/id/%s"
-  },
-  {
-    "t": "tfdde",
-    "s": "The Free Dictionary DE",
+    "t": "tfdencyclopedia",
+    "s": "The Free Dictionary (Encyclopedia)",
     "c": "Research",
-    "r": 26,
-    "u": "https://de.thefreedictionary.com/%s"
+    "r": 42,
+    "u": "https://encyclopedia2.thefreedictionary.com/%s"
   },
   {
     "t": [
@@ -8671,8 +8443,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "The Free Dictionary (Thesaurus)",
     "c": "Research",
-    "r": 26,
+    "r": 36,
     "u": "https://www.freethesaurus.com/%s"
+  },
+  {
+    "t": "tfwiki",
+    "s": "Transformers Wiki",
+    "c": "Entertainment",
+    "r": 20,
+    "u": "https://tfwiki.net/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": [
@@ -8681,41 +8460,29 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Target",
     "c": "Shopping",
-    "r": 188,
+    "r": 180,
     "u": "https://www.target.com/s?searchTerm=%s"
   },
   {
     "t": "thalia",
     "s": "Thalia.de",
     "c": "Multimedia",
-    "r": 27,
+    "r": 29,
     "u": "https://www.thalia.de/suche?sq=%s"
   },
   {
     "t": "theage",
     "s": "The Age",
     "c": "News",
-    "r": 23,
+    "r": 30,
     "u": "https://www.theage.com.au/search?text=%s"
   },
   {
     "t": "thesaurus",
     "s": "Thesaurus.com",
     "c": "Online Services",
-    "r": 423,
+    "r": 336,
     "u": "https://www.thesaurus.com/browse/%s?s=t"
-  },
-  {
-    "t": [
-      "thg",
-      "thing",
-      "thingy",
-      "thingiverse"
-    ],
-    "s": "Thingiverse",
-    "c": "Tech",
-    "r": 20,
-    "u": "https://www.thingiverse.com/search?q=%s&sa="
   },
   {
     "t": [
@@ -8724,14 +8491,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Thingiverse",
     "c": "Tech",
-    "r": 87,
+    "r": 111,
     "u": "https://www.thingiverse.com/search?q=%s"
   },
   {
     "t": "thingiverse",
     "s": "Thingiverse",
     "c": "Tech",
-    "r": 60,
+    "r": 55,
     "u": "http://www.thingiverse.com/search?cx=015525747728168968820%3Arqnsgx1xxcw&cof=FORID%3A9&q=%s"
   },
   {
@@ -8741,7 +8508,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "thomann.de",
     "c": "Shopping",
-    "r": 67,
+    "r": 41,
     "u": "https://www.thomann.de/de/search_dir.html?sw=%s"
   },
   {
@@ -8751,15 +8518,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Touhou Wiki",
     "c": "Entertainment",
-    "r": 23,
-    "u": "https://en.touhouwiki.net/index.php?title=Special:Search&search=%s"
-  },
-  {
-    "t": "tidal",
-    "s": "Tidal",
-    "c": "Multimedia",
     "r": 34,
-    "u": "https://listen.tidal.com/search/%s"
+    "u": "https://en.touhouwiki.net/index.php?title=Special:Search&search=%s"
   },
   {
     "t": [
@@ -8770,39 +8530,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo Timer",
     "c": "Online Services",
-    "r": 40,
+    "r": 23,
     "u": "https://duckduckgo.com/?q=timer+%s&ia=answer"
   },
   {
     "t": "tineye",
     "s": "Tineye",
     "c": "Multimedia",
-    "r": 192,
+    "r": 158,
     "u": "https://www.tineye.com/search?url=%s"
-  },
-  {
-    "t": [
-      "tis",
-      "timeis"
-    ],
-    "s": "Time Is",
-    "c": "Online Services",
-    "r": 32,
-    "u": "https://time.is/%s"
   },
   {
     "t": "tiss",
     "s": "tiss.tuwien.ac.at",
     "c": "Research",
-    "r": 25,
+    "r": 31,
     "u": "https://tiss.tuwien.ac.at/adressbuch/adressbuch/suche?suchtext=%s"
-  },
-  {
-    "t": "tkm",
-    "s": "Trakt Movies",
-    "c": "Entertainment",
-    "r": 32,
-    "u": "https://trakt.tv/search/movies?q=%s"
   },
   {
     "t": [
@@ -8811,15 +8554,19 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Teamliquid",
     "c": "Entertainment",
-    "r": 40,
+    "r": 20,
     "u": "https://www.teamliquid.net/forum/search.php?q=%s"
   },
   {
-    "t": "tldr",
-    "s": "Tldr",
-    "c": "Tech",
-    "r": 44,
-    "u": "https://tldr.inbrowser.app/search?query=%s"
+    "t": [
+      "tld",
+      "dota2",
+      "ldota"
+    ],
+    "s": "Teamliquid Wiki",
+    "c": "Entertainment",
+    "r": 31,
+    "u": "https://wiki.teamliquid.net/dota2/index.php?search=%s"
   },
   {
     "t": [
@@ -8830,22 +8577,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Centre national de ressources textuelles et lexicales",
     "c": "Online Services",
-    "r": 151,
+    "r": 149,
     "u": "https://www.cnrtl.fr/definition/%s"
   },
   {
     "t": "tlgrm",
     "s": "Telegram",
     "c": "Online Services",
-    "r": 36,
+    "r": 108,
     "u": "https://web.telegram.org/#/im?p=%s"
-  },
-  {
-    "t": "tlw",
-    "s": "Team Liquid Wiki",
-    "c": "Entertainment",
-    "r": 49,
-    "u": "http://wiki.teamliquid.net/starcraft2/index.php?title=Special%3ASearch&search=%s"
   },
   {
     "t": [
@@ -8854,8 +8594,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Trade Me",
     "c": "Shopping",
-    "r": 65,
+    "r": 103,
     "u": "https://www.trademe.co.nz/Browse/SearchResults.aspx?searchString=%s"
+  },
+  {
+    "t": "tmbw",
+    "s": "This MIght Be a Wiki",
+    "c": "Multimedia",
+    "r": 23,
+    "u": "https://tmbw.net/wiki/Special:Search?search=%s&x=0&y=0"
   },
   {
     "t": [
@@ -8864,43 +8611,50 @@ export const topBangs: BangItem[] = [
     ],
     "s": "TheMovieDB.org",
     "c": "Entertainment",
-    "r": 1525,
+    "r": 1618,
     "u": "https://www.themoviedb.org/search?query=%s"
+  },
+  {
+    "t": "tmg",
+    "s": "Terraform Module Registry",
+    "c": "Tech",
+    "r": 33,
+    "u": "https://registry.terraform.io/search?q=%s"
   },
   {
     "t": "tmz",
     "s": "TMZ",
     "c": "Entertainment",
-    "r": 51,
+    "r": 62,
     "u": "https://www.tmz.com/search/articles/%s/1/"
   },
   {
     "t": "toped",
     "s": "Tokopedia",
     "c": "Shopping",
-    "r": 73,
+    "r": 45,
     "u": "https://www.tokopedia.com/search?st=product&q=%s"
   },
   {
     "t": "toppreise",
     "s": "Toppreise.ch",
     "c": "Shopping",
-    "r": 55,
+    "r": 30,
     "u": "https://www.toppreise.ch/index.php?search=%s&res=OK"
-  },
-  {
-    "t": "tori",
-    "s": "Tori",
-    "c": "Shopping",
-    "r": 54,
-    "u": "https://www.tori.fi/koko_suomi?q=%s"
   },
   {
     "t": "touhou",
     "s": "Touhou Wiki",
     "c": "Entertainment",
-    "r": 33,
+    "r": 36,
     "u": "https://en.touhouwiki.net/index.php?search=%s"
+  },
+  {
+    "t": "tp",
+    "s": "Thesaurus Plus",
+    "c": "Research",
+    "r": 32,
+    "u": "https://thesaurus.plus/search?q=%s"
   },
   {
     "t": [
@@ -8910,7 +8664,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Tweakers Pricewatch",
     "c": "Shopping",
-    "r": 49,
+    "r": 51,
     "u": "https://tweakers.net/pricewatch/zoeken/?keyword=%s"
   },
   {
@@ -8920,29 +8674,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Reverso French - English",
     "c": "Online Services",
-    "r": 67,
+    "r": 60,
     "u": "https://dictionary.reverso.net/french-english/%s"
   },
   {
     "t": "trakt",
     "s": "Trakt",
     "c": "Entertainment",
-    "r": 808,
-    "u": "https://trakt.tv/search?utf8=%E2%9C%93&query=%s"
+    "r": 65,
+    "u": "http://trakt.tv/search?utf8=%E2%9C%93&query=%s"
   },
   {
     "t": "trans",
     "s": "Google Translate to English",
     "c": "Online Services",
-    "r": 1111,
+    "r": 1138,
     "u": "https://translate.google.com/?source=osdd#auto/en/%s"
-  },
-  {
-    "t": "trello",
-    "s": "Trello",
-    "c": "Online Services",
-    "r": 22,
-    "u": "https://trello.com/search?q=%s"
   },
   {
     "t": "trends",
@@ -8952,38 +8699,45 @@ export const topBangs: BangItem[] = [
     "u": "https://www.google.com/trends/explore#q=%s"
   },
   {
-    "t": "trope",
-    "s": "TV Tropes",
-    "c": "Multimedia",
-    "r": 24,
-    "u": "https://tvtropes.org/pmwiki/pmwiki.php/Main/%s"
+    "t": "trovaprezzi",
+    "s": "Trovaprezzi.it",
+    "c": "Shopping",
+    "r": 23,
+    "u": "https://www.trovaprezzi.it/categoria.aspx?libera=%s&id=-1&prezzomin=&prezzomax="
+  },
+  {
+    "t": "trove",
+    "s": "Trove - National Library of Australia",
+    "c": "Research",
+    "r": 27,
+    "u": "https://trove.nla.gov.au/result?q=%s"
   },
   {
     "t": "trueachievements",
     "s": "TrueAchievements",
     "c": "Entertainment",
-    "r": 173,
+    "r": 117,
     "u": "https://www.trueachievements.com/searchresults.aspx?search=%s"
   },
   {
     "t": "tt",
     "s": "Texas Tribune",
     "c": "News",
-    "r": 56,
+    "r": 76,
     "u": "https://www.texastribune.org/search/?q=%s"
   },
   {
     "t": "ttv",
     "s": "Twitch",
     "c": "Entertainment",
-    "r": 2905,
+    "r": 2955,
     "u": "https://www.twitch.tv/search?term=%s"
   },
   {
     "t": "tumblr",
     "s": "tumblr",
     "c": "Multimedia",
-    "r": 776,
+    "r": 744,
     "u": "https://www.tumblr.com/search/%s"
   },
   {
@@ -8993,8 +8747,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Tureng",
     "c": "Research",
-    "r": 365,
+    "r": 300,
     "u": "https://tureng.com/tr/turkce-ingilizce/%s"
+  },
+  {
+    "t": "tutanota",
+    "s": "Tutanota Mail",
+    "c": "Online Services",
+    "r": 22,
+    "u": "https://mail.tutanota.com/search/mail/LSWThzP--3-1?query=%s"
   },
   {
     "t": [
@@ -9003,21 +8764,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "IMBD",
     "c": "Entertainment",
-    "r": 46,
+    "r": 53,
     "u": "https://www.imdb.com/find?q=%s&s=all"
   },
   {
     "t": "tv",
     "s": "tv.com",
     "c": "Entertainment",
-    "r": 21,
+    "r": 43,
     "u": "http://www.tv.com/search?q= %s"
   },
   {
     "t": "tvdb",
     "s": "TheTVDB.com",
     "c": "Entertainment",
-    "r": 322,
+    "r": 278,
     "u": "https://www.thetvdb.com/search?query=%s&l=en"
   },
   {
@@ -9027,14 +8788,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "TradingView",
     "c": "Online Services",
-    "r": 93,
+    "r": 72,
     "u": "https://www.tradingview.com/chart/?symbol=%s"
   },
   {
     "t": "tvmaze",
     "s": "TVmaze",
     "c": "Entertainment",
-    "r": 40,
+    "r": 50,
     "u": "https://www.tvmaze.com/search?q=%s"
   },
   {
@@ -9045,14 +8806,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "tvtropes",
     "c": "Research",
-    "r": 2063,
+    "r": 2077,
     "u": "https://tvtropes.org/pmwiki/search_result.php?q=%s"
   },
   {
     "t": "tvtropes",
     "s": "TV Tropes",
     "c": "Entertainment",
-    "r": 719,
+    "r": 1022,
     "u": "http://tvtropes.org/pmwiki/search_result.php?cx=partner-pub-6610802604051523%3Aamzitfn8e7v&cof=FORID%3A10&ie=ISO-8859-1&q=%s&siteurl=tvtropes.org%2Fpmwiki%2Fpmwiki.php%2FMain%2FHomePage"
   },
   {
@@ -9063,36 +8824,39 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Twitter",
     "c": "Online Services",
-    "r": 6559,
+    "r": 5485,
     "u": "https://twitter.com/search?q=%s"
   },
   {
     "t": "twc",
     "s": "Wirecutter (A New York Times Company)",
     "c": "Shopping",
-    "r": 42,
+    "r": 31,
     "u": "https://thewirecutter.com/?s=%s"
   },
   {
     "t": "tweak",
     "s": "Tweakers",
     "c": "News",
-    "r": 34,
+    "r": 30,
     "u": "https://tweakers.net/zoeken/?keyword=%s"
   },
   {
     "t": "tweakers",
     "s": "tweakers.net",
     "c": "Shopping",
-    "r": 64,
+    "r": 122,
     "u": "https://tweakers.net/nieuws/zoeken/?keyword=%s"
   },
   {
-    "t": "tweet",
-    "s": "Twitter",
-    "c": "Online Services",
-    "r": 96,
-    "u": "https://mobile.twitter.com/search?q=%s"
+    "t": [
+      "twg",
+      "twitchg"
+    ],
+    "s": "Twitch game search",
+    "c": "Entertainment",
+    "r": 25,
+    "u": "https://www.twitch.tv/directory/game/%s"
   },
   {
     "t": [
@@ -9101,8 +8865,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Twitch Channel",
     "c": "Entertainment",
-    "r": 2467,
-    "u": "https://twitch.tv/%s"
+    "r": 2516,
+    "u": "https://www.twitch.tv/%s"
   },
   {
     "t": [
@@ -9113,7 +8877,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "The Washington Post",
     "c": "News",
-    "r": 45,
+    "r": 25,
     "u": "https://www.washingtonpost.com/search/?query=%s"
   },
   {
@@ -9121,21 +8885,30 @@ export const topBangs: BangItem[] = [
       "ty",
       "yt",
       "υτ",
+      "ют",
       "you",
       "ytb",
+      "ютуб",
       "watch",
       "youtube"
     ],
     "s": "YouTube",
     "c": "Multimedia",
-    "r": 431986,
+    "r": 423271,
     "u": "https://www.youtube.com/results?search_query=%s"
   },
   {
     "t": "tyda",
     "s": "Tyda.se",
-    "r": 64,
+    "r": 29,
     "u": "http://tyda.se/search?w=%s"
+  },
+  {
+    "t": "typescript",
+    "s": "TypeScript Lang",
+    "c": "Tech",
+    "r": 52,
+    "u": "https://duckduckgo.com/?q=%s+site:www.typescriptlang.org"
   },
   {
     "t": [
@@ -9146,14 +8919,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Urban Dictionary",
     "c": "Research",
-    "r": 3179,
+    "r": 2898,
     "u": "https://www.urbandictionary.com/define.php?term=%s"
   },
   {
     "t": "uesp",
     "s": "The Unofficial Elder Scrolls Pages",
     "c": "Entertainment",
-    "r": 213,
+    "r": 171,
     "u": "http://en.uesp.net/w/index.php?title=Special%3ASearch&profile=default&search=%s&fulltext=Search"
   },
   {
@@ -9167,7 +8940,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Ultimate Guitar",
     "c": "Research",
-    "r": 365,
+    "r": 492,
     "u": "https://www.ultimate-guitar.com/search.php?search_type=title&value=%s"
   },
   {
@@ -9177,7 +8950,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "U.GG",
     "c": "Entertainment",
-    "r": 224,
+    "r": 175,
     "u": "https://u.gg/opensearch/?query=%s"
   },
   {
@@ -9187,36 +8960,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Nynorskordboka og Bokmålsordboka",
     "c": "Research",
-    "r": 74,
+    "r": 68,
     "u": "https://ordbok.uib.no/perl/ordbok.cgi?OPP=%s&ant_bokmaal=5&ant_nynorsk=5&begge=+&ordbok=begge"
-  },
-  {
-    "t": [
-      "uncyc",
-      "ucpjp",
-      "unwiki",
-      "uncyclopedia"
-    ],
-    "s": "Uncyclopedia",
-    "c": "Entertainment",
-    "r": 47,
-    "u": "https://en.uncyclopedia.co/w/index.php?search=%s"
-  },
-  {
-    "t": [
-      "unic",
-      "unicodetable"
-    ],
-    "s": "Unicode Table",
-    "c": "Online Services",
-    "r": 118,
-    "u": "https://unicode-table.com/en/search/?q=%s"
   },
   {
     "t": "uniprot",
     "s": "UniprotKB",
     "c": "Research",
-    "r": 49,
+    "r": 42,
     "u": "https://www.uniprot.org/uniprot/?query=%s"
   },
   {
@@ -9226,57 +8977,42 @@ export const topBangs: BangItem[] = [
     ],
     "s": "unsplash.com",
     "c": "Multimedia",
-    "r": 51,
+    "r": 56,
     "u": "https://unsplash.com/search?utf8=✓&keyword=%s"
   },
   {
     "t": "up",
     "s": "Ubuntu Packages",
     "c": "Tech",
-    "r": 50,
+    "r": 28,
     "u": "http://packages.ubuntu.com/search?keywords=%s&searchon=names"
   },
   {
-    "t": [
-      "up",
-      "upackages",
-      "ubuntupack"
-    ],
-    "s": "Ubuntu Packages",
+    "t": "upkg",
+    "s": "Ubuntu Launchpad Package Page",
     "c": "Tech",
-    "r": 28,
-    "u": "https://packages.ubuntu.com/search?keywords=%s"
+    "r": 31,
+    "u": "https://launchpad.net/ubuntu/+source/%s"
   },
   {
     "t": "ups",
     "s": "UPS Tracking",
     "c": "Online Services",
-    "r": 319,
+    "r": 195,
     "u": "https://wwwapps.ups.com/WebTracking/processInputRequest?tracknum=%s&"
   },
   {
     "t": "usps",
     "s": "USPS",
     "c": "Online Services",
-    "r": 341,
+    "r": 298,
     "u": "https://tools.usps.com/go/TrackConfirmAction?qtc_tLabels1=%s"
-  },
-  {
-    "t": [
-      "usr",
-      "unitysr",
-      "unityapi"
-    ],
-    "s": "Unity3D Scripting API",
-    "c": "Tech",
-    "r": 36,
-    "u": "https://docs.unity3d.com/ScriptReference/30_search.html?q=%s"
   },
   {
     "t": "ut",
     "s": "utexas.edu",
     "c": "Research",
-    "r": 109,
+    "r": 104,
     "u": "https://www.utexas.edu/search/results?query=%s"
   },
   {
@@ -9286,18 +9022,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Unicode Character Search",
     "c": "Tech",
-    "r": 28,
+    "r": 22,
     "u": "https://www.fileformat.info/info/unicode/char/search.htm?q=%s&preview=entity"
-  },
-  {
-    "t": [
-      "uu",
-      "uude"
-    ],
-    "s": "Ubuntuusers",
-    "c": "Tech",
-    "r": 33,
-    "u": "https://duckduckgo.com/?q=site%3Aubuntuusers.de+%s"
   },
   {
     "t": [
@@ -9310,29 +9036,15 @@ export const topBangs: BangItem[] = [
     ],
     "s": "DuckDuckGo video search",
     "c": "Online Services",
-    "r": 1111,
+    "r": 1126,
     "u": "https://duckduckgo.com/?q=%s&ia=videos&iax=videos"
-  },
-  {
-    "t": "vaski",
-    "s": "Vaski-kirjastot",
-    "c": "Online Services",
-    "r": 25,
-    "u": "https://vaski.finna.fi/Search/Results?lookfor=%s"
   },
   {
     "t": "vdc",
     "s": "Valve Developer Community",
     "c": "Tech",
-    "r": 26,
+    "r": 85,
     "u": "https://developer.valvesoftware.com/w/index.php?search=%s"
-  },
-  {
-    "t": "veekun",
-    "s": "Veekun Pokedex",
-    "c": "Entertainment",
-    "r": 47,
-    "u": "https://veekun.com/dex/lookup?lookup=%s"
   },
   {
     "t": [
@@ -9341,81 +9053,53 @@ export const topBangs: BangItem[] = [
     ],
     "s": "The Verge",
     "c": "News",
-    "r": 77,
+    "r": 48,
     "u": "https://www.theverge.com/search?q=%s"
   },
   {
     "t": "vgmdb",
     "s": "Vgmdb",
     "c": "Entertainment",
-    "r": 20,
+    "r": 29,
     "u": "https://vgmdb.net/search?q=%s"
-  },
-  {
-    "t": [
-      "videos",
-      "ddg-videos"
-    ],
-    "s": "DuckDuckGo Videos",
-    "c": "Online Services",
-    "r": 25,
-    "u": "https://duckduckgo.com/?q=%s&ia=videos&iax=1"
   },
   {
     "t": "vimeo",
     "s": "Vimeo",
     "c": "Multimedia",
-    "r": 79,
+    "r": 40,
     "u": "https://vimeo.com/search?q=%s"
   },
   {
     "t": "virustotal",
     "s": "VirusTotal",
     "c": "Online Services",
-    "r": 107,
+    "r": 93,
     "u": "https://www.virustotal.com/url/submission/?force=1&url=%s"
   },
   {
-    "t": "vk",
+    "t": [
+      "vk",
+      "вк"
+    ],
     "s": "Vkontakte",
     "c": "Online Services",
-    "r": 119,
+    "r": 99,
     "u": "https://vk.com/search?c[q]=%s&c[section]=auto"
   },
   {
     "t": "vndb",
     "s": "VNDB",
     "c": "Entertainment",
-    "r": 278,
+    "r": 254,
     "u": "https://vndb.org/v/all?sq=%s"
-  },
-  {
-    "t": "vocadb",
-    "s": "VocaDB",
-    "c": "Multimedia",
-    "r": 21,
-    "u": "https://vocadb.net/Search?filter=%s"
   },
   {
     "t": "vtip",
     "s": "www.virustotal.com",
     "c": "Tech",
-    "r": 59,
+    "r": 41,
     "u": "https://www.virustotal.com/en/ip-address/%s/information/"
-  },
-  {
-    "t": "vuw",
-    "s": "Victoria University of Wellington",
-    "c": "Online Services",
-    "r": 30,
-    "u": "https://www.victoria.ac.nz/search?q=%s"
-  },
-  {
-    "t": "vw",
-    "s": "Void Linux Wiki",
-    "c": "Tech",
-    "r": 20,
-    "u": "https://wiki.voidlinux.org/index.php?search=%s&title=Special%3ASearch&go=Go"
   },
   {
     "t": [
@@ -9424,7 +9108,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikipedia (English)",
     "c": "Research",
-    "r": 190642,
+    "r": 184304,
     "u": "https://en.wikipedia.org/wiki/Special:Search?search=%s"
   },
   {
@@ -9443,17 +9127,6 @@ export const topBangs: BangItem[] = [
   },
   {
     "t": [
-      "w.br",
-      "wikibr",
-      "wikipt"
-    ],
-    "s": "Wikipedia (BR)",
-    "c": "Research",
-    "r": 23,
-    "u": "https://pt.wikipedia.org/wiki/%s"
-  },
-  {
-    "t": [
       "wa",
       "wra",
       "wolf",
@@ -9464,7 +9137,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wolfram|Alpha",
     "c": "Online Services",
-    "r": 4494,
+    "r": 3383,
     "u": "https://www.wolframalpha.com/input/?i=%s"
   },
   {
@@ -9483,28 +9156,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wallhaven Alpha",
     "c": "Multimedia",
-    "r": 24,
+    "r": 74,
     "u": "https://wallhaven.cc/search?q=%s"
   },
   {
     "t": "wallapop",
     "s": "Wallapop",
     "c": "Shopping",
-    "r": 36,
+    "r": 81,
     "u": "https://es.wallapop.com/search?keywords=%s"
   },
   {
     "t": "walmart",
     "s": "Walmart",
     "c": "Shopping",
-    "r": 762,
+    "r": 834,
     "u": "https://www.walmart.com/search/?query=%s"
   },
   {
     "t": "wapp",
     "s": "WhatsApp",
     "c": "Online Services",
-    "r": 78,
+    "r": 57,
     "u": "https://api.whatsapp.com/send?phone=%s&text="
   },
   {
@@ -9514,7 +9187,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikibooks",
     "c": "Research",
-    "r": 32,
+    "r": 44,
     "u": "https://en.wikibooks.org/wiki/Special:Search?search=%s"
   },
   {
@@ -9525,7 +9198,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Internet Archive: Wayback Machine (save)",
     "c": "Online Services",
-    "r": 42,
+    "r": 84,
     "u": "https://web.archive.org/save/%s"
   },
   {
@@ -9535,14 +9208,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "The Weather Channel",
     "c": "News",
-    "r": 33,
+    "r": 35,
     "u": "https://www.weather.com/search/enhancedlocalsearch?where=%s&loctypes=1/5/9/11/13/19/"
   },
   {
     "t": "wca",
     "s": "Wikipedia (CA)",
     "c": "Research",
-    "r": 107,
+    "r": 112,
     "u": "https://ca.wikipedia.org/wiki/Special:Search?search=%s"
   },
   {
@@ -9554,14 +9227,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikipedia (Cs)",
     "c": "Research",
-    "r": 199,
+    "r": 172,
     "u": "https://cs.wikipedia.org/w/index.php?search=%s"
   },
   {
     "t": "wcz",
     "s": "Czech Wikipedia",
     "c": "Research",
-    "r": 65,
+    "r": 61,
     "u": "https://cs.wikipedia.org/w/index.php?search=%s&title=Speci%C3%A1ln%C3%AD%3AHled%C3%A1n%C3%AD&go=J%C3%ADt+na"
   },
   {
@@ -9572,14 +9245,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikidata",
     "c": "Online Services",
-    "r": 364,
+    "r": 566,
     "u": "https://www.wikidata.org/w/index.php?search=%s"
   },
   {
     "t": "wda",
     "s": "Wikipedia (DA)",
     "c": "Research",
-    "r": 45,
+    "r": 49,
     "u": "http://da.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
@@ -9594,7 +9267,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikipedia (DE)",
     "c": "Research",
-    "r": 6315,
+    "r": 6580,
     "u": "https://de.wikipedia.org/w/index.php?search=%s"
   },
   {
@@ -9605,8 +9278,19 @@ export const topBangs: BangItem[] = [
     ],
     "s": "wiktionary",
     "c": "Research",
-    "r": 729,
+    "r": 797,
     "u": "https://en.wiktionary.org/wiki/%s"
+  },
+  {
+    "t": [
+      "wdk",
+      "wda",
+      "wikida"
+    ],
+    "s": "Wikipedia (DK)",
+    "c": "Research",
+    "r": 30,
+    "u": "https://da.wikipedia.org/w/index.php?search=%s"
   },
   {
     "t": [
@@ -9617,70 +9301,67 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wordreference",
     "c": "Research",
-    "r": 127,
+    "r": 131,
     "u": "https://www.wordreference.com/es/translation.asp?tranword=%s"
+  },
+  {
+    "t": [
+      "wdx",
+      "wkdx"
+    ],
+    "s": "Wikidex",
+    "c": "Entertainment",
+    "r": 28,
+    "u": "https://www.wikidex.net/index.php?title=Especial:Buscar&search=%s"
   },
   {
     "t": "we",
     "s": "Wikipedia",
     "c": "Research",
-    "r": 711,
-    "u": "http://en.wikipedia.org/wiki/%s"
+    "r": 804,
+    "u": "https://en.wikipedia.org/wiki/%s"
   },
   {
     "t": "weather",
     "s": "Weather.com",
     "c": "News",
-    "r": 76,
+    "r": 121,
     "u": "https://www.weather.com/search/enhancedlocalsearch?where=%s&loctypes=1/5/9/11/13/19/&from=hdr"
-  },
-  {
-    "t": [
-      "web",
-      "webo"
-    ],
-    "s": "Webopedia",
-    "c": "Research",
-    "r": 21,
-    "u": "https://www.webopedia.com/sgsearch/results?q=%s"
-  },
-  {
-    "t": [
-      "weblio",
-      "weblioj"
-    ],
-    "s": "Weblio",
-    "c": "Research",
-    "r": 21,
-    "u": "https://www.weblio.jp/content/%s"
   },
   {
     "t": "weblioe",
     "s": "weblio 英和辞典",
     "c": "Research",
-    "r": 90,
+    "r": 91,
     "u": "https://ejje.weblio.jp/content/%s"
+  },
+  {
+    "t": "wegmans",
+    "s": "Wegmans",
+    "c": "Shopping",
+    "r": 25,
+    "u": "https://www.wegmans.com/search.html?searchKey=%s"
   },
   {
     "t": "weo",
     "s": "Wikipedia (EO)",
     "c": "Research",
-    "r": 43,
+    "r": 32,
     "u": "http://eo.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": "wer",
     "s": "werstreamt.es",
     "c": "Entertainment",
-    "r": 33,
+    "r": 32,
     "u": "https://www.werstreamt.es/filme-serien?q=%s&action_results=suchen"
   },
   {
     "t": "wes",
     "s": "Wikipedia (ES)",
     "c": "Research",
-    "r": 1040,
-    "u": "http://es.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
+    "r": 934,
+    "u": "https://es.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": [
@@ -9690,14 +9371,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikipedia (Spanish)",
     "c": "Research",
-    "r": 52,
+    "r": 29,
     "u": "https://es.wikipedia.org/w/index.php?search=%s"
   },
   {
     "t": "wetter",
     "s": "wetter.com",
     "c": "News",
-    "r": 63,
+    "r": 119,
     "u": "https://www.wetter.com/suche/?q=%s"
   },
   {
@@ -9707,7 +9388,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "fr.wikipedia.org",
     "c": "Online Services",
-    "r": 3670,
+    "r": 3399,
     "u": "https://fr.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
@@ -9717,27 +9398,25 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikipedia French",
     "c": "Research",
-    "r": 116,
+    "r": 132,
     "u": "https://fr.wikipedia.org/wiki/Special:Search?search=%s"
-  },
-  {
-    "t": [
-      "wfa",
-      "pwp",
-      "fawiki",
-      "wikifa"
-    ],
-    "s": "Persian Wikipedia",
-    "c": "Research",
-    "r": 20,
-    "u": "https://fa.wikipedia.org/w/index.php?search=%s"
   },
   {
     "t": "wfi",
     "s": "Wikipedia Finland",
     "c": "Research",
-    "r": 325,
+    "r": 372,
     "u": "https://fi.wikipedia.org/wiki/%s"
+  },
+  {
+    "t": [
+      "wframe",
+      "warframe"
+    ],
+    "s": "Warframe",
+    "c": "Online Services",
+    "r": 21,
+    "u": "http://warframe.wikia.com/wiki/Special:Search?search=%s&fulltext=Search&ns0=1&ns14=1"
   },
   {
     "t": [
@@ -9747,7 +9426,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "WunderGround",
     "c": "News",
-    "r": 116,
+    "r": 112,
     "u": "https://www.wunderground.com/cgi-bin/findweather/getForecast?query=%s"
   },
   {
@@ -9759,8 +9438,20 @@ export const topBangs: BangItem[] = [
     ],
     "s": "wikiHow",
     "c": "Research",
-    "r": 44,
+    "r": 87,
     "u": "https://www.wikihow.com/wikiHowTo?search=%s"
+  },
+  {
+    "t": [
+      "whc",
+      "cwow",
+      "wowhc",
+      "wowclassic"
+    ],
+    "s": "https://classic.wowhead.com/",
+    "c": "Entertainment",
+    "r": 22,
+    "u": "https://classic.wowhead.com/search?q=%s"
   },
   {
     "t": [
@@ -9772,7 +9463,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikipedia (HE)",
     "c": "Research",
-    "r": 45,
+    "r": 31,
     "u": "https://he.wikipedia.org/w/index.php?search=%s"
   },
   {
@@ -9782,35 +9473,48 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wordhippo",
     "c": "Research",
-    "r": 109,
+    "r": 274,
     "u": "https://www.wordhippo.com/what-is/another-word-for/%s.html"
+  },
+  {
+    "t": [
+      "whlp",
+      "whirlpool"
+    ],
+    "s": "Whirlpool Forums",
+    "c": "Entertainment",
+    "r": 49,
+    "u": "https://forums.whirlpool.net.au/forum/?action=search&q=%s"
   },
   {
     "t": "whois",
     "s": "Domaintools Whois",
     "c": "Tech",
-    "r": 448,
+    "r": 389,
     "u": "https://whois.domaintools.com/%s"
   },
   {
     "t": "whois.com",
     "s": "Whois.com",
     "c": "Online Services",
-    "r": 30,
+    "r": 22,
     "u": "https://www.whois.com/search.php?query=%s"
   },
   {
-    "t": "whosampled",
+    "t": [
+      "whosam",
+      "whosampled"
+    ],
     "s": "Who Sampled",
     "c": "Multimedia",
-    "r": 131,
+    "r": 119,
     "u": "https://whosampled.com/search/?q=%s"
   },
   {
     "t": "whu",
     "s": "Wikipedia Hungary",
     "c": "Research",
-    "r": 65,
+    "r": 106,
     "u": "https://hu.wikipedia.org/w/index.php?search=%s&button=&title=Speci%C3%A1lis%3AKeres%C3%A9s"
   },
   {
@@ -9825,15 +9529,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikipedia",
     "c": "Research",
-    "r": 40706,
+    "r": 18610,
     "u": "https://en.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
-  },
-  {
-    "t": "wiby",
-    "s": "Wiby",
-    "c": "Online Services",
-    "r": 27,
-    "u": "https://wiby.me/?q=%s"
   },
   {
     "t": [
@@ -9844,28 +9541,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wiktionary Français",
     "c": "Online Services",
-    "r": 453,
+    "r": 527,
     "u": "https://fr.wiktionary.org/wiki/%s"
   },
   {
     "t": "wikidata",
     "s": "Wikidata",
     "c": "Research",
-    "r": 100,
+    "r": 96,
     "u": "https://www.wikidata.org/w/index.php?search=%s&title=Special%3ASearch&go=Go"
+  },
+  {
+    "t": "wikidex",
+    "s": "WikiDex",
+    "c": "Entertainment",
+    "r": 59,
+    "u": "https://www.wikidex.net/index.php?search=%s"
   },
   {
     "t": "wikien",
     "s": "Wikipedia (English)",
     "c": "Research",
-    "r": 891,
+    "r": 734,
     "u": "https://en.wikipedia.org/w/index.php?search=%s&title=Special:Search"
   },
   {
     "t": "wikiquote",
     "s": "Wikiquote",
     "c": "Multimedia",
-    "r": 30,
+    "r": 29,
     "u": "https://en.wikiquote.org/w/index.php?search=%s"
   },
   {
@@ -9878,21 +9582,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wiktionary",
     "c": "Research",
-    "r": 8321,
+    "r": 8997,
     "u": "https://en.wiktionary.org/wiki/Special:Search?search=%s&go=Define"
   },
   {
     "t": "wiktde",
     "s": "Wiktionary, das freie Wörterbuch",
     "c": "Research",
-    "r": 99,
+    "r": 87,
     "u": "https://de.wiktionary.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": "wiktnl",
     "s": "Dutch Wiktionary",
     "c": "Research",
-    "r": 62,
+    "r": 285,
     "u": "https://nl.wiktionary.org/w/index.php?search=%s&title=Speciaal%3AZoeken"
   },
   {
@@ -9904,28 +9608,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikimedia Commons",
     "c": "Multimedia",
-    "r": 183,
+    "r": 238,
     "u": "https://commons.wikimedia.org/w/index.php?search=%s"
   },
   {
     "t": "wirecutter",
     "s": "The Wirecutter",
     "c": "Shopping",
-    "r": 60,
+    "r": 82,
     "u": "https://thewirecutter.com/search/?s=%s"
   },
   {
     "t": "wired",
     "s": "Wired",
     "c": "Tech",
-    "r": 53,
+    "r": 48,
     "u": "https://www.wired.com/search/?q=%s&page=1&sort=score"
   },
   {
     "t": "wit",
     "s": "Wikipedia (IT)",
     "c": "Research",
-    "r": 760,
+    "r": 832,
     "u": "http://it.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
@@ -9935,28 +9639,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Japanese Wikipedia",
     "c": "Research",
-    "r": 441,
+    "r": 521,
     "u": "https://ja.wikipedia.org/wiki/%s"
   },
   {
     "t": "wja",
     "s": "Wikipedia (JA)",
     "c": "Research",
-    "r": 469,
+    "r": 475,
     "u": "http://ja.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": "wk",
     "s": "wikipedia",
     "c": "Research",
-    "r": 1441,
+    "r": 1335,
     "u": "https://en.wikipedia.org/w/index.php?search=%s&title=Special%3ASearch&go=Go"
   },
   {
     "t": "wko",
     "s": "Wikipedia (KO)",
     "c": "Research",
-    "r": 39,
+    "r": 34,
     "u": "https://ko.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
@@ -9966,29 +9670,32 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Willhaben",
     "c": "Shopping",
-    "r": 43,
+    "r": 55,
     "u": "https://www.willhaben.at/iad/kaufen-und-verkaufen/marktplatz?keyword=%s&x=0&y=0"
   },
   {
     "t": "wm",
     "s": "Wikipedia mobile",
     "c": "Research",
-    "r": 177,
+    "r": 174,
     "u": "https://en.m.wikipedia.org/wiki?search=%s"
   },
   {
     "t": "wmc",
     "s": "Wikimedia Commons",
     "c": "Multimedia",
-    "r": 140,
+    "r": 131,
     "u": "https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&search=%s"
   },
   {
-    "t": "wmde",
-    "s": "Wikipedia Deutsch Mobile",
-    "c": "Research",
-    "r": 43,
-    "u": "https://de.m.wikipedia.org/w/index.php?search=%s"
+    "t": [
+      "wn",
+      "wikinews"
+    ],
+    "s": "Wikinews",
+    "c": "News",
+    "r": 22,
+    "u": "https://en.wikinews.org/wiki/Special:Search?search=%s"
   },
   {
     "t": [
@@ -9997,7 +9704,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wordnik",
     "c": "Research",
-    "r": 28,
+    "r": 41,
     "u": "https://www.wordnik.com/words/?myWord=%s"
   },
   {
@@ -10009,7 +9716,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Dutch Wikipedia",
     "c": "Research",
-    "r": 759,
+    "r": 654,
     "u": "https://nl.wikipedia.org/w/index.php?search=%s"
   },
   {
@@ -10020,7 +9727,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Norwegian Wikipedia",
     "c": "Research",
-    "r": 124,
+    "r": 147,
     "u": "https://no.wikipedia.org/w/index.php?search=%s"
   },
   {
@@ -10030,77 +9737,60 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wetter Online",
     "c": "News",
-    "r": 28,
+    "r": 46,
     "u": "https://www.wetteronline.de/wetter/%s"
   },
   {
     "t": "wol",
     "s": "Watchtower Online Library",
     "c": "Research",
-    "r": 39,
+    "r": 31,
     "u": "http://wol.jw.org/wol/finder?q=%s"
   },
   {
-    "t": "woo",
+    "t": [
+      "woo",
+      "воо"
+    ],
     "s": "WooordHunt",
     "c": "Multimedia",
-    "r": 23,
+    "r": 48,
     "u": "https://wooordhunt.ru/word/%s"
   },
   {
-    "t": [
-      "wookie",
-      "starwars"
-    ],
-    "s": "Wookiepedia",
-    "c": "Entertainment",
-    "r": 22,
-    "u": "https://starwars.wikia.com/wiki/Special:Search?search=%s&go=&fulltext=Search"
+    "t": "wook",
+    "s": "Wook",
+    "c": "Shopping",
+    "r": 21,
+    "u": "https://www.wook.pt/pesquisa/%s"
   },
   {
     "t": "word",
     "s": "Wordnik",
     "c": "Online Services",
-    "r": 63,
+    "r": 39,
     "u": "https://www.wordnik.com/words?myWord=%s"
   },
   {
     "t": "wordnik",
     "s": "Wordnik",
     "c": "Research",
-    "r": 50,
+    "r": 75,
     "u": "http://www.wordnik.com/words/%s"
   },
   {
     "t": "worldcat",
     "s": "WorldCat.org",
     "c": "Tech",
-    "r": 28,
+    "r": 38,
     "u": "https://www.worldcat.org/search?qt=worldcat_org_all&q=%s"
   },
   {
     "t": "wosm",
     "s": "OpenStreetMap Wiki",
     "c": "Online Services",
-    "r": 62,
+    "r": 183,
     "u": "http://wiki.openstreetmap.org/w/index.php?search=%s"
-  },
-  {
-    "t": "wow",
-    "s": "World of Warcraft",
-    "c": "Entertainment",
-    "r": 26,
-    "u": "https://worldofwarcraft.com/search?q=%s"
-  },
-  {
-    "t": [
-      "wowfr",
-      "wowheadfr"
-    ],
-    "s": "Wowhead",
-    "c": "Entertainment",
-    "r": 44,
-    "u": "https://fr.wowhead.com/search?q=%s"
   },
   {
     "t": [
@@ -10109,15 +9799,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "WowHead",
     "c": "Entertainment",
-    "r": 213,
+    "r": 77,
     "u": "https://www.wowhead.com/search?q=%s"
-  },
-  {
-    "t": "wowheadde",
-    "s": "Wowhead german",
-    "c": "Entertainment",
-    "r": 27,
-    "u": "https://de.wowhead.com/search?q=%s"
   },
   {
     "t": [
@@ -10126,35 +9809,28 @@ export const topBangs: BangItem[] = [
     ],
     "s": "WordPress.org",
     "c": "Online Services",
-    "r": 98,
+    "r": 113,
     "u": "https://wordpress.org/search/%s"
-  },
-  {
-    "t": "wpfr",
-    "s": "Wikipedia (FR)",
-    "c": "Research",
-    "r": 21,
-    "u": "https://fr.wikipedia.org/wiki/%s"
   },
   {
     "t": "wpl",
     "s": "Wikipedia (PL)",
     "c": "Research",
-    "r": 497,
-    "u": "http://pl.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
+    "r": 535,
+    "u": "https://pl.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": "wpt",
     "s": "Wikipedia (PT)",
     "c": "Research",
-    "r": 225,
+    "r": 253,
     "u": "http://pt.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": "wq",
     "s": "WikiQuote",
     "c": "Research",
-    "r": 63,
+    "r": 59,
     "u": "https://en.wikiquote.org/w/index.php?search=%s&title=Special%3ASearch"
   },
   {
@@ -10165,18 +9841,8 @@ export const topBangs: BangItem[] = [
     ],
     "s": "WordReference (EN)",
     "c": "Online Services",
-    "r": 758,
+    "r": 624,
     "u": "https://www.wordreference.com/definition/%s"
-  },
-  {
-    "t": [
-      "wrden",
-      "wrdeen"
-    ],
-    "s": "WordReference",
-    "c": "Research",
-    "r": 29,
-    "u": "https://www.wordreference.com/deen/%s"
   },
   {
     "t": [
@@ -10198,7 +9864,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "wordreference ",
     "c": "Research",
-    "r": 593,
+    "r": 468,
     "u": "https://www.wordreference.com/enfr/%s"
   },
   {
@@ -10208,29 +9874,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Word Reference EN-IT",
     "c": "Research",
-    "r": 292,
+    "r": 165,
     "u": "https://www.wordreference.com/enit/%s"
   },
   {
     "t": "wrenes",
     "s": "WordReference",
     "c": "Research",
-    "r": 205,
+    "r": 173,
     "u": "https://www.wordreference.com/redirect/translation.aspx?w=%s&dict=enes"
   },
   {
     "t": "wresen",
     "s": "WordReference",
     "c": "Research",
-    "r": 176,
+    "r": 160,
     "u": "https://www.wordreference.com/es/en/translation.asp?spen=%s"
-  },
-  {
-    "t": "wresit",
-    "s": "WordReference es > it",
-    "c": "Research",
-    "r": 23,
-    "u": "https://www.wordreference.com/esit/%s"
   },
   {
     "t": [
@@ -10240,14 +9899,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wordreference",
     "c": "Online Services",
-    "r": 277,
+    "r": 309,
     "u": "https://www.wordreference.com/fren/%s"
   },
   {
     "t": "wrfres",
     "s": "Wordreference",
     "c": "Research",
-    "r": 43,
+    "r": 82,
     "u": "https://www.wordreference.com/fres/%s"
   },
   {
@@ -10258,35 +9917,45 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Word Reference IT-EN",
     "c": "Research",
-    "r": 186,
+    "r": 153,
     "u": "https://www.wordreference.com/iten/%s"
   },
   {
-    "t": "wrse",
+    "t": "wro",
+    "s": "wikipedia",
+    "c": "Research",
+    "r": 31,
+    "u": "https://ro.wikipedia.org/w/index.php?search=%s&title=Special%3AC%C4%83utare"
+  },
+  {
+    "t": [
+      "wrsf",
+      "wresfr"
+    ],
     "s": "Wordreference",
-    "c": "Online Services",
-    "r": 21,
-    "u": "https://www.wordreference.com/enes/%s"
+    "c": "Research",
+    "r": 23,
+    "u": "https://www.wordreference.com/esfr/%s"
   },
   {
     "t": "wru",
     "s": "Wikipedia (RU)",
     "c": "Research",
-    "r": 248,
+    "r": 216,
     "u": "https://ru.wikipedia.org/wiki/%s"
   },
   {
     "t": "ws",
     "s": "Wikisource",
     "c": "Multimedia",
-    "r": 129,
+    "r": 115,
     "u": "https://en.wikisource.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": "wsj",
     "s": "The Wall Street Journal",
     "c": "News",
-    "r": 184,
+    "r": 128,
     "u": "https://www.wsj.com/search/term.html?KEYWORDS=%s&isAdvanced=true&daysback=90d&andor=AND&sort=date-desc&source=wsjarticle,wsjblogs,wsjvideo,interactivemedia,sitesearch,wsjpro"
   },
   {
@@ -10303,7 +9972,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikitionary",
     "c": "Research",
-    "r": 18152,
+    "r": 18702,
     "u": "https://en.wiktionary.org/w/index.php?search=%s&title=Special%3ASearch&go=Go"
   },
   {
@@ -10313,52 +9982,42 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wiktionary (Deutsch)",
     "c": "Research",
-    "r": 174,
+    "r": 251,
     "u": "https://de.wiktionary.org/w/index.php?search=%s"
   },
   {
     "t": "wten",
     "s": "Wiktionary",
     "c": "Research",
-    "r": 2569,
+    "r": 2705,
     "u": "http://en.wiktionary.org/w/index.php?search=%s&button=&title=Special%3ASearch"
-  },
-  {
-    "t": [
-      "wtes",
-      "wiktes"
-    ],
-    "s": "Wikcionario",
-    "c": "Research",
-    "r": 39,
-    "u": "https://es.wiktionary.org/w/index.php?search=%s"
   },
   {
     "t": "wtes",
     "s": "Wikcionario",
     "c": "Research",
-    "r": 20,
+    "r": 33,
     "u": "https://es.wiktionary.org/w/index.php?search=%s&button=&title=Especial%3ABuscar"
   },
   {
     "t": "wtfi",
     "s": "Wiktionary (Finnish)",
     "c": "Research",
-    "r": 85,
+    "r": 43,
     "u": "https://fi.wiktionary.org/w/index.php?search=%s&title=Toiminnot%3AHaku"
   },
   {
     "t": "wtnl",
     "s": "WikiWoordenboek",
     "c": "Research",
-    "r": 46,
+    "r": 85,
     "u": "https://nl.wiktionary.org/w/index.php?search=%s"
   },
   {
     "t": "wtpl",
     "s": "Wiktionary (PL)",
     "c": "Research",
-    "r": 80,
+    "r": 63,
     "u": "https://pl.wiktionary.org/w/index.php?search=%s"
   },
   {
@@ -10368,35 +10027,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Vikipedi (Turkish Wikipedia)",
     "c": "Research",
-    "r": 27,
+    "r": 38,
     "u": "https://tr.wikipedia.org/wiki/Special:Search?search=%s"
   },
   {
     "t": "wtru",
     "s": "ru.wiktionary.org",
     "c": "Research",
-    "r": 66,
+    "r": 29,
     "u": "https://ru.wiktionary.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": "wtsv",
     "s": "Wiktionary (SV)",
     "c": "Research",
-    "r": 39,
+    "r": 27,
     "u": "http://sv.wiktionary.org/w/index.php?search=%s&button=&title=Special%3AS%C3%B6k"
   },
   {
     "t": "wuk",
     "s": "Wikipedia (UK)",
     "c": "Research",
-    "r": 25,
+    "r": 92,
     "u": "http://uk.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
   },
   {
     "t": "wus",
     "s": "Walmart US",
     "c": "Online Services",
-    "r": 136,
+    "r": 146,
     "u": "https://www.walmart.com/search/?query=%s&country=US"
   },
   {
@@ -10406,7 +10065,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Wikivoyage",
     "c": "Research",
-    "r": 301,
+    "r": 293,
     "u": "https://en.wikivoyage.org/w/index.php?search=%s"
   },
   {
@@ -10417,7 +10076,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "WikiWand",
     "c": "Research",
-    "r": 74,
+    "r": 27,
     "u": "https://www.wikiwand.com/en/%s"
   },
   {
@@ -10437,21 +10096,21 @@ export const topBangs: BangItem[] = [
     ],
     "s": "X",
     "c": "Online Services",
-    "r": 8418,
+    "r": 7474,
     "u": "https://x.com/search?q=%s"
   },
   {
-    "t": "xe",
-    "s": "https://xe.com/",
-    "c": "News",
-    "r": 27,
-    "u": "https://xe.com/currency/%s"
+    "t": "xen",
+    "s": "Xenharmonic Wiki",
+    "c": "Research",
+    "r": 44,
+    "u": "https://en.xen.wiki/index.php?search=%s"
   },
   {
     "t": "xkcd",
     "s": "xkcd",
     "c": "Entertainment",
-    "r": 89,
+    "r": 71,
     "u": "/?q=%s+site:xkcd.com"
   },
   {
@@ -10461,49 +10120,42 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Yahoo!",
     "c": "Online Services",
-    "r": 1259,
+    "r": 2038,
     "u": "https://search.yahoo.com/search?p=%s"
   },
   {
     "t": "ya",
     "s": "Yandex",
     "c": "Online Services",
-    "r": 5269,
+    "r": 4557,
     "u": "https://yandex.ru/search/?text=%s"
-  },
-  {
-    "t": "yabla",
-    "s": "Yabla Chinese",
-    "c": "Online Services",
-    "r": 32,
-    "u": "https://chinese.yabla.com/chinese-english-pinyin-dictionary.php?define=%s"
   },
   {
     "t": "yaen",
     "s": "Yandex",
     "c": "Online Services",
-    "r": 114,
+    "r": 76,
     "u": "https://yandex.com/yandsearch?text=%s&lr=103421"
   },
   {
     "t": "yajp",
     "s": "Yahoo! Auctions Japan",
     "c": "Shopping",
-    "r": 105,
+    "r": 150,
     "u": "https://auctions.search.yahoo.co.jp/search?p=%s"
   },
   {
     "t": "yan",
     "s": "yandex.com",
     "c": "Online Services",
-    "r": 368,
+    "r": 489,
     "u": "https://yandex.com/search/?text=%s"
   },
   {
     "t": "yandexen",
     "s": "Yandex",
     "c": "Online Services",
-    "r": 116,
+    "r": 139,
     "u": "https://yandex.com/yandsearch?text=%s"
   },
   {
@@ -10513,35 +10165,35 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Yandex Translate",
     "c": "Online Services",
-    "r": 103,
+    "r": 57,
     "u": "https://translate.yandex.com/?text=%s"
   },
   {
     "t": "yav",
     "s": "Yandex Video",
     "c": "Online Services",
-    "r": 37,
+    "r": 29,
     "u": "https://yandex.ru/video/search?text=%s"
   },
   {
     "t": "yc",
     "s": "Hacker News Search",
     "c": "News",
-    "r": 96,
+    "r": 113,
     "u": "https://hn.algolia.com/?query=%s"
   },
   {
     "t": "yeggi",
     "s": "Yeggi",
     "c": "Online Services",
-    "r": 86,
+    "r": 69,
     "u": "https://www.yeggi.com/q/%s/"
   },
   {
     "t": "yelp",
     "s": "Yelp",
     "c": "Research",
-    "r": 113,
+    "r": 138,
     "u": "https://www.yelp.com/search?find_desc=%s&ns=1&rpp=10&find_loc="
   },
   {
@@ -10551,15 +10203,22 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Yahoo Finance",
     "c": "News",
-    "r": 2457,
+    "r": 2732,
     "u": "https://finance.yahoo.com/quote/%s"
   },
   {
     "t": "yg",
     "s": "Saccharomyces Genome Database",
     "c": "Research",
-    "r": 43,
+    "r": 22,
     "u": "https://www.yeastgenome.org/search?q=%s"
+  },
+  {
+    "t": "yi",
+    "s": "Yahoo Image Search",
+    "c": "Online Services",
+    "r": 31,
+    "u": "https://images.search.yahoo.com/search/images?p=%s"
   },
   {
     "t": [
@@ -10568,7 +10227,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Yahoo! Japan",
     "c": "Online Services",
-    "r": 1822,
+    "r": 2034,
     "u": "https://search.yahoo.co.jp/search?p=%s"
   },
   {
@@ -10578,14 +10237,14 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Yahoo! Japan Realtime",
     "c": "Online Services",
-    "r": 1732,
+    "r": 1875,
     "u": "https://search.yahoo.co.jp/realtime/search?p=%s"
   },
   {
     "t": "ymail",
     "s": "Yahoo Mail",
     "c": "Online Services",
-    "r": 25,
+    "r": 64,
     "u": "https://mail.yahoo.com/d/search/keyword=%s"
   },
   {
@@ -10595,40 +10254,49 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Yubnub",
     "c": "Online Services",
-    "r": 92,
+    "r": 77,
     "u": "https://yubnub.org/parser/parse?command=%s"
   },
   {
     "t": "ynews",
     "s": "Yahoo! News",
     "c": "News",
-    "r": 165,
+    "r": 100,
     "u": "https://news.search.yahoo.com/news/search?ei=UTF-8&fr=news-us-ss&c=&p=%s"
+  },
+  {
+    "t": "yo",
+    "s": "YoChicago",
+    "c": "Research",
+    "r": 21,
+    "u": "https://yochicago.com/?s=%s"
   },
   {
     "t": "yodobashi",
     "s": "Yodobashi.com",
     "c": "Shopping",
-    "r": 96,
+    "r": 123,
     "u": "https://www.yodobashi.com/ec/category/index.html?word=%s"
   },
   {
     "t": "yr",
     "s": "yr.no/NRK/Meteorologisk institutt Weather",
     "c": "News",
-    "r": 368,
+    "r": 318,
     "u": "http://www.yr.no/soek/soek.aspx?sted=%s"
   },
   {
     "t": "yri",
     "s": "Yandex",
     "c": "Online Services",
-    "r": 53,
+    "r": 130,
     "u": "https://yandex.com/images/search?source=collections&&url=%s&rpt=imageview"
   },
   {
     "t": [
       "ys",
+      "яп",
+      "яс",
       "ytr",
       "yad",
       "slov",
@@ -10636,73 +10304,73 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Yandex.Translate",
     "c": "Online Services",
-    "r": 176,
+    "r": 148,
     "u": "https://translate.yandex.ru/?text=%s"
   },
   {
     "t": "ytb",
     "s": "Youtube",
     "c": "Multimedia",
-    "r": 1143,
+    "r": 1151,
     "u": "https://www.youtube.com/results?search_query= %s"
   },
   {
-    "t": [
-      "ytd",
-      "ytvideo"
-    ],
-    "s": "YouTube",
-    "c": "Multimedia",
-    "r": 21,
-    "u": "https://www.youtube.com/watch?v=%s"
+    "t": "ytc",
+    "s": "Youtube Channel",
+    "c": "Entertainment",
+    "r": 38,
+    "u": "https://www.youtube.com/user/%s"
   },
   {
     "t": "ytday",
     "s": "YouTube",
     "c": "Multimedia",
-    "r": 63,
+    "r": 28,
     "u": "https://www.youtube.com/results?search_query=%s&sp=EgIIAg%253D%253D"
   },
   {
     "t": "ytde",
     "s": "Youtube",
     "c": "Multimedia",
-    "r": 50,
+    "r": 34,
     "u": "https://www.youtube.com/results?search_query=%s&gl=DE&hl=de"
   },
   {
     "t": "ytfr",
     "s": "YouTube France",
     "c": "Multimedia",
-    "r": 181,
+    "r": 212,
     "u": "https://www.youtube.fr/results?search_query=%s"
   },
   {
     "t": "yti",
     "s": "YouTube India",
     "c": "Multimedia",
-    "r": 44,
+    "r": 33,
     "u": "https://in.youtube.com/results?search_query=%s"
   },
   {
     "t": "ytus",
     "s": "YouTube (US)",
     "c": "Online Services",
-    "r": 222,
+    "r": 99,
     "u": "https://www.youtube.com/results?search_query=%s&gl=US"
   },
   {
-    "t": "yugioh",
-    "s": "Yu-Gi-Oh! Wikia",
-    "c": "Entertainment",
-    "r": 47,
-    "u": "https://yugipedia.com/wiki/Special:Search?search=%s&button=Go"
+    "t": [
+      "yxmaps",
+      "yandexmaps"
+    ],
+    "s": "Yandex Maps",
+    "c": "Online Services",
+    "r": 26,
+    "u": "https://maps.yandex.ru/?text=%s"
   },
   {
     "t": "yz",
     "s": "youzeek",
     "c": "Multimedia",
-    "r": 26,
+    "r": 24,
     "u": "http://youzeek.com/?lng=RU#xPAGE_V3-Artist_%3Flng%3DRU%26Artist%3D%s%26page%3DGeneral"
   },
   {
@@ -10712,57 +10380,114 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Zalando.de",
     "c": "Shopping",
-    "r": 51,
+    "r": 82,
     "u": "https://www.zalando.de/katalog/?q=%s"
+  },
+  {
+    "t": "zap",
+    "s": "Zap",
+    "c": "Shopping",
+    "r": 28,
+    "u": "https://www.zap.co.il/search.aspx?keyword=%s"
+  },
+  {
+    "t": "zbozi",
+    "s": "Zboží.cz",
+    "c": "Shopping",
+    "r": 20,
+    "u": "https://www.zbozi.cz/hledani/?q=%s"
   },
   {
     "t": "zdf",
     "s": "ZDF",
     "c": "Multimedia",
-    "r": 35,
+    "r": 52,
     "u": "https://www.zdf.de/suche?q=%s"
-  },
-  {
-    "t": "zds",
-    "s": "ZesteDeSavoir",
-    "c": "Tech",
-    "r": 28,
-    "u": "https://zestedesavoir.com/rechercher/?q=%s"
   },
   {
     "t": "zh",
     "s": "Zero Hedge",
     "c": "News",
-    "r": 113,
+    "r": 57,
     "u": "https://www.zerohedge.com/search-content?search_api_fulltext=%s"
   },
   {
     "t": "zillow",
     "s": "Zillow",
     "c": "Research",
-    "r": 1661,
+    "r": 356,
     "u": "https://www.zillow.com/homes/%s_rb/"
   },
   {
     "t": [
-      "zkb",
-      "zkill",
-      "zkillboard"
+      "вс",
+      "wikru",
+      "wiktru"
     ],
-    "s": "zKillboard",
-    "c": "Entertainment",
-    "r": 42,
-    "u": "https://zkillboard.com/search/%s/"
+    "s": "Викисловарь",
+    "c": "Research",
+    "r": 57,
+    "u": "https://ru.wiktionary.org/w/index.php?search=%s"
   },
   {
     "t": [
-      "zoom",
-      "zoombr"
+      "гз",
+      "keep",
+      "гзаметки"
     ],
-    "s": "Zoom ",
-    "c": "Shopping",
-    "r": 20,
-    "u": "https://www.zoom.com.br/search?q=%s"
+    "s": "Google Keep",
+    "c": "Online Services",
+    "r": 144,
+    "u": "https://keep.google.com/#search/text=%s"
+  },
+  {
+    "t": [
+      "гфото",
+      "gphotos"
+    ],
+    "s": "Google Photos",
+    "c": "Multimedia",
+    "r": 85,
+    "u": "https://photos.google.com/search/%s"
+  },
+  {
+    "t": [
+      "гш",
+      "gsh",
+      "гшит",
+      "гшитс",
+      "gsheet",
+      "gsheets",
+      "гтаблицы",
+      "gspreadsheets"
+    ],
+    "s": "Google Spreadsheets",
+    "c": "Online Services",
+    "r": 45,
+    "u": "https://docs.google.com/spreadsheets/u/0/?q=%s"
+  },
+  {
+    "t": [
+      "кп",
+      "kino",
+      "kpoisk",
+      "кинопоиск"
+    ],
+    "s": "Kinopoisk",
+    "c": "Multimedia",
+    "r": 32,
+    "u": "https://www.kinopoisk.ru/index.php?first=no&what=&kp_query=%s"
+  },
+  {
+    "t": [
+      "рт",
+      "рутуб",
+      "rutube"
+    ],
+    "s": "RuTube",
+    "c": "Multimedia",
+    "r": 57,
+    "u": "https://rutube.ru/search.html?page=index&search=%s&search_type=track"
   },
   {
     "t": [
@@ -10776,7 +10501,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Russian Wikipedia (Википедия)",
     "c": "Research",
-    "r": 32,
+    "r": 29,
     "u": "https://ru.wikipedia.org/w/index.php?search=%s"
   },
   {
@@ -10786,7 +10511,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Yandex.Ru",
     "c": "Online Services",
-    "r": 1502,
+    "r": 1392,
     "u": "https://yandex.ru/yandsearch?text=%s"
   },
   {
@@ -10797,7 +10522,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "Yandex Music",
     "c": "Multimedia",
-    "r": 23,
+    "r": 32,
     "u": "https://music.yandex.ru/search?text=%s"
   },
   {
@@ -10809,7 +10534,7 @@ export const topBangs: BangItem[] = [
     ],
     "s": "NAVER",
     "c": "Online Services",
-    "r": 1304,
+    "r": 906,
     "u": "https://search.naver.com/search.naver?query=%s"
   }
 ];
